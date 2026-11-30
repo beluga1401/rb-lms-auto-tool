@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "account_name": "Huỳnh Lê Phong Linh",
-    "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 4_EXERCISES 34-48",
     "unit_key": "session_4_exercises_34_48",
     "quiz_title": "GR12EX48MOET",
     "quiz_key": "gr12ex48moet",
-    "cmid": "746662",
-    "course_id": "9692",
-    "repo_path": "cloud_configs/khoi_12/session_4_exercises_34_48/gr12ex48moet.json",
+    "cmid": "746657",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_12\/session_4_exercises_34_48\/gr12ex48moet.json",
     "score": "100.0%",
-    "score_pct": 100.0,
-    "question_count": 83,
-    "updated_at": "2026-11-15 19:33:16"
+    "score_pct": 100,
+    "question_count": 67,
+    "updated_at": "2026-11-30 22:14:48"
   },
   "answers": [
     {
@@ -34,7 +34,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.some farmers ______ farm animals such as cows, goats and sheep.",
       "letter": "B",
-      "rightAnswer": "raise"
+      "rightAnswer": "raise",
+      "verified_100": true
     },
     {
       "id": "question-1972996-2",
@@ -52,7 +53,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.coal, oil and natural gas are commonly described as fossil ______.",
       "letter": "C",
-      "rightAnswer": "fuels"
+      "rightAnswer": "fuels",
+      "verified_100": true
     },
     {
       "id": "question-1972996-8",
@@ -70,7 +72,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.to clear farmland, people may ______ standing trees by cutting through their trunks.",
       "letter": "D",
-      "rightAnswer": "cut down"
+      "rightAnswer": "cut down",
+      "verified_100": true
     },
     {
       "id": "question-1972996-4",
@@ -88,7 +91,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.smoke from indoor solid-fuel stoves can contribute to household air ______.",
       "letter": "A",
-      "rightAnswer": "pollution"
+      "rightAnswer": "pollution",
+      "verified_100": true
     },
     {
       "id": "question-1972996-3",
@@ -106,7 +110,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.the clil discussion examined the environmental ______ of farming.",
       "letter": "D",
-      "rightAnswer": "impact"
+      "rightAnswer": "impact",
+      "verified_100": true
     },
     {
       "id": "question-1972996-1",
@@ -124,7 +129,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.carbon dioxide and methane are examples of greenhouse ______.",
       "letter": "A",
-      "rightAnswer": "gases"
+      "rightAnswer": "gases",
+      "verified_100": true
     },
     {
       "id": "question-1972996-10",
@@ -142,7 +148,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.without enough paper for the green fair leaflets, the group could ______ of supplies.",
       "letter": "C",
-      "rightAnswer": "run out"
+      "rightAnswer": "run out",
+      "verified_100": true
     },
     {
       "id": "question-1972996-9",
@@ -160,7 +167,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.if the household burns all its stored coal, it will ______ the supply.",
       "letter": "C",
-      "rightAnswer": "use up"
+      "rightAnswer": "use up",
+      "verified_100": true
     },
     {
       "id": "question-1972996-6",
@@ -178,7 +186,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.one climate action is to ______ the forests from damage.",
       "letter": "A",
-      "rightAnswer": "protect"
+      "rightAnswer": "protect",
+      "verified_100": true
     },
     {
       "id": "question-1972996-5",
@@ -196,7 +205,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.the group suggested measures to reduce greenhouse gas ______.",
       "letter": "A",
-      "rightAnswer": "emissions"
+      "rightAnswer": "emissions",
+      "verified_100": true
     },
     {
       "id": "question-1972996-20",
@@ -214,7 +224,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the classroom conference brought together ______ representatives from different countries.",
       "letter": "C",
-      "rightAnswer": "national"
+      "rightAnswer": "national",
+      "verified_100": true
     },
     {
       "id": "question-1972996-13",
@@ -232,7 +243,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the proposed changes could contribute to a ______ in emissions.",
       "letter": "D",
-      "rightAnswer": "reduction"
+      "rightAnswer": "reduction",
+      "verified_100": true
     },
     {
       "id": "question-1972996-12",
@@ -250,7 +262,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the leaflet explains the ______ impact of open waste burning.",
       "letter": "B",
-      "rightAnswer": "environmental"
+      "rightAnswer": "environmental",
+      "verified_100": true
     },
     {
       "id": "question-1972996-11",
@@ -268,7 +281,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the recorded greenhouse gas ______ were compared in the classroom report.",
       "letter": "A",
-      "rightAnswer": "emissions"
+      "rightAnswer": "emissions",
+      "verified_100": true
     },
     {
       "id": "question-1972996-15",
@@ -286,7 +300,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.wind and sunlight are examples of ______ energy sources.",
       "letter": "B",
-      "rightAnswer": "renewable"
+      "rightAnswer": "renewable",
+      "verified_100": true
     },
     {
       "id": "question-1972996-16",
@@ -304,7 +319,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the group discussed the ______ of forests from further damage.",
       "letter": "A",
-      "rightAnswer": "protection"
+      "rightAnswer": "protection",
+      "verified_100": true
     },
     {
       "id": "question-1972996-14",
@@ -322,7 +338,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.in the classroom role-play, each country selected one ______ to speak on its behalf.",
       "letter": "B",
-      "rightAnswer": "representative"
+      "rightAnswer": "representative",
+      "verified_100": true
     },
     {
       "id": "18",
@@ -337,7 +354,8 @@
       "questionNumber": 18,
       "question": "Choose A, B, C or D that gives the correct word form. Their chart provided an accurate ______ of the collected survey responses.",
       "answer": "representation ✓ “Representation” names the presentation of information.",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "id": "question-1972996-18",
@@ -355,7 +373,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the diagram illustrates the ______ of methane during some farming activities.",
       "letter": "A",
-      "rightAnswer": "emission"
+      "rightAnswer": "emission",
+      "verified_100": true
     },
     {
       "id": "question-1972996-17",
@@ -373,7 +392,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the students described open waste burning as ______ harmful.",
       "letter": "A",
-      "rightAnswer": "environmentally"
+      "rightAnswer": "environmentally",
+      "verified_100": true
     },
     {
       "answer": "d",
@@ -431,7 +451,8 @@
       "questionNumber": 1,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -499,7 +520,8 @@
       "questionNumber": 2,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "hire and pay someone",
@@ -516,7 +538,8 @@
       "questionNumber": 1,
       "rightAnswer": "The correct answer is: hire and pay someone",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "work offered irregularly or for short periods",
@@ -533,7 +556,8 @@
       "questionNumber": 2,
       "rightAnswer": "The correct answer is: work offered irregularly or for short periods",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "a person who formally asks to be considered for a position",
@@ -550,7 +574,8 @@
       "questionNumber": 3,
       "rightAnswer": "The correct answer is: a person who formally asks to be considered for a position",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "am pleased at the prospect of receiving",
@@ -567,7 +592,8 @@
       "questionNumber": 4,
       "rightAnswer": "The correct answer is: am pleased at the prospect of receiving",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "the amount of money paid for each working hour",
@@ -584,7 +610,8 @@
       "questionNumber": 5,
       "rightAnswer": "The correct answer is: the amount of money paid for each working hour",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "a period of learning an occupation while working",
@@ -601,7 +628,8 @@
       "questionNumber": 6,
       "rightAnswer": "The correct answer is: a period of learning an occupation while working",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "difficult but stimulating",
@@ -618,7 +646,8 @@
       "questionNumber": 7,
       "rightAnswer": "The correct answer is: difficult but stimulating",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "instruction received at the workplace while performing tasks",
@@ -635,7 +664,8 @@
       "questionNumber": 8,
       "rightAnswer": "The correct answer is: instruction received at the workplace while performing tasks",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "a necessary condition for the position",
@@ -652,7 +682,8 @@
       "questionNumber": 9,
       "rightAnswer": "The correct answer is: a necessary condition for the position",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "a duty that someone is expected to perform",
@@ -669,7 +700,8 @@
       "questionNumber": 10,
       "rightAnswer": "The correct answer is: a duty that someone is expected to perform",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "adaptable to different needs or circumstances",
@@ -686,7 +718,8 @@
       "questionNumber": 11,
       "rightAnswer": "The correct answer is: adaptable to different needs or circumstances",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "extra money paid as a reward",
@@ -703,7 +736,8 @@
       "questionNumber": 12,
       "rightAnswer": "The correct answer is: extra money paid as a reward",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "experience directly connected with the position",
@@ -720,7 +754,8 @@
       "questionNumber": 13,
       "rightAnswer": "The correct answer is: experience directly connected with the position",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "an article giving an opinion about a product",
@@ -737,7 +772,8 @@
       "questionNumber": 14,
       "rightAnswer": "The correct answer is: an article giving an opinion about a product",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "personally satisfying",
@@ -754,7 +790,8 @@
       "questionNumber": 15,
       "rightAnswer": "The correct answer is: personally satisfying",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "easy",
@@ -771,7 +808,8 @@
       "questionNumber": 16,
       "rightAnswer": "The correct answer is: easy",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "fixed",
@@ -788,7 +826,8 @@
       "questionNumber": 17,
       "rightAnswer": "The correct answer is: fixed",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "unsatisfying",
@@ -805,7 +844,8 @@
       "questionNumber": 18,
       "rightAnswer": "The correct answer is: unsatisfying",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "close off",
@@ -822,7 +862,8 @@
       "questionNumber": 19,
       "rightAnswer": "The correct answer is: close off",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "permanent",
@@ -839,7 +880,8 @@
       "questionNumber": 20,
       "rightAnswer": "The correct answer is: permanent",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "continue",
@@ -856,7 +898,8 @@
       "questionNumber": 21,
       "rightAnswer": "The correct answer is: continue",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "undemanding",
@@ -873,7 +916,8 @@
       "questionNumber": 22,
       "rightAnswer": "The correct answer is: undemanding",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "poorly paid",
@@ -890,7 +934,8 @@
       "questionNumber": 23,
       "rightAnswer": "The correct answer is: poorly paid",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "unrelated",
@@ -907,7 +952,8 @@
       "questionNumber": 24,
       "rightAnswer": "The correct answer is: unrelated",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "full-time",
@@ -924,7 +970,8 @@
       "questionNumber": 25,
       "rightAnswer": "The correct answer is: full-time",
       "selects": [],
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "build",
@@ -1059,7 +1106,8 @@
       "questionKey": "choose a, b, c, or d to complete each sentence with the most appropriate expression.a server must listen carefully when asked to ______ customers' orders.",
       "questionNumber": 8,
       "rightAnswer": "The correct answer is: take",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "shift",
@@ -1110,7 +1158,8 @@
       "questionKey": "choose a, b, c, or d to complete each sentence with the correct word form.good time ______ helps students complete their schoolwork while meeting their employment responsibilities.",
       "questionNumber": 11,
       "rightAnswer": "The correct answer is: management",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "employ",
@@ -1195,7 +1244,8 @@
       "questionKey": "choose a, b, c, or d to complete each sentence with the correct word form.the job ______ include a relevant academic qualification and good communication skills.",
       "questionNumber": 16,
       "rightAnswer": "The correct answer is: requirements",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "communication",
