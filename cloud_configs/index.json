@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 20:44:46",
-  "total_configs": 104,
+  "updated_at": "2026-11-30 20:45:11",
+  "total_configs": 105,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -1873,6 +1873,24 @@
       "score_pct": 0,
       "question_count": 2,
       "updated_at": "2026-11-30 20:44:46"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+      "class_key": "khoi_12",
+      "grade_num": "12",
+      "unit_name": "SESSION 5",
+      "unit_key": "session_5",
+      "quiz_title": "GR12EX56MOET",
+      "quiz_key": "gr12ex56moet",
+      "cmid": "752920",
+      "course_id": "11364",
+      "repo_path": "cloud_configs\/khoi_12\/session_5\/gr12ex56moet.json",
+      "score": "1.00",
+      "score_pct": 0,
+      "question_count": 8,
+      "updated_at": "2026-11-30 20:45:11"
     }
   ]
 }
