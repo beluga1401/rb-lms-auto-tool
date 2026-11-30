@@ -1,8 +1,8 @@
 {
   "metadata": {
     "account_name": "Student_Mobile",
-    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 5",
@@ -15,7 +15,7 @@
     "score": "10.00",
     "score_pct": 0,
     "question_count": 2,
-    "updated_at": "2026-11-30 20:44:46"
+    "updated_at": "2026-11-30 20:51:22"
   },
   "answers": [
     {
