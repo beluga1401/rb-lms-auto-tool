@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_key": "khoi_12",
+    "grade_num": "12",
+    "unit_name": "SESSION 5",
+    "unit_key": "session_5",
+    "quiz_title": "GR12EX54MOET",
+    "quiz_key": "gr12ex54moet",
+    "cmid": "750017",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_12\/session_5\/gr12ex54moet.json",
+    "score": "1.00",
+    "score_pct": 0,
+    "question_count": 8,
+    "updated_at": "2026-11-30 20:44:17"
+  },
+  "answers": [
+    {
+      "id": "question-1992272-1",
+      "questionId": "question-1992272-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank. ONLINE SHOP ASSISTANTS WANTED Bright Art Supplies is recruiting three part-time assistants for an eight-week project. Applicants with experience of checking orders or arranging products should explain how that experience is (1) [Blank 1] to the advertised duties. Send your application (2) [Blank 2] email by 12 September. Successful applicants will be (3) [Blank 3] to check order details, prepare packages and record completed orders. Accuracy matters (4) [Blank 4] an incorrect product code can result in the wrong item being sent to a customer. Each completed order is entered on a record showing its number, contents and delivery address. (5) [Blank 5] help staff check what has been prepared before packages leave the shop. Assistants receive an hourly wage. They may also receive a bonus based (6) [Blank 6] the accuracy of their completed orders. The manager explains the targets before the project begins.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.relevantB.reliableC.flexibleD.availableÔ (2):A.atB.withC.byD.onÔ (3):A.employerB.employeeC.employmentD.employedÔ (4):A.becauseB.despiteC.duringD.because ofÔ (5):A.These trainersB.These applicantsC.These recordsD.These shiftsÔ (6):A.atB.withC.forD.on",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank. online shop assistants wanted bright art supplies is recruiting three part-time assistants for an eight-week project. applicants with experience of checking orders or arranging products should explain how that experience is (1) [blank 1] to the advertised duties. send your application (2) [blank 2] email by 12 september. successful applicants will be (3) [blank 3] to check order details, prepare packages and record completed orders. accuracy matters (4) [blank 4] an incorrect product code can result in the wrong item being sent to a customer. each completed order is entered on a record showing its number, contents and delivery address. (5) [blank 5] help staff check what has been prepared before packages leave the shop. assistants receive an hourly wage. they may also receive a bonus based (6) [blank 6] the accuracy of their completed orders. the manager explains the targets before the project begins.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.relevantb.reliablec.flexibled.availableô (2):a.atb.withc.byd.onô (3):a.employerb.employeec.employmentd.employedô (4):a.becauseb.despitec.duringd.because ofô (5):a.these trainersb.these applicantsc.these recordsd.these shiftsô (6):a.atb.withc.ford.on",
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank. online shop assistants wanted bright art supplies is recruiting three part-time assistants for an eight-week project. applicants with experience of checking orders or arranging products should explain how that experience is (1) {#1} to the advertised duties. send your application (2) {#2} email by 12 september. successful applicants will be (3) {#3} to check order details, prepare packages and record completed orders. accuracy matters (4) {#4} an incorrect product code can result in the wrong item being sent to a customer. each completed order is entered on a record showing its number, contents and delivery address. (5) {#5} help staff check what has been prepared before packages leave the shop. assistants receive an hourly wage. they may also receive a bonus based (6) {#6} the accuracy of their completed orders. the manager explains the targets before the project begins.",
+      "letter": "",
+      "answer": "relevant",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "relevant",
+          "exact_text": "relevant",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "by",
+          "exact_text": "by",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "employed",
+          "exact_text": "employed",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "because",
+          "exact_text": "because",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "These records",
+          "exact_text": "These records",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "on",
+          "exact_text": "on",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-1992272-2",
+      "questionId": "question-1992272-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following vacancy announcement and choose the option that best fits each numbered blank. HELP ADULT LEARNERS BUILD CONFIDENCE Westside Community Centre needs part-time teaching assistants for its beginner English classes. Applicants need neither a teaching qualification (7) [Blank 7] previous classroom experience. Training will be provided. Assistants help learners follow instructions, organise classroom materials and support activities planned by the teacher. Supporting a large group can be (8) [Blank 8] , especially when several learners need help at once. However, many assistants find the work (9) [Blank 9] . Seeing a nervous learner become more confident gives them a strong sense of satisfaction. Assistants should build good working relationships (10) [Blank 10] teachers and communicate clearly about classroom tasks. The post is part-time, (11) [Blank 11] it still requires careful preparation before each lesson. Applicants must send a short letter describing their interest and any relevant experience of helping others. (12) [Blank 12] should include an example showing how they worked successfully with a group.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.norB.andC.butD.orÔ (8):A.challengingB.availableC.casualD.relevantÔ (9):A.lonelyB.rewardingC.repetitiveD.temporaryÔ (10):A.toB.withC.onD.forÔ (11):A.norB.orC.butD.forÔ (12):A.This interviewB.This letterC.This timetableD.This classroom",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following vacancy announcement and choose the option that best fits each numbered blank. help adult learners build confidence westside community centre needs part-time teaching assistants for its beginner english classes. applicants need neither a teaching qualification (7) [blank 7] previous classroom experience. training will be provided. assistants help learners follow instructions, organise classroom materials and support activities planned by the teacher. supporting a large group can be (8) [blank 8] , especially when several learners need help at once. however, many assistants find the work (9) [blank 9] . seeing a nervous learner become more confident gives them a strong sense of satisfaction. assistants should build good working relationships (10) [blank 10] teachers and communicate clearly about classroom tasks. the post is part-time, (11) [blank 11] it still requires careful preparation before each lesson. applicants must send a short letter describing their interest and any relevant experience of helping others. (12) [blank 12] should include an example showing how they worked successfully with a group.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.norb.andc.butd.orô (8):a.challengingb.availablec.casuald.relevantô (9):a.lonelyb.rewardingc.repetitived.temporaryô (10):a.tob.withc.ond.forô (11):a.norb.orc.butd.forô (12):a.this interviewb.this letterc.this timetabled.this classroom",
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following vacancy announcement and choose the option that best fits each numbered blank. help adult learners build confidence westside community centre needs part-time teaching assistants for its beginner english classes. applicants need neither a teaching qualification (7) {#1} previous classroom experience. training will be provided. assistants help learners follow instructions, organise classroom materials and support activities planned by the teacher. supporting a large group can be (8) {#2}, especially when several learners need help at once. however, many assistants find the work (9) {#3}. seeing a nervous learner become more confident gives them a strong sense of satisfaction. assistants should build good working relationships (10) {#4} teachers and communicate clearly about classroom tasks. the post is part-time, (11) {#5} it still requires careful preparation before each lesson. applicants must send a short letter describing their interest and any relevant experience of helping others. (12) {#6} should include an example showing how they worked successfully with a group.",
+      "letter": "",
+      "answer": "nor",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "nor",
+          "exact_text": "nor",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "challenging",
+          "exact_text": "challenging",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "rewarding",
+          "exact_text": "rewarding",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "with",
+          "exact_text": "with",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "but",
+          "exact_text": "but",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "This letter",
+          "exact_text": "This letter",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "question-1992272-3",
+      "questionId": "question-1992272-3",
+      "questionNumber": 3,
+      "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and choose the letter A, B, C, or D to indicate the option that best fits each numbered blank. When Tuan became a part-time assistant at a community music venue, he expected the work to involve little more than checking tickets. He soon discovered that visitors also needed directions and information about events. Each assistant has to check tickets and answer questions, (13) ______. The team shares updated event information each afternoon (14) ______. For example, a talk may be moved to a different room shortly before it begins. Assistants need to know about such changes before directing visitors. The instructions are clear, (15) ______. During busy periods, an experienced colleague stays nearby to help newcomers deal with unfamiliar requests. One evening, a visitor asked Tuan about a room change that was not on his information sheet. Instead of guessing, he checked with the event coordinator. (16) ______. The visitor then received accurate directions. Tuan enjoys seeing visitors find their way after he helps them. He has also learned to communicate with colleagues and pay closer attention to details. When discussing the job at school, he wants to present a balanced opinion. (17) ______. Question 13.A. but the job involves neither accuracy nor communicationB. so the job calls for both accuracy and clear communicationC. for the job requires no attention to visitors' questionsD. or assistants can ignore the information printed on ticketsWrite A, B, C, or D - [Blank 1] Question 14.A. unless the programme changes at short noticeB. although no details of the programme ever changeC. so that the programme changed the previous eveningD. because the programme can change at short noticeWrite A, B, C, or D - [Blank 2] Question 15.A. for no experienced worker is available to helpB. or newcomers already know every procedureC. but new staff may still need supportD. so newcomers must never ask questionsWrite A, B, C, or D - [Blank 3] Question 16.A. This prevents a guess from becoming incorrect guidance for a visitor.B. This allows an assistant to change the programme without asking anyone.C. This means visitors should find their own way without receiving assistance.D. This proves that written information is unnecessary for all future events.Write A, B, C, or D - [Blank 4] Question 17.A. \"The job is easy because visitors never need anything beyond ticket checks.\"B. \"The job is unsuitable because asking a colleague for help shows failure.\"C. \"The work is challenging, but helping visitors and learning skills make it rewarding.\"D. \"The work is repetitive, so communication and attention to detail are unnecessary.\"Write A, B, C, or D - [Blank 5]",
+      "questionKey": "part 2 — passage completion questions 13–17 read the following passage and choose the letter a, b, c, or d to indicate the option that best fits each numbered blank. when tuan became a part-time assistant at a community music venue, he expected the work to involve little more than checking tickets. he soon discovered that visitors also needed directions and information about events. each assistant has to check tickets and answer questions, (13) ______. the team shares updated event information each afternoon (14) ______. for example, a talk may be moved to a different room shortly before it begins. assistants need to know about such changes before directing visitors. the instructions are clear, (15) ______. during busy periods, an experienced colleague stays nearby to help newcomers deal with unfamiliar requests. one evening, a visitor asked tuan about a room change that was not on his information sheet. instead of guessing, he checked with the event coordinator. (16) ______. the visitor then received accurate directions. tuan enjoys seeing visitors find their way after he helps them. he has also learned to communicate with colleagues and pay closer attention to details. when discussing the job at school, he wants to present a balanced opinion. (17) ______. question 13.a. but the job involves neither accuracy nor communicationb. so the job calls for both accuracy and clear communicationc. for the job requires no attention to visitors' questionsd. or assistants can ignore the information printed on ticketswrite a, b, c, or d - [blank 1] question 14.a. unless the programme changes at short noticeb. although no details of the programme ever changec. so that the programme changed the previous eveningd. because the programme can change at short noticewrite a, b, c, or d - [blank 2] question 15.a. for no experienced worker is available to helpb. or newcomers already know every procedurec. but new staff may still need supportd. so newcomers must never ask questionswrite a, b, c, or d - [blank 3] question 16.a. this prevents a guess from becoming incorrect guidance for a visitor.b. this allows an assistant to change the programme without asking anyone.c. this means visitors should find their own way without receiving assistance.d. this proves that written information is unnecessary for all future events.write a, b, c, or d - [blank 4] question 17.a. \"the job is easy because visitors never need anything beyond ticket checks.\"b. \"the job is unsuitable because asking a colleague for help shows failure.\"c. \"the work is challenging, but helping visitors and learning skills make it rewarding.\"d. \"the work is repetitive, so communication and attention to detail are unnecessary.\"write a, b, c, or d - [blank 5]",
+      "legacyQKey": "part 2 — passage completion questions 13–17 read the following passage and choose the letter a, b, c, or d to indicate the option that best fits each numbered blank. when tuan became a part-time assistant at a community music venue, he expected the work to involve little more than checking tickets. he soon discovered that visitors also needed directions and information about events. each assistant has to check tickets and answer questions, (13) ______. the team shares updated event information each afternoon (14) ______. for example, a talk may be moved to a different room shortly before it begins. assistants need to know about such changes before directing visitors. the instructions are clear, (15) ______. during busy periods, an experienced colleague stays nearby to help newcomers deal with unfamiliar requests. one evening, a visitor asked tuan about a room change that was not on his information sheet. instead of guessing, he checked with the event coordinator. (16) ______. the visitor then received accurate directions. tuan enjoys seeing visitors find their way after he helps them. he has also learned to communicate with colleagues and pay closer attention to details. when discussing the job at school, he wants to present a balanced opinion. (17) ______. question 13.a. but the job involves neither accuracy nor communicationb. so the job calls for both accuracy and clear communicationc. for the job requires no attention to visitors' questionsd. or assistants can ignore the information printed on ticketswrite a, b, c, or d - {#1} question 14.a. unless the programme changes at short noticeb. although no details of the programme ever changec. so that the programme changed the previous eveningd. because the programme can change at short noticewrite a, b, c, or d - {#2} question 15.a. for no experienced worker is available to helpb. or newcomers already know every procedurec. but new staff may still need supportd. so newcomers must never ask questionswrite a, b, c, or d - {#3} question 16.a. this prevents a guess from becoming incorrect guidance for a visitor.b. this allows an assistant to change the programme without asking anyone.c. this means visitors should find their own way without receiving assistance.d. this proves that written information is unnecessary for all future events.write a, b, c, or d - {#4} question 17.a. \"the job is easy because visitors never need anything beyond ticket checks.\"b. \"the job is unsuitable because asking a colleague for help shows failure.\"c. \"the work is challenging, but helping visitors and learning skills make it rewarding.\"d. \"the work is repetitive, so communication and attention to detail are unnecessary.\"write a, b, c, or d - {#5}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        },
+        {
+          "index": 1,
+          "value": "d"
+        },
+        {
+          "index": 2,
+          "value": "c"
+        },
+        {
+          "index": 3,
+          "value": "a"
+        },
+        {
+          "index": 4,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1992272-4",
+      "questionId": "question-1992272-4",
+      "questionNumber": 4,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. Question 18 a. Friend: Can you send the correct version now and briefly explain what happened?b. Friend: Then you've taken sensible steps to correct the mistake. Try not to keep worrying while you wait for a reply.c. Lina: I've just done that. I attached the complete letter and included a short apology.d. Lina: Thanks. I feel calmer now, and I'll check the attachment more carefully next time.e. Lina: I'm worried because I emailed the manager an unfinished application letter.A. e – a – b – c – dB. a – e – c – b – dC. e – c – a – b – dD. e – a – c – b – dWrite A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 18 a. friend: can you send the correct version now and briefly explain what happened?b. friend: then you've taken sensible steps to correct the mistake. try not to keep worrying while you wait for a reply.c. lina: i've just done that. i attached the complete letter and included a short apology.d. lina: thanks. i feel calmer now, and i'll check the attachment more carefully next time.e. lina: i'm worried because i emailed the manager an unfinished application letter.a. e – a – b – c – db. a – e – c – b – dc. e – c – a – b – dd. e – a – c – b – dwrite a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 18 a. friend: can you send the correct version now and briefly explain what happened?b. friend: then you've taken sensible steps to correct the mistake. try not to keep worrying while you wait for a reply.c. lina: i've just done that. i attached the complete letter and included a short apology.d. lina: thanks. i feel calmer now, and i'll check the attachment more carefully next time.e. lina: i'm worried because i emailed the manager an unfinished application letter.a. e – a – b – c – db. a – e – c – b – dc. e – c – a – b – dd. e – a – c – b – dwrite a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "d",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1992272-5",
+      "questionId": "question-1992272-5",
+      "questionNumber": 5,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. Question 19 a. Applicant: So if an accepted review gets only a hundred views, I still receive the basic payment?b. Applicant: Hello. Could you explain how payment works for the product-reviewer vacancy?c. Manager: That's right. The viewing target affects only the extra bonus, not the basic payment for an accepted review.d. Manager: Certainly. There is a fixed payment for each accepted review and an additional bonus if it reaches two hundred views.A. b – d – a – cB. b – a – d – cC. d – b – c – aD. b – d – c – aWrite A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 19 a. applicant: so if an accepted review gets only a hundred views, i still receive the basic payment?b. applicant: hello. could you explain how payment works for the product-reviewer vacancy?c. manager: that's right. the viewing target affects only the extra bonus, not the basic payment for an accepted review.d. manager: certainly. there is a fixed payment for each accepted review and an additional bonus if it reaches two hundred views.a. b – d – a – cb. b – a – d – cc. d – b – c – ad. b – d – c – awrite a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 19 a. applicant: so if an accepted review gets only a hundred views, i still receive the basic payment?b. applicant: hello. could you explain how payment works for the product-reviewer vacancy?c. manager: that's right. the viewing target affects only the extra bonus, not the basic payment for an accepted review.d. manager: certainly. there is a fixed payment for each accepted review and an additional bonus if it reaches two hundred views.a. b – d – a – cb. b – a – d – cc. d – b – c – ad. b – d – c – awrite a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "a",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1992272-6",
+      "questionId": "question-1992272-6",
+      "questionNumber": 6,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. Question 20 Dear Sir or Madam,a. Both skills would help me support your summer activities, and I am available throughout the advertised period.b. For this position, I have attached the CV requested in your advertisement.c. That activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. I am writing to apply for the summer activity assistant position at your community play centre.e. Along with my school details, it describes my experience of preparing game tables and helping children at a school event.Thank you for considering my application.Yours faithfully,An NguyenA. d – e – b – c – aB. d – b – e – c – aC. b – d – e – a – cD. d – b – c – e – aWrite A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 20 dear sir or madam,a. both skills would help me support your summer activities, and i am available throughout the advertised period.b. for this position, i have attached the cv requested in your advertisement.c. that activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. i am writing to apply for the summer activity assistant position at your community play centre.e. along with my school details, it describes my experience of preparing game tables and helping children at a school event.thank you for considering my application.yours faithfully,an nguyena. d – e – b – c – ab. d – b – e – c – ac. b – d – e – a – cd. d – b – c – e – awrite a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 20 dear sir or madam,a. both skills would help me support your summer activities, and i am available throughout the advertised period.b. for this position, i have attached the cv requested in your advertisement.c. that activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. i am writing to apply for the summer activity assistant position at your community play centre.e. along with my school details, it describes my experience of preparing game tables and helping children at a school event.thank you for considering my application.yours faithfully,an nguyena. d – e – b – c – ab. d – b – e – c – ac. b – d – e – a – cd. d – b – c – e – awrite a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1992272-7",
+      "questionId": "question-1992272-7",
+      "questionNumber": 7,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. Question 21 a. Mai: It might look relaxing from outside the water, but the job requires diving skills.b. Linh: You're right. Enjoying the setting would not be enough to meet that requirement.c. Linh: I think collecting golf balls from lakes would be relaxing because golf courses often look peaceful.d. Mai: So we agree that the setting may be attractive, while the work itself requires specialist skills.A. a – c – b – dB. c – b – a – dC. c – a – b – dD. b – a – c – dWrite A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 21 a. mai: it might look relaxing from outside the water, but the job requires diving skills.b. linh: you're right. enjoying the setting would not be enough to meet that requirement.c. linh: i think collecting golf balls from lakes would be relaxing because golf courses often look peaceful.d. mai: so we agree that the setting may be attractive, while the work itself requires specialist skills.a. a – c – b – db. c – b – a – dc. c – a – b – dd. b – a – c – dwrite a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 21 a. mai: it might look relaxing from outside the water, but the job requires diving skills.b. linh: you're right. enjoying the setting would not be enough to meet that requirement.c. linh: i think collecting golf balls from lakes would be relaxing because golf courses often look peaceful.d. mai: so we agree that the setting may be attractive, while the work itself requires specialist skills.a. a – c – b – db. c – b – a – dc. c – a – b – dd. b – a – c – dwrite a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1992272-8",
+      "questionId": "question-1992272-8",
+      "questionNumber": 8,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. Question 22 a. For Hanh, whose main goal is to practise spoken English at work, we recommend the language-club assistant role.b. This recommendation came from comparing two vacancies whose working hours both fit her timetable.c. The first, a data-sorting role, pays more but involves checking records with little conversation.d. Unlike that first role, the language-club position involves welcoming members and discussing activities in English.e. Thus, the lower-paying option better serves the goal identified at the beginning of our recommendation.A. a – b – c – d – eB. b – a – d – c – eC. a – c – b – e – dD. c – d – a – e – bWrite A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 22 a. for hanh, whose main goal is to practise spoken english at work, we recommend the language-club assistant role.b. this recommendation came from comparing two vacancies whose working hours both fit her timetable.c. the first, a data-sorting role, pays more but involves checking records with little conversation.d. unlike that first role, the language-club position involves welcoming members and discussing activities in english.e. thus, the lower-paying option better serves the goal identified at the beginning of our recommendation.a. a – b – c – d – eb. b – a – d – c – ec. a – c – b – e – dd. c – d – a – e – bwrite a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation choose the option that gives the correct order of the sentences or utterances to make a coherent exchange or text. question 22 a. for hanh, whose main goal is to practise spoken english at work, we recommend the language-club assistant role.b. this recommendation came from comparing two vacancies whose working hours both fit her timetable.c. the first, a data-sorting role, pays more but involves checking records with little conversation.d. unlike that first role, the language-club position involves welcoming members and discussing activities in english.e. thus, the lower-paying option better serves the goal identified at the beginning of our recommendation.a. a – b – c – d – eb. b – a – d – c – ec. a – c – b – e – dd. c – d – a – e – bwrite a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "a",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
