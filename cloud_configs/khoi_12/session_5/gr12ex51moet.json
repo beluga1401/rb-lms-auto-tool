@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "account_name": "Huỳnh Lê Phong Linh",
-    "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 5",
     "unit_key": "session_5",
     "quiz_title": "GR12EX51MOET",
     "quiz_key": "gr12ex51moet",
-    "cmid": "746665",
-    "course_id": "9692",
-    "repo_path": "cloud_configs/khoi_12/session_5/gr12ex51moet.json",
+    "cmid": "746660",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_12\/session_5\/gr12ex51moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
-    "question_count": 40,
-    "updated_at": "2026-11-24 12:30:01"
+    "score_pct": 100,
+    "question_count": 26,
+    "updated_at": "2026-11-30 22:16:48"
   },
   "answers": [
     {
@@ -605,6 +605,84 @@
       "selects": [],
       "verified_100": true,
       "dragdrops": []
+    },
+    {
+      "id": "question-1983290-11",
+      "questionId": "question-1983290-11",
+      "questionNumber": 11,
+      "question": "Read the section of the guide. Choose A, B, C, or D for each numbered blank. Question 1.A. reviewB. bonusC. enquiryD. vacancy Write A, B, C or D: [Blank 1] Question 2.A. shiftB. qualificationC. businessD. wage Write A, B, C or D: [Blank 1] Question 3.A. trainingB. qualificationC. requirementD. wage Write A, B, C or D: [Blank 1] Question 4.A. qualifyB. qualifiedC. qualificationD. qualifications Write A, B, C or D: [Blank 1] Question 5.A. ThereforeB. SimilarlyC. For instanceD. However Write A, B, C or D: [Blank 1]",
+      "questionKey": "read the section of the guide. choose a, b, c, or d for each numbered blank. question 1.a. reviewb. bonusc. enquiryd. vacancy write a, b, c or d: [blank 1] question 2.a. shiftb. qualificationc. businessd. wage write a, b, c or d: [blank 1] question 3.a. trainingb. qualificationc. requirementd. wage write a, b, c or d: [blank 1] question 4.a. qualifyb. qualifiedc. qualificationd. qualifications write a, b, c or d: [blank 1] question 5.a. thereforeb. similarlyc. for instanced. however write a, b, c or d: [blank 1]",
+      "legacyQKey": "read the section of the guide. choose a, b, c, or d for each numbered blank. question 1.a. reviewb. bonusc. enquiryd. vacancy write a, b, c or d: {#1}question 2.a. shiftb. qualificationc. businessd. wage write a, b, c or d: {#2}question 3.a. trainingb. qualificationc. requirementd. wage write a, b, c or d: {#3}question 4.a. qualifyb. qualifiedc. qualificationd. qualifications write a, b, c or d: {#4}question 5.a. thereforeb. similarlyc. for instanced. however write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "C",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C",
+          "questionNumber": 1
+        },
+        {
+          "index": 1,
+          "value": "A",
+          "questionNumber": 2
+        },
+        {
+          "index": 2,
+          "value": "D",
+          "questionNumber": 3
+        },
+        {
+          "index": 3,
+          "value": "B",
+          "questionNumber": 4
+        },
+        {
+          "index": 4,
+          "value": "D",
+          "questionNumber": 5
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1983290-12",
+      "questionId": "question-1983290-12",
+      "questionNumber": 12,
+      "question": "Read the section of the guide. Choose A, B, C, or D for each numbered blank. Question 6.A. relevantB. repetitiveC. rewardingD. flexible Write A, B, C or D: [Blank 6] Question 7.A. responsibilityB. responsiblyC. responsibleD. irresponsible Write A, B, C or D: [Blank 6] Question 8.A. unlessB. althoughC. so thatD. whereas Write A, B, C or D: [Blank 6] Question 9.A. CVB. bonusC. billD. vacancy Write A, B, C or D: [Blank 6] Question 10.A. NeverthelessB. For exampleC. SimilarlyD. Therefore Write A, B, C or D: [Blank 6]",
+      "questionKey": "read the section of the guide. choose a, b, c, or d for each numbered blank. question 6.a. relevantb. repetitivec. rewardingd. flexible write a, b, c or d: [blank 6] question 7.a. responsibilityb. responsiblyc. responsibled. irresponsible write a, b, c or d: [blank 6] question 8.a. unlessb. althoughc. so thatd. whereas write a, b, c or d: [blank 6] question 9.a. cvb. bonusc. billd. vacancy write a, b, c or d: [blank 6] question 10.a. neverthelessb. for examplec. similarlyd. therefore write a, b, c or d: [blank 6]",
+      "legacyQKey": "read the section of the guide. choose a, b, c, or d for each numbered blank. question 6.a. relevantb. repetitivec. rewardingd. flexible write a, b, c or d: {#1}question 7.a. responsibilityb. responsiblyc. responsibled. irresponsible write a, b, c or d: {#2}question 8.a. unlessb. althoughc. so thatd. whereas write a, b, c or d: {#3}question 9.a. cvb. bonusc. billd. vacancy write a, b, c or d: {#4}question 10.a. neverthelessb. for examplec. similarlyd. therefore write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A",
+          "questionNumber": 6
+        },
+        {
+          "index": 1,
+          "value": "B",
+          "questionNumber": 7
+        },
+        {
+          "index": 2,
+          "value": "C",
+          "questionNumber": 8
+        },
+        {
+          "index": 3,
+          "value": "A",
+          "questionNumber": 9
+        },
+        {
+          "index": 4,
+          "value": "D",
+          "questionNumber": 10
+        }
+      ],
+      "selects": []
     }
   ]
 }
