@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 22:13:47",
+  "updated_at": "2026-11-30 22:14:21",
   "total_configs": 106,
   "configs": [
     {
@@ -1173,24 +1173,6 @@
       "updated_at": "2026-11-11 20:10:57"
     },
     {
-      "account_name": "Vũ Thị Mỹ Chi",
-      "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
-      "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
-      "class_key": "khoi_12",
-      "grade_num": "12",
-      "unit_name": "SESSION 4_EXERCISES 34-48",
-      "unit_key": "session_4_exercises_34_48",
-      "quiz_title": "GR12EX47MOET",
-      "quiz_key": "gr12ex47moet",
-      "cmid": "746656",
-      "course_id": "11364",
-      "repo_path": "cloud_configs\/khoi_12\/session_4_exercises_34_48\/gr12ex47moet.json",
-      "score": "25.00\/25.00",
-      "score_pct": 100,
-      "question_count": 63,
-      "updated_at": "2026-11-15 19:15:10"
-    },
-    {
       "account_name": "Huỳnh Lê Phong Linh",
       "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
       "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
@@ -1909,6 +1891,24 @@
       "score_pct": 0,
       "question_count": 2,
       "updated_at": "2026-11-30 22:13:47"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 12",
+      "raw_class_name": "Khối 12",
+      "class_key": "khoi_12",
+      "grade_num": "12",
+      "unit_name": "SESSION 4_EXERCISES 34-48",
+      "unit_key": "session_4_exercises_34_48",
+      "quiz_title": "GR12EX47MOET",
+      "quiz_key": "gr12ex47moet",
+      "cmid": "746656",
+      "course_id": "11364",
+      "repo_path": "cloud_configs\/khoi_12\/session_4_exercises_34_48\/gr12ex47moet.json",
+      "score": "25.00\/25.00",
+      "score_pct": 100,
+      "question_count": 47,
+      "updated_at": "2026-11-30 22:14:21"
     }
   ]
 }
