@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_key": "khoi_12",
+    "grade_num": "12",
+    "unit_name": "SESSION 5",
+    "unit_key": "session_5",
+    "quiz_title": "GR12EX56MOET",
+    "quiz_key": "gr12ex56moet",
+    "cmid": "752920",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_12\/session_5\/gr12ex56moet.json",
+    "score": "1.00",
+    "score_pct": 0,
+    "question_count": 8,
+    "updated_at": "2026-11-30 20:45:11"
+  },
+  "answers": [
+    {
+      "id": "question-1998788-1",
+      "questionId": "question-1998788-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. SMALL CHANGES WHEN YOU SHOP You do not need to change everything at once to shop more responsibly. Start by choosing products with less (1) [Blank 1] , such as fruit sold without an extra plastic wrapper. Our shop cares (2) [Blank 2] reducing unnecessary waste. Clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. If you already have a suitable bag or box, bring it with you. These habits help (3) [Blank 3] natural resources, including the water and trees used to produce paper products. Use available materials (4) [Blank 4] rather than collecting more than you need. Some customers keep a folded shopping bag beside their front door, (5) [Blank 5] makes it easier to remember the bag before leaving home. Some products still need protective packaging. (6) [Blank 6] , we cannot remove every wrapper immediately. However, checking what you need and reusing what you already have are useful first steps.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.packagingB.equipmentC.leftoversD.compostÔ (2):A.withB.toC.atD.aboutÔ (3):A.saveB.displayC.deliverD.measureÔ (4):A.efficiencyB.inefficientC.efficientlyD.efficientÔ (5):A.whichB.whoC.whatD.thatÔ (6):A.HoweverB.ThereforeC.SimilarlyD.For example",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. small changes when you shop you do not need to change everything at once to shop more responsibly. start by choosing products with less (1) [blank 1] , such as fruit sold without an extra plastic wrapper. our shop cares (2) [blank 2] reducing unnecessary waste. clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. if you already have a suitable bag or box, bring it with you. these habits help (3) [blank 3] natural resources, including the water and trees used to produce paper products. use available materials (4) [blank 4] rather than collecting more than you need. some customers keep a folded shopping bag beside their front door, (5) [blank 5] makes it easier to remember the bag before leaving home. some products still need protective packaging. (6) [blank 6] , we cannot remove every wrapper immediately. however, checking what you need and reusing what you already have are useful first steps.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.packagingb.equipmentc.leftoversd.compostô (2):a.withb.toc.atd.aboutô (3):a.saveb.displayc.deliverd.measureô (4):a.efficiencyb.inefficientc.efficientlyd.efficientô (5):a.whichb.whoc.whatd.thatô (6):a.howeverb.thereforec.similarlyd.for example",
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. small changes when you shop you do not need to change everything at once to shop more responsibly. start by choosing products with less (1) {#1}, such as fruit sold without an extra plastic wrapper. our shop cares (2) {#2} reducing unnecessary waste. clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. if you already have a suitable bag or box, bring it with you. these habits help (3) {#3} natural resources, including the water and trees used to produce paper products. use available materials (4) {#4} rather than collecting more than you need. some customers keep a folded shopping bag beside their front door, (5) {#5} makes it easier to remember the bag before leaving home. some products still need protective packaging. (6) {#6}, we cannot remove every wrapper immediately. however, checking what you need and reusing what you already have are useful first steps.",
+      "letter": "",
+      "answer": "packaging",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "packaging",
+          "exact_text": "packaging",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "about",
+          "exact_text": "about",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "save",
+          "exact_text": "save",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "efficiently",
+          "exact_text": "efficiently",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "which",
+          "exact_text": "which",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "Therefore",
+          "exact_text": "Therefore",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-1998788-2",
+      "questionId": "question-1998788-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. NEIGHBOURHOOD DEVELOPMENT UPDATE The Eastbank information office has published an updated guide to local services. It explains where new facilities are located and includes details of (7) [Blank 7] housing for households with limited incomes. The guide also describes recent changes. Since 2019, the authorities (8) [Blank 8] several roads, and new bus stops now serve the eastern streets. Local (9) [Blank 9] can collect a free copy at the information office. The more people move here, (10) [Blank 10] the demand for transport becomes. Extra buses therefore operate during (11) [Blank 11] hour. (12) [Blank 12] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. Please check the travel information before setting out.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.affordableB.affordC.affordablyD.affordabilityÔ (8):A.expandB.are expandingC.have expandedD.had expandedÔ (9):A.residingB.residenceC.residentialD.residentsÔ (10):A.the higherB.as highC.higher and higherD.the highestÔ (11):A.rushB.speedC.busyD.crowdedÔ (12):A.SimilarlyB.ThereforeC.For exampleD.However",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (7) [blank 7] housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (8) [blank 8] several roads, and new bus stops now serve the eastern streets. local (9) [blank 9] can collect a free copy at the information office. the more people move here, (10) [blank 10] the demand for transport becomes. extra buses therefore operate during (11) [blank 11] hour. (12) [blank 12] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.affordableb.affordc.affordablyd.affordabilityô (8):a.expandb.are expandingc.have expandedd.had expandedô (9):a.residingb.residencec.residentiald.residentsô (10):a.the higherb.as highc.higher and higherd.the highestô (11):a.rushb.speedc.busyd.crowdedô (12):a.similarlyb.thereforec.for exampled.however",
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (7) {#1} housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (8) {#2} several roads, and new bus stops now serve the eastern streets. local (9) {#3} can collect a free copy at the information office. the more people move here, (10) {#4} the demand for transport becomes. extra buses therefore operate during (11) {#5} hour. (12) {#6}, the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.",
+      "letter": "",
+      "answer": "affordable",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "affordable",
+          "exact_text": "affordable",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "have expanded",
+          "exact_text": "have expanded",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "residents",
+          "exact_text": "residents",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "the higher",
+          "exact_text": "the higher",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "rush",
+          "exact_text": "rush",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "question-1998788-3",
+      "questionId": "question-1998788-3",
+      "questionNumber": 3,
+      "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and mark the letter A, B, C, or D to indicate the option that best fits each numbered blank from 13 to 17. The school canteen has reviewed the food left on students' plates at lunchtime. This report (13) ______. Staff observed that some students received more food than they wanted. Much of the uneaten food then entered the ordinary rubbish bins. The canteen should respond (14) ______ this problem by offering a smaller first serving while allowing students to ask for more. Students would still be able to eat enough. (15) ______. This arrangement would give them greater control over their portions without requiring them to predict exactly how hungry they would be. The report also considers collecting suitable fruit peels for a compost pile. However, this would address only one part of the problem. (16) ______. Moreover, not every kind of canteen waste would be suitable for the pile. The canteen would therefore need clear instructions about which materials could enter the compost collection. The recommended approach is to prevent avoidable leftovers first and deal appropriately with suitable waste that remains. (17) ______. Question 13.A. proposes ways to reduce food waste during school lunchesB. documents the food left after lunch without proposing any actionC. evaluates the results of a compost system already in useD. recommends changes to the lunch menu to reduce ingredient costs Write A, B, C or D: [Blank 1] Question 14.A. aboutB. onC. toD. for Write A, B, C or D: [Blank 13] Question 15.A. Those who remained hungry could request an additional servingB. Students would choose a fixed portion a week before eatingC. Larger first servings would be given to students expecting to stay hungryD. Additional servings would be distributed before students finished their first portions Write A, B, C or D: [Blank 3] Question 16.A. Composting peels would address waste by reducing the food initially servedB. Composting suitable peels would not prevent oversized servingsC. Collecting peels would replace the need to distinguish suitable materials from other leftoversD. Smaller first servings would make every remaining waste material suitable for composting Write A, B, C or D: [Blank 4] Question 17.A. Portion sizes should remain unchanged while fruit peels are collected separatelyB. Smaller portions should accompany compost collection of all remaining canteen wasteC. Flexible portions should accompany separate collection of suitable materialsD. Flexible portions should replace the separate collection of suitable fruit peels Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. the school canteen has reviewed the food left on students' plates at lunchtime. this report (13) ______. staff observed that some students received more food than they wanted. much of the uneaten food then entered the ordinary rubbish bins. the canteen should respond (14) ______ this problem by offering a smaller first serving while allowing students to ask for more. students would still be able to eat enough. (15) ______. this arrangement would give them greater control over their portions without requiring them to predict exactly how hungry they would be. the report also considers collecting suitable fruit peels for a compost pile. however, this would address only one part of the problem. (16) ______. moreover, not every kind of canteen waste would be suitable for the pile. the canteen would therefore need clear instructions about which materials could enter the compost collection. the recommended approach is to prevent avoidable leftovers first and deal appropriately with suitable waste that remains. (17) ______. question 13.a. proposes ways to reduce food waste during school lunchesb. documents the food left after lunch without proposing any actionc. evaluates the results of a compost system already in used. recommends changes to the lunch menu to reduce ingredient costs write a, b, c or d: [blank 1] question 14.a. aboutb. onc. tod. for write a, b, c or d: [blank 13] question 15.a. those who remained hungry could request an additional servingb. students would choose a fixed portion a week before eatingc. larger first servings would be given to students expecting to stay hungryd. additional servings would be distributed before students finished their first portions write a, b, c or d: [blank 3] question 16.a. composting peels would address waste by reducing the food initially servedb. composting suitable peels would not prevent oversized servingsc. collecting peels would replace the need to distinguish suitable materials from other leftoversd. smaller first servings would make every remaining waste material suitable for composting write a, b, c or d: [blank 4] question 17.a. portion sizes should remain unchanged while fruit peels are collected separatelyb. smaller portions should accompany compost collection of all remaining canteen wastec. flexible portions should accompany separate collection of suitable materialsd. flexible portions should replace the separate collection of suitable fruit peels write a, b, c or d: [blank 5]",
+      "legacyQKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. the school canteen has reviewed the food left on students' plates at lunchtime. this report (13) ______. staff observed that some students received more food than they wanted. much of the uneaten food then entered the ordinary rubbish bins. the canteen should respond (14) ______ this problem by offering a smaller first serving while allowing students to ask for more. students would still be able to eat enough. (15) ______. this arrangement would give them greater control over their portions without requiring them to predict exactly how hungry they would be. the report also considers collecting suitable fruit peels for a compost pile. however, this would address only one part of the problem. (16) ______. moreover, not every kind of canteen waste would be suitable for the pile. the canteen would therefore need clear instructions about which materials could enter the compost collection. the recommended approach is to prevent avoidable leftovers first and deal appropriately with suitable waste that remains. (17) ______. question 13.a. proposes ways to reduce food waste during school lunchesb. documents the food left after lunch without proposing any actionc. evaluates the results of a compost system already in used. recommends changes to the lunch menu to reduce ingredient costs write a, b, c or d: {#1} question 14.a. aboutb. onc. tod. for write a, b, c or d: {#2} question 15.a. those who remained hungry could request an additional servingb. students would choose a fixed portion a week before eatingc. larger first servings would be given to students expecting to stay hungryd. additional servings would be distributed before students finished their first portions write a, b, c or d: {#3} question 16.a. composting peels would address waste by reducing the food initially servedb. composting suitable peels would not prevent oversized servingsc. collecting peels would replace the need to distinguish suitable materials from other leftoversd. smaller first servings would make every remaining waste material suitable for composting write a, b, c or d: {#4} question 17.a. portion sizes should remain unchanged while fruit peels are collected separatelyb. smaller portions should accompany compost collection of all remaining canteen wastec. flexible portions should accompany separate collection of suitable materialsd. flexible portions should replace the separate collection of suitable fruit peels write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        },
+        {
+          "index": 1,
+          "value": "C",
+          "questionNumber": 13
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        },
+        {
+          "index": 4,
+          "value": "C"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1998788-8",
+      "questionId": "question-1998788-8",
+      "questionNumber": 4,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question Dear Ms Hoa,a. The more suitable option is the flat near the station; it costs more but offers a shorter bus journey to my school.b. I have checked the two housing options you sent me, and one of them seems particularly suitable.c. Saving those forty minutes each day is my main reason for asking to view that flat before making a decision.d. That shorter journey would save me about forty minutes each day, which matters because my classes start early.Yours sincerely,LinhA. b – a – d – cB. b – a – c – dC. a – d – b – cD. b – d – c – a Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question dear ms hoa,a. the more suitable option is the flat near the station; it costs more but offers a shorter bus journey to my school.b. i have checked the two housing options you sent me, and one of them seems particularly suitable.c. saving those forty minutes each day is my main reason for asking to view that flat before making a decision.d. that shorter journey would save me about forty minutes each day, which matters because my classes start early.yours sincerely,linha. b – a – d – cb. b – a – c – dc. a – d – b – cd. b – d – c – a write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question dear ms hoa,a. the more suitable option is the flat near the station; it costs more but offers a shorter bus journey to my school.b. i have checked the two housing options you sent me, and one of them seems particularly suitable.c. saving those forty minutes each day is my main reason for asking to view that flat before making a decision.d. that shorter journey would save me about forty minutes each day, which matters because my classes start early.yours sincerely,linha. b – a – d – cb. b – a – c – dc. a – d – b – cd. b – d – c – a write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1998788-5",
+      "questionId": "question-1998788-5",
+      "questionNumber": 5,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Between 2010 and 2020, it then climbed from 25 to 40 per cent.b. The graph compares urban population shares in Bellford from 2000 to 2020.c. This final figure was twice the percentage recorded at the start of 2000.d. In the first decade of this upward trend, the share rose from 20 to 25 per cent.e. Overall, there was an upward trend throughout the period, with faster growth in the second decade. The details below show this change.A. b – e – a – d – cB. b – d – e – c – aC. b – e – d – a – cD. d – b – a – e – c Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. between 2010 and 2020, it then climbed from 25 to 40 per cent.b. the graph compares urban population shares in bellford from 2000 to 2020.c. this final figure was twice the percentage recorded at the start of 2000.d. in the first decade of this upward trend, the share rose from 20 to 25 per cent.e. overall, there was an upward trend throughout the period, with faster growth in the second decade. the details below show this change.a. b – e – a – d – cb. b – d – e – c – ac. b – e – d – a – cd. d – b – a – e – c write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. between 2010 and 2020, it then climbed from 25 to 40 per cent.b. the graph compares urban population shares in bellford from 2000 to 2020.c. this final figure was twice the percentage recorded at the start of 2000.d. in the first decade of this upward trend, the share rose from 20 to 25 per cent.e. overall, there was an upward trend throughout the period, with faster growth in the second decade. the details below show this change.a. b – e – a – d – cb. b – d – e – c – ac. b – e – d – a – cd. d – b – a – e – c write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "C",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1998788-7",
+      "questionId": "question-1998788-7",
+      "questionNumber": 6,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Huy: Then we should include the collection plan when we present the proposal.b. Lan: Do you think the committee will support decorations that can be used again?c. Lan: Agreed. That should help them judge whether the idea is practical.d. Huy: I think they will, provided we explain who will collect and store them afterwards.A. b – a – d – cB. d – b – c – aC. a – c – b – dD. b – d – a – c Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. huy: then we should include the collection plan when we present the proposal.b. lan: do you think the committee will support decorations that can be used again?c. lan: agreed. that should help them judge whether the idea is practical.d. huy: i think they will, provided we explain who will collect and store them afterwards.a. b – a – d – cb. d – b – c – ac. a – c – b – dd. b – d – a – c write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. huy: then we should include the collection plan when we present the proposal.b. lan: do you think the committee will support decorations that can be used again?c. lan: agreed. that should help them judge whether the idea is practical.d. huy: i think they will, provided we explain who will collect and store them afterwards.a. b – a – d – cb. d – b – c – ac. a – c – b – dd. b – d – a – c write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1998788-4",
+      "questionId": "question-1998788-4",
+      "questionNumber": 7,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. The shops on the ground floors of these blocks have brought everyday services closer to residents.b. Until five years ago, Dock Lane contained several disused storage yards.c. Those yards have since been replaced by two blocks of flats.d. This easier access has particularly helped residents who do not own a vehicle. A. d – b – a – cB. b – d – c – aC. c – a – b – dD. b – c – a – d Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. the shops on the ground floors of these blocks have brought everyday services closer to residents.b. until five years ago, dock lane contained several disused storage yards.c. those yards have since been replaced by two blocks of flats.d. this easier access has particularly helped residents who do not own a vehicle. a. d – b – a – cb. b – d – c – ac. c – a – b – dd. b – c – a – d write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. the shops on the ground floors of these blocks have brought everyday services closer to residents.b. until five years ago, dock lane contained several disused storage yards.c. those yards have since been replaced by two blocks of flats.d. this easier access has particularly helped residents who do not own a vehicle. a. d – b – a – cb. b – d – c – ac. c – a – b – dd. b – c – a – d write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1998788-6",
+      "questionId": "question-1998788-6",
+      "questionNumber": 8,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Manager: Which entrance are the drivers using?b. Tenant: Excuse me, I want to complain about deliveries made after ten at night.c. Manager: I'm sorry. I'll ask the drivers to use the front entrance and arrive before nine.d. Tenant: The side entrance below my window. Their engines keep me awake.e. Tenant: Thank you. That should prevent the noise from disturbing me so late.A. b – a – d – e – cB. b – a – d – c – eC. a – b – e – c – dD. b – d – a – c – e Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. manager: which entrance are the drivers using?b. tenant: excuse me, i want to complain about deliveries made after ten at night.c. manager: i'm sorry. i'll ask the drivers to use the front entrance and arrive before nine.d. tenant: the side entrance below my window. their engines keep me awake.e. tenant: thank you. that should prevent the noise from disturbing me so late.a. b – a – d – e – cb. b – a – d – c – ec. a – b – e – c – dd. b – d – a – c – e write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. manager: which entrance are the drivers using?b. tenant: excuse me, i want to complain about deliveries made after ten at night.c. manager: i'm sorry. i'll ask the drivers to use the front entrance and arrive before nine.d. tenant: the side entrance below my window. their engines keep me awake.e. tenant: thank you. that should prevent the noise from disturbing me so late.a. b – a – d – e – cb. b – a – d – c – ec. a – b – e – c – dd. b – d – a – c – e write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "B",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
