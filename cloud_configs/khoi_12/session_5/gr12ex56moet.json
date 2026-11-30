@@ -1,8 +1,8 @@
 {
   "metadata": {
     "account_name": "Student_Mobile",
-    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 5",
@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_12\/session_5\/gr12ex56moet.json",
     "score": "1.00",
     "score_pct": 0,
-    "question_count": 8,
-    "updated_at": "2026-11-30 20:45:11"
+    "question_count": 10,
+    "updated_at": "2026-11-30 20:51:53"
   },
   "answers": [
     {
@@ -254,6 +254,118 @@
         }
       ],
       "selects": []
+    },
+    {
+      "id": "question-2000483-1",
+      "questionId": "question-2000483-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. SMALL CHANGES WHEN YOU SHOP You do not need to change everything at once to shop more responsibly. Start by choosing products with less (1) [Blank 1] , such as fruit sold without an extra plastic wrapper. Our shop cares (2) [Blank 2] reducing unnecessary waste. Clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. If you already have a suitable bag or box, bring it with you. These habits help (3) [Blank 3] natural resources, including the water and trees used to produce paper products. Use available materials (4) [Blank 4] rather than collecting more than you need. Some customers keep a folded shopping bag beside their front door, (5) [Blank 5] makes it easier to remember the bag before leaving home. Some products still need protective packaging. (6) [Blank 6] , we cannot remove every wrapper immediately. However, checking what you need and reusing what you already have are useful first steps.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.packagingB.equipmentC.compostD.leftoversÔ (2):A.atB.withC.aboutD.toÔ (3):A.displayB.saveC.measureD.deliverÔ (4):A.inefficientB.efficientlyC.efficientD.efficiencyÔ (5):A.whatB.whichC.thatD.whoÔ (6):A.ThereforeB.SimilarlyC.HoweverD.For example",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. small changes when you shop you do not need to change everything at once to shop more responsibly. start by choosing products with less (1) [blank 1] , such as fruit sold without an extra plastic wrapper. our shop cares (2) [blank 2] reducing unnecessary waste. clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. if you already have a suitable bag or box, bring it with you. these habits help (3) [blank 3] natural resources, including the water and trees used to produce paper products. use available materials (4) [blank 4] rather than collecting more than you need. some customers keep a folded shopping bag beside their front door, (5) [blank 5] makes it easier to remember the bag before leaving home. some products still need protective packaging. (6) [blank 6] , we cannot remove every wrapper immediately. however, checking what you need and reusing what you already have are useful first steps.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.packagingb.equipmentc.compostd.leftoversô (2):a.atb.withc.aboutd.toô (3):a.displayb.savec.measured.deliverô (4):a.inefficientb.efficientlyc.efficientd.efficiencyô (5):a.whatb.whichc.thatd.whoô (6):a.thereforeb.similarlyc.howeverd.for example",
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following shopping guide and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. small changes when you shop you do not need to change everything at once to shop more responsibly. start by choosing products with less (1) {#1}, such as fruit sold without an extra plastic wrapper. our shop cares (2) {#2} reducing unnecessary waste. clean cardboard boxes are available near the checkout, so customers can carry their purchases without taking a new plastic bag. if you already have a suitable bag or box, bring it with you. these habits help (3) {#3} natural resources, including the water and trees used to produce paper products. use available materials (4) {#4} rather than collecting more than you need. some customers keep a folded shopping bag beside their front door, (5) {#5} makes it easier to remember the bag before leaving home. some products still need protective packaging. (6) {#6}, we cannot remove every wrapper immediately. however, checking what you need and reusing what you already have are useful first steps.",
+      "letter": "",
+      "answer": "packaging",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "packaging",
+          "exact_text": "packaging",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "about",
+          "exact_text": "about",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "save",
+          "exact_text": "save",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "efficiently",
+          "exact_text": "efficiently",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "which",
+          "exact_text": "which",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "Therefore",
+          "exact_text": "Therefore",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2000483-2",
+      "questionId": "question-2000483-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. NEIGHBOURHOOD DEVELOPMENT UPDATE The Eastbank information office has published an updated guide to local services. It explains where new facilities are located and includes details of (7) [Blank 7] housing for households with limited incomes. The guide also describes recent changes. Since 2019, the authorities (8) [Blank 8] several roads, and new bus stops now serve the eastern streets. Local (9) [Blank 9] can collect a free copy at the information office. The more people move here, (10) [Blank 10] the demand for transport becomes. Extra buses therefore operate during (11) [Blank 11] hour. (12) [Blank 12] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. Please check the travel information before setting out.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.affordablyB.affordableC.affordD.affordabilityÔ (8):A.have expandedB.expandC.are expandingD.had expandedÔ (9):A.residentialB.residenceC.residentsD.residingÔ (10):A.the higherB.the highestC.as highD.higher and higherÔ (11):A.rushB.speedC.crowdedD.busyÔ (12):A.ThereforeB.SimilarlyC.HoweverD.For example",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (7) [blank 7] housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (8) [blank 8] several roads, and new bus stops now serve the eastern streets. local (9) [blank 9] can collect a free copy at the information office. the more people move here, (10) [blank 10] the demand for transport becomes. extra buses therefore operate during (11) [blank 11] hour. (12) [blank 12] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.affordablyb.affordablec.affordd.affordabilityô (8):a.have expandedb.expandc.are expandingd.had expandedô (9):a.residentialb.residencec.residentsd.residingô (10):a.the higherb.the highestc.as highd.higher and higherô (11):a.rushb.speedc.crowdedd.busyô (12):a.thereforeb.similarlyc.howeverd.for example",
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (7) {#1} housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (8) {#2} several roads, and new bus stops now serve the eastern streets. local (9) {#3} can collect a free copy at the information office. the more people move here, (10) {#4} the demand for transport becomes. extra buses therefore operate during (11) {#5} hour. (12) {#6}, the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.",
+      "letter": "",
+      "answer": "affordable",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "affordable",
+          "exact_text": "affordable",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "have expanded",
+          "exact_text": "have expanded",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "residents",
+          "exact_text": "residents",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "the higher",
+          "exact_text": "the higher",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "rush",
+          "exact_text": "rush",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
     }
   ]
 }
