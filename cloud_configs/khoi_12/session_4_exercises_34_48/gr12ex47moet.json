@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "account_name": "Vũ Thị Mỹ Chi",
-    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 4_EXERCISES 34-48",
@@ -11,11 +11,11 @@
     "quiz_key": "gr12ex47moet",
     "cmid": "746656",
     "course_id": "11364",
-    "repo_path": "cloud_configs/khoi_12/session_4_exercises_34_48/gr12ex47moet.json",
-    "score": "25.00/25.00",
-    "score_pct": 100.0,
-    "question_count": 63,
-    "updated_at": "2026-11-15 19:15:10"
+    "repo_path": "cloud_configs\/khoi_12\/session_4_exercises_34_48\/gr12ex47moet.json",
+    "score": "25.00\/25.00",
+    "score_pct": 100,
+    "question_count": 47,
+    "updated_at": "2026-11-30 22:14:21"
   },
   "answers": [
     {
@@ -34,7 +34,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.some farmers ______ farm animals such as cows, goats and sheep.",
       "letter": "B",
-      "rightAnswer": "raise"
+      "rightAnswer": "raise",
+      "verified_100": true
     },
     {
       "id": "question-1972996-2",
@@ -52,7 +53,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.coal, oil and natural gas are commonly described as fossil ______.",
       "letter": "C",
-      "rightAnswer": "fuels"
+      "rightAnswer": "fuels",
+      "verified_100": true
     },
     {
       "id": "question-1972996-8",
@@ -70,7 +72,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.to clear farmland, people may ______ standing trees by cutting through their trunks.",
       "letter": "D",
-      "rightAnswer": "cut down"
+      "rightAnswer": "cut down",
+      "verified_100": true
     },
     {
       "id": "question-1972996-4",
@@ -88,7 +91,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.smoke from indoor solid-fuel stoves can contribute to household air ______.",
       "letter": "A",
-      "rightAnswer": "pollution"
+      "rightAnswer": "pollution",
+      "verified_100": true
     },
     {
       "id": "question-1972996-3",
@@ -106,7 +110,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.the clil discussion examined the environmental ______ of farming.",
       "letter": "D",
-      "rightAnswer": "impact"
+      "rightAnswer": "impact",
+      "verified_100": true
     },
     {
       "id": "question-1972996-1",
@@ -124,7 +129,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.carbon dioxide and methane are examples of greenhouse ______.",
       "letter": "A",
-      "rightAnswer": "gases"
+      "rightAnswer": "gases",
+      "verified_100": true
     },
     {
       "id": "question-1972996-10",
@@ -142,7 +148,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.without enough paper for the green fair leaflets, the group could ______ of supplies.",
       "letter": "C",
-      "rightAnswer": "run out"
+      "rightAnswer": "run out",
+      "verified_100": true
     },
     {
       "id": "question-1972996-9",
@@ -160,7 +167,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.if the household burns all its stored coal, it will ______ the supply.",
       "letter": "C",
-      "rightAnswer": "use up"
+      "rightAnswer": "use up",
+      "verified_100": true
     },
     {
       "id": "question-1972996-6",
@@ -178,7 +186,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.one climate action is to ______ the forests from damage.",
       "letter": "A",
-      "rightAnswer": "protect"
+      "rightAnswer": "protect",
+      "verified_100": true
     },
     {
       "id": "question-1972996-5",
@@ -196,7 +205,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that best completes each sentence.the group suggested measures to reduce greenhouse gas ______.",
       "letter": "A",
-      "rightAnswer": "emissions"
+      "rightAnswer": "emissions",
+      "verified_100": true
     },
     {
       "id": "question-1972996-20",
@@ -214,7 +224,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the classroom conference brought together ______ representatives from different countries.",
       "letter": "C",
-      "rightAnswer": "national"
+      "rightAnswer": "national",
+      "verified_100": true
     },
     {
       "id": "question-1972996-13",
@@ -232,7 +243,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the proposed changes could contribute to a ______ in emissions.",
       "letter": "D",
-      "rightAnswer": "reduction"
+      "rightAnswer": "reduction",
+      "verified_100": true
     },
     {
       "id": "question-1972996-12",
@@ -250,7 +262,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the leaflet explains the ______ impact of open waste burning.",
       "letter": "B",
-      "rightAnswer": "environmental"
+      "rightAnswer": "environmental",
+      "verified_100": true
     },
     {
       "id": "question-1972996-11",
@@ -268,7 +281,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the recorded greenhouse gas ______ were compared in the classroom report.",
       "letter": "A",
-      "rightAnswer": "emissions"
+      "rightAnswer": "emissions",
+      "verified_100": true
     },
     {
       "id": "question-1972996-15",
@@ -286,7 +300,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.wind and sunlight are examples of ______ energy sources.",
       "letter": "B",
-      "rightAnswer": "renewable"
+      "rightAnswer": "renewable",
+      "verified_100": true
     },
     {
       "id": "question-1972996-16",
@@ -304,7 +319,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the group discussed the ______ of forests from further damage.",
       "letter": "A",
-      "rightAnswer": "protection"
+      "rightAnswer": "protection",
+      "verified_100": true
     },
     {
       "id": "question-1972996-14",
@@ -322,7 +338,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.in the classroom role-play, each country selected one ______ to speak on its behalf.",
       "letter": "B",
-      "rightAnswer": "representative"
+      "rightAnswer": "representative",
+      "verified_100": true
     },
     {
       "id": "18",
@@ -337,7 +354,8 @@
       "questionNumber": 18,
       "question": "Choose A, B, C or D that gives the correct word form. Their chart provided an accurate ______ of the collected survey responses.",
       "answer": "representation ✓ “Representation” names the presentation of information.",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "id": "question-1972996-18",
@@ -355,7 +373,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the diagram illustrates the ______ of methane during some farming activities.",
       "letter": "A",
-      "rightAnswer": "emission"
+      "rightAnswer": "emission",
+      "verified_100": true
     },
     {
       "id": "question-1972996-17",
@@ -373,7 +392,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the students described open waste burning as ______ harmful.",
       "letter": "A",
-      "rightAnswer": "environmentally"
+      "rightAnswer": "environmentally",
+      "verified_100": true
     },
     {
       "answer": "d",
@@ -431,7 +451,8 @@
       "questionNumber": 1,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -499,7 +520,8 @@
       "questionNumber": 2,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "hire and pay someone",
@@ -515,7 +537,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the shop plans to employ two new assistants to welcome customers and organise products.",
       "questionNumber": 1,
       "rightAnswer": "The correct answer is: hire and pay someone",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "work offered irregularly or for short periods",
@@ -531,7 +554,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the shop contacts minh when it needs extra help for short periods. it does not offer him a permanent position. his employment is casual.",
       "questionNumber": 2,
       "rightAnswer": "The correct answer is: work offered irregularly or for short periods",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "a person who formally asks to be considered for a position",
@@ -547,7 +571,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.after sending her application letter and cv, linh waits to hear whether she will be invited for an interview. she is an applicant.",
       "questionNumber": 3,
       "rightAnswer": "The correct answer is: a person who formally asks to be considered for a position",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "am pleased at the prospect of receiving",
@@ -563,7 +588,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.at the end of her application letter, lan writes, \"i look forward to hearing from you.\"",
       "questionNumber": 4,
       "rightAnswer": "The correct answer is: am pleased at the prospect of receiving",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "the amount of money paid for each working hour",
@@ -579,7 +605,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the café calculates a server's basic pay by multiplying the hours worked by the hourly wage.",
       "questionNumber": 5,
       "rightAnswer": "The correct answer is: the amount of money paid for each working hour",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "a period of learning an occupation while working",
@@ -595,7 +622,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.during his apprenticeship, nam works alongside experienced staff and gradually learns how to carry out the occupation.",
       "questionNumber": 6,
       "rightAnswer": "The correct answer is: a period of learning an occupation while working",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "difficult but stimulating",
@@ -611,7 +639,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.as a teaching assistant, mai cannot use the same explanation with every child. she often has to find a new way to help a pupil understand. she finds the work challenging.",
       "questionNumber": 7,
       "rightAnswer": "The correct answer is: difficult but stimulating",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "instruction received at the workplace while performing tasks",
@@ -627,7 +656,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.on her first working days, a new server practises taking orders while an experienced colleague guides her. this is on-the-job training.",
       "questionNumber": 8,
       "rightAnswer": "The correct answer is: instruction received at the workplace while performing tasks",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "a necessary condition for the position",
@@ -643,7 +673,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the advertisement states that applicants must have a relevant academic qualification. this is a requirement.",
       "questionNumber": 9,
       "rightAnswer": "The correct answer is: a necessary condition for the position",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "a duty that someone is expected to perform",
@@ -659,7 +690,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.recording customers' orders accurately is one of a server's responsibilities.",
       "questionNumber": 10,
       "rightAnswer": "The correct answer is: a duty that someone is expected to perform",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "adaptable to different needs or circumstances",
@@ -675,7 +707,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the employer offers flexible working hours. with agreement, students can change their schedule when their class timetable changes.",
       "questionNumber": 11,
       "rightAnswer": "The correct answer is: adaptable to different needs or circumstances",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "extra money paid as a reward",
@@ -691,7 +724,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the company pays employees their regular salary each month. those who achieve their performance goals also receive a bonus.",
       "questionNumber": 12,
       "rightAnswer": "The correct answer is: extra money paid as a reward",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "experience directly connected with the position",
@@ -707,7 +741,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the teaching-assistant advertisement asks for experience with children. lan includes her volunteer work at a children's reading club because it is relevant experience.",
       "questionNumber": 13,
       "rightAnswer": "The correct answer is: experience directly connected with the position",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "an article giving an opinion about a product",
@@ -723,7 +758,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.the product tester writes a review explaining which features of the device work well and which need improvement.",
       "questionNumber": 14,
       "rightAnswer": "The correct answer is: an article giving an opinion about a product",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "personally satisfying",
@@ -739,7 +775,8 @@
       "questionKey": "choose a, b, c, or d to show the meaning of the bold word or phrase in each context.although the volunteer position is unpaid, hoa finds it rewarding when the children she helps become more confident readers.",
       "questionNumber": 15,
       "rightAnswer": "The correct answer is: personally satisfying",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "easy",
@@ -755,7 +792,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.learning to explain unfamiliar product features can be challenging for a new shop assistant.",
       "questionNumber": 16,
       "rightAnswer": "The correct answer is: easy",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "fixed",
@@ -771,7 +809,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.the shop offers flexible working hours that employees can adjust by agreement.",
       "questionNumber": 17,
       "rightAnswer": "The correct answer is: fixed",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "unsatisfying",
@@ -787,7 +826,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.helping children become confident readers makes the volunteer role rewarding.",
       "questionNumber": 18,
       "rightAnswer": "The correct answer is: unsatisfying",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "close off",
@@ -803,7 +843,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.developing communication skills may open up future job opportunities.",
       "questionNumber": 19,
       "rightAnswer": "The correct answer is: close off",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "permanent",
@@ -819,7 +860,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.minh does casual work when the shop needs extra help for short periods.",
       "questionNumber": 20,
       "rightAnswer": "The correct answer is: permanent",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "continue",
@@ -835,7 +877,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.nam considered whether to give up his work as an accountant.",
       "questionNumber": 21,
       "rightAnswer": "The correct answer is: continue",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "undemanding",
@@ -851,7 +894,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.the position is demanding because staff must maintain accuracy while dealing with many requests.",
       "questionNumber": 22,
       "rightAnswer": "The correct answer is: undemanding",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "poorly paid",
@@ -867,7 +911,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.nam hopes to find a well-paid position after completing his training.",
       "questionNumber": 23,
       "rightAnswer": "The correct answer is: poorly paid",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "unrelated",
@@ -883,7 +928,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.lan's experience helping children is relevant to the teaching-assistant position.",
       "questionNumber": 24,
       "rightAnswer": "The correct answer is: unrelated",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "answer": "full-time",
@@ -899,7 +945,8 @@
       "questionKey": "choose a, b, c, or d that is opposite in meaning to the bold word or phrase in its context.hoa wants a part-time job so that she can continue attending her classes.",
       "questionNumber": 25,
       "rightAnswer": "The correct answer is: full-time",
-      "selects": []
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
