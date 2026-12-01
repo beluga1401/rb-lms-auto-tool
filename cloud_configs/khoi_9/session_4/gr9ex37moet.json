@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "account_name": "Đào Khánh Hà",
-    "class_name": "Khối 9 (LGK LC-Lớp 9A1 (2026-2027))",
-    "raw_class_name": "LGK LC-Lớp 9A1 (2026-2027)",
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
     "class_key": "khoi_9",
     "grade_num": "9",
-    "unit_name": "SESSION 4",
-    "unit_key": "session_4",
+    "unit_name": "SESSION 4_EXERCISES 34-48",
+    "unit_key": "session_4_exercises_34_48",
     "quiz_title": "GR9EX37MOET",
     "quiz_key": "gr9ex37moet",
     "cmid": "743715",
-    "course_id": "4775",
-    "repo_path": "cloud_configs/khoi_9/session_4/gr9ex37moet.json",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_4\/gr9ex37moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
+    "score_pct": 100,
     "question_count": 20,
-    "updated_at": "2026-11-01 15:50:32"
+    "updated_at": "2026-12-01 19:46:07"
   },
   "answers": [
     {
@@ -34,7 +34,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.grandma described the traditional games she played during her school days. unlike today's computer games, those did not require electronic devices.",
       "letter": "B",
-      "rightAnswer": "Grandma's traditional games"
+      "rightAnswer": "Grandma's traditional games",
+      "verified_100": true
     },
     {
       "id": "question-1934534-5",
@@ -52,7 +53,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.older family members teach children how to follow important family customs. this helps keep those customs alive for future generations.",
       "letter": "C",
-      "rightAnswer": "teaching children how to follow family customs"
+      "rightAnswer": "teaching children how to follow family customs",
+      "verified_100": true
     },
     {
       "id": "question-1934534-6",
@@ -70,7 +72,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.lan stores her old family photographs away from sunlight and moisture. this helps prevent damage and keeps the pictures clear.",
       "letter": "A",
-      "rightAnswer": "storing photographs away from sunlight and moisture"
+      "rightAnswer": "storing photographs away from sunlight and moisture",
+      "verified_100": true
     },
     {
       "id": "question-1934534-3",
@@ -88,7 +91,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.the grandparents shared memories of old school days. they recalled walking to school and playing traditional games during their childhood. the students recorded these memories for their project.",
       "letter": "D",
-      "rightAnswer": "the grandparents"
+      "rightAnswer": "the grandparents",
+      "verified_100": true
     },
     {
       "id": "question-1934534-7",
@@ -106,7 +110,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.the passage describes worshipping ancestors and celebrating their death anniversaries. these are practices through which families remember earlier generations.",
       "letter": "D",
-      "rightAnswer": "worshipping ancestors and celebrating death anniversaries"
+      "rightAnswer": "worshipping ancestors and celebrating death anniversaries",
+      "verified_100": true
     },
     {
       "id": "question-1934534-4",
@@ -124,7 +129,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.the group listed rice, green beans, and pork as the basic ingredients of banh chung. they were written together under the heading \"ingredients\" on the group's poster.",
       "letter": "D",
-      "rightAnswer": "rice, green beans, and pork"
+      "rightAnswer": "rice, green beans, and pork",
+      "verified_100": true
     },
     {
       "id": "question-1934534-1",
@@ -142,7 +148,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.our group visited an old communal house near the village library. the guide explained that it was used for village meetings and traditional ceremonies.",
       "letter": "C",
-      "rightAnswer": "the communal house"
+      "rightAnswer": "the communal house",
+      "verified_100": true
     },
     {
       "id": "question-1934534-2",
@@ -160,7 +167,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.mai described a traditional dish in her presentation. she explained that it was prepared for special family occasions.",
       "letter": "D",
-      "rightAnswer": "the traditional dish"
+      "rightAnswer": "the traditional dish",
+      "verified_100": true
     },
     {
       "id": "question-1934534-8",
@@ -178,7 +186,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.the students collected photographs and drawings for their project. they selected four photographs showing their grandparents at school. these were placed in the centre of the poster.",
       "letter": "C",
-      "rightAnswer": "the four selected photographs"
+      "rightAnswer": "the four selected photographs",
+      "verified_100": true
     },
     {
       "id": "question-1934534-10",
@@ -196,7 +205,8 @@
       "dragdrops": [],
       "legacyQKey": "read each text. choose a, b, c, or d to identify what the bold reference word refers to.lan borrowed a book, which contains photographs of traditional vietnamese dishes. she used the photographs to prepare her cuisine presentation.",
       "letter": "C",
-      "rightAnswer": "the borrowed book"
+      "rightAnswer": "the borrowed book",
+      "verified_100": true
     },
     {
       "id": "question-1934534-20",
@@ -214,7 +224,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.although the communal house is old, it is well-preserved.",
       "letter": "C",
-      "rightAnswer": "The communal house remains in good condition despite its age."
+      "rightAnswer": "The communal house remains in good condition despite its age.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-11",
@@ -232,7 +243,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.we should preserve the communal house so that future generations can use it.",
       "letter": "A",
-      "rightAnswer": "We should keep the communal house safe so that people in the future can use it."
+      "rightAnswer": "We should keep the communal house safe so that people in the future can use it.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-15",
@@ -250,7 +262,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.rice and vegetables are the basic ingredients of this dish.",
       "letter": "D",
-      "rightAnswer": "Rice and vegetables are the main foods used to make this dish."
+      "rightAnswer": "Rice and vegetables are the main foods used to make this dish.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-19",
@@ -268,7 +281,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.the dish originated in this village.",
       "letter": "D",
-      "rightAnswer": "The dish first developed in this village."
+      "rightAnswer": "The dish first developed in this village.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-16",
@@ -286,7 +300,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.lan talked face to face with her grandmother about old school days.",
       "letter": "C",
-      "rightAnswer": "Lan met her grandmother in person and discussed school life in the past."
+      "rightAnswer": "Lan met her grandmother in person and discussed school life in the past.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-13",
@@ -304,7 +319,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.the students expressed their gratitude to the guide for showing them around the historic site.",
       "letter": "B",
-      "rightAnswer": "The students thanked the guide for taking them around the historic site."
+      "rightAnswer": "The students thanked the guide for taking them around the historic site.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-12",
@@ -322,7 +338,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.older family members pass customs down to their children.",
       "letter": "B",
-      "rightAnswer": "Older family members teach family customs to their children."
+      "rightAnswer": "Older family members teach family customs to their children.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-18",
@@ -340,7 +357,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.mai wishes she had more time to interview her grandparents about family traditions.",
       "letter": "B",
-      "rightAnswer": "Mai would like more time for these interviews than she currently has."
+      "rightAnswer": "Mai would like more time for these interviews than she currently has.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-14",
@@ -358,7 +376,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.we bought a takeaway from the restaurant and ate it at home.",
       "letter": "A",
-      "rightAnswer": "We bought a meal from the restaurant and ate it at home."
+      "rightAnswer": "We bought a meal from the restaurant and ate it at home.",
+      "verified_100": true
     },
     {
       "id": "question-1934534-17",
@@ -376,7 +395,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c, or d that has the closest meaning to the original sentence.the students were looking at old photographs when the guide arrived.",
       "letter": "A",
-      "rightAnswer": "The students were already examining the old photographs as the guide arrived."
+      "rightAnswer": "The students were already examining the old photographs as the guide arrived.",
+      "verified_100": true
     }
   ]
 }
