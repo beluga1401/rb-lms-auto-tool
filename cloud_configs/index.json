@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 19:46:58",
-  "total_configs": 107,
+  "updated_at": "2026-12-01 19:47:21",
+  "total_configs": 108,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -1927,6 +1927,24 @@
       "score_pct": 0,
       "question_count": 8,
       "updated_at": "2026-12-01 19:46:58"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 9",
+      "raw_class_name": "Khối 9",
+      "class_key": "khoi_9",
+      "grade_num": "9",
+      "unit_name": "SESSION 4_EXERCISES 34-48",
+      "unit_key": "session_4_exercises_34_48",
+      "quiz_title": "GR9EX40MOET",
+      "quiz_key": "gr9ex40moet",
+      "cmid": "743718",
+      "course_id": "11364",
+      "repo_path": "cloud_configs\/khoi_9\/session_4_exercises_34_48\/gr9ex40moet.json",
+      "score": "10.00",
+      "score_pct": 0,
+      "question_count": 2,
+      "updated_at": "2026-12-01 19:47:21"
     }
   ]
 }
