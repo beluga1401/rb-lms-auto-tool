@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 5",
+    "unit_key": "session_5",
+    "quiz_title": "GR9EX60MOET",
+    "quiz_key": "gr9ex60moet",
+    "cmid": "753697",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_5\/gr9ex60moet.json",
+    "score": "1.00",
+    "score_pct": 0,
+    "question_count": 8,
+    "updated_at": "2026-12-01 19:53:02"
+  },
+  "answers": [
+    {
+      "id": "question-2000776-1",
+      "questionId": "question-2000776-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following notice and choose the option that best fits each numbered blank. HELP BUILD OUR DIGITAL HISTORY MAP The Tan Son Cultural Centre is creating an online map of places that have played an important role in the town's history. We are looking for old photographs, personal memories, and information about historic (1) [Blank 1] such as bridges, meeting halls, markets, and monuments. If you have a photograph, tell us where it was taken and what people (2) [Blank 2] at the time. Please also explain why the place was important to the community. Last month, several residents made a valuable (3) [Blank 3] by sharing pictures of the old riverside market. These photographs helped us understand how people transported goods before the present bridge was built. We wish more families (4) [Blank 4] willing to check their old photograph collections. Even an ordinary street scene may contain useful historical information. Selected photographs will appear on the digital map, (5) [Blank 5] the original copies will remain with their owners. By sharing these memories, residents can help preserve the town's heritage (6) [Blank 6] future generations.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.generationsB.structuresC.takeawaysD.ingredientsÔ (2):A.were doingB.have doneC.are doingD.doÔ (3):A.occupationB.recognitionC.contributionD.observationÔ (4):A.wereB.areC.have beenD.will beÔ (5):A.becauseB.unlessC.soD.butÔ (6):A.forB.fromC.aboutD.with",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. help build our digital history map the tan son cultural centre is creating an online map of places that have played an important role in the town's history. we are looking for old photographs, personal memories, and information about historic (1) [blank 1] such as bridges, meeting halls, markets, and monuments. if you have a photograph, tell us where it was taken and what people (2) [blank 2] at the time. please also explain why the place was important to the community. last month, several residents made a valuable (3) [blank 3] by sharing pictures of the old riverside market. these photographs helped us understand how people transported goods before the present bridge was built. we wish more families (4) [blank 4] willing to check their old photograph collections. even an ordinary street scene may contain useful historical information. selected photographs will appear on the digital map, (5) [blank 5] the original copies will remain with their owners. by sharing these memories, residents can help preserve the town's heritage (6) [blank 6] future generations.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.generationsb.structuresc.takeawaysd.ingredientsô (2):a.were doingb.have donec.are doingd.doô (3):a.occupationb.recognitionc.contributiond.observationô (4):a.wereb.arec.have beend.will beô (5):a.becauseb.unlessc.sod.butô (6):a.forb.fromc.aboutd.with",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. help build our digital history map the tan son cultural centre is creating an online map of places that have played an important role in the town's history. we are looking for old photographs, personal memories, and information about historic (1) {#1} such as bridges, meeting halls, markets, and monuments. if you have a photograph, tell us where it was taken and what people (2) {#2} at the time. please also explain why the place was important to the community. last month, several residents made a valuable (3) {#3} by sharing pictures of the old riverside market. these photographs helped us understand how people transported goods before the present bridge was built. we wish more families (4) {#4} willing to check their old photograph collections. even an ordinary street scene may contain useful historical information. selected photographs will appear on the digital map, (5) {#5} the original copies will remain with their owners. by sharing these memories, residents can help preserve the town's heritage (6) {#6} future generations.",
+      "letter": "",
+      "answer": "structures",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "structures",
+          "exact_text": "structures",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "were doing",
+          "exact_text": "were doing",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "contribution",
+          "exact_text": "contribution",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "were",
+          "exact_text": "were",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "but",
+          "exact_text": "but",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2000776-2",
+      "questionId": "question-2000776-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following text and choose the option that best fits each numbered blank. A SMALL MISTAKE ON CAMPING DAY Our class (7) [Blank 7] three camping days so far this school year, but last Saturday's event was the most enjoyable. We learned how to (8) [Blank 8] tents and cook simple meals outdoors. I had an (9) [Blank 9] moment when I took Minh's bag by mistake. I immediately said, \"I'm really (10) [Blank 10] , Minh. The two bags look exactly the same.\" \"That's (11) [Blank 11] ,\" he replied. \"I've (12) [Blank 12] found yours beside the tent.\" We laughed about the mistake and then joined the team-building games.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.has organisedB.had organisedC.is organisingD.organisesÔ (8):A.turn onB.put upC.take offD.bring outÔ (9):A.embarrassingB.relaxingC.touchingD.exhilaratingÔ (10):A.excitedB.pleasedC.specialD.sorryÔ (11):A.seriousB.wrongC.okayD.unhappyÔ (12):A.yetB.everC.alreadyD.never",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following text and choose the option that best fits each numbered blank. a small mistake on camping day our class (7) [blank 7] three camping days so far this school year, but last saturday's event was the most enjoyable. we learned how to (8) [blank 8] tents and cook simple meals outdoors. i had an (9) [blank 9] moment when i took minh's bag by mistake. i immediately said, \"i'm really (10) [blank 10] , minh. the two bags look exactly the same.\" \"that's (11) [blank 11] ,\" he replied. \"i've (12) [blank 12] found yours beside the tent.\" we laughed about the mistake and then joined the team-building games.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.has organisedb.had organisedc.is organisingd.organisesô (8):a.turn onb.put upc.take offd.bring outô (9):a.embarrassingb.relaxingc.touchingd.exhilaratingô (10):a.excitedb.pleasedc.speciald.sorryô (11):a.seriousb.wrongc.okayd.unhappyô (12):a.yetb.everc.alreadyd.never",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following text and choose the option that best fits each numbered blank. a small mistake on camping day our class (7) {#1} three camping days so far this school year, but last saturday's event was the most enjoyable. we learned how to (8) {#2} tents and cook simple meals outdoors. i had an (9) {#3} moment when i took minh's bag by mistake. i immediately said, \"i'm really (10) {#4}, minh. the two bags look exactly the same.\" \"that's (11) {#5},\" he replied. \"i've (12) {#6} found yours beside the tent.\" we laughed about the mistake and then joined the team-building games.",
+      "letter": "",
+      "answer": "has organised",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "has organised",
+          "exact_text": "has organised",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "put up",
+          "exact_text": "put up",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "embarrassing",
+          "exact_text": "embarrassing",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "sorry",
+          "exact_text": "sorry",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "okay",
+          "exact_text": "okay",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "already",
+          "exact_text": "already",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "question-2000776-3",
+      "questionId": "question-2000776-3",
+      "questionNumber": 3,
+      "question": "PART 2. LETTER COMPLETIONQuestions 13–17Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 13 to 17. GRANDMA'S MID-AUTUMN LANTERNS When Mrs Hoa was a child, her family made paper lanterns for the Mid-Autumn Festival every year. Her father cut thin pieces of bamboo, while her mother prepared coloured paper. (13) ______. The children carried the finished lanterns around the village on the night of the festival. After Mrs Hoa moved to the city, she continued the tradition with her own children. At first, they found the work difficult because they had never used bamboo in this way. (14) ______. After several attempts, each child was able to make a simple star-shaped lantern. As the children grew older, they became busy with their studies. The family began buying plastic lanterns instead, and the paper-lantern tradition gradually stopped. (15) ______. Several years later, Mrs Hoa's oldest daughter had a child of her own. She asked her mother to show her how to make the lanterns again. (16) ______. Soon, three generations of the family were working together around the same table. The new lanterns were not perfect, but they had a special meaning for the family. Mrs Hoa's grandchildren now look forward to making them every year. (17) ______. Question 13.A. The family usually bought all their lanterns from a shop near the village.B. Her parents kept the bamboo in a locked room until the festival ended.C. Mrs Hoa and her brothers helped attach the paper to the bamboo frames.D. The children preferred playing indoors instead of joining the celebration.Write A, B, C or D: [Blank 1] Question 14.A. Mrs Hoa showed them each step and allowed them to practise slowly.B. The children decided that paper lanterns were no longer worth making.C. Her neighbours asked the family to use plastic instead of coloured paper.D. Mrs Hoa completed every lantern herself and did not let the children help.Write A, B, C or D: [Blank 2] Question 15.A. The children sold their old schoolbooks to buy more bamboo.B. The family began celebrating a completely different festival.C. Mrs Hoa opened a shop that sold lanterns throughout the year.D. Mrs Hoa worried that her grandchildren might never learn how to make one.Write A, B, C or D: [Blank 3] Question 16.A. The family realised that the festival had already ended several weeks earlier.B. Mrs Hoa brought out her old tools and began explaining the process.C. The children chose to watch television while Mrs Hoa worked alone.D. Her daughter bought several factory-made lanterns for the lesson.Write A, B, C or D: [Blank 4] Question 17.A. They believe plastic lanterns should replace all handmade ones.B. The family now avoids talking about how festivals were celebrated in the past.C. By passing down the skill, the family has brought an old tradition back to life.D. Mrs Hoa's grandchildren think the lanterns have no connection with their family.Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. grandma's mid-autumn lanterns when mrs hoa was a child, her family made paper lanterns for the mid-autumn festival every year. her father cut thin pieces of bamboo, while her mother prepared coloured paper. (13) ______. the children carried the finished lanterns around the village on the night of the festival. after mrs hoa moved to the city, she continued the tradition with her own children. at first, they found the work difficult because they had never used bamboo in this way. (14) ______. after several attempts, each child was able to make a simple star-shaped lantern. as the children grew older, they became busy with their studies. the family began buying plastic lanterns instead, and the paper-lantern tradition gradually stopped. (15) ______. several years later, mrs hoa's oldest daughter had a child of her own. she asked her mother to show her how to make the lanterns again. (16) ______. soon, three generations of the family were working together around the same table. the new lanterns were not perfect, but they had a special meaning for the family. mrs hoa's grandchildren now look forward to making them every year. (17) ______. question 13.a. the family usually bought all their lanterns from a shop near the village.b. her parents kept the bamboo in a locked room until the festival ended.c. mrs hoa and her brothers helped attach the paper to the bamboo frames.d. the children preferred playing indoors instead of joining the celebration.write a, b, c or d: [blank 1] question 14.a. mrs hoa showed them each step and allowed them to practise slowly.b. the children decided that paper lanterns were no longer worth making.c. her neighbours asked the family to use plastic instead of coloured paper.d. mrs hoa completed every lantern herself and did not let the children help.write a, b, c or d: [blank 2] question 15.a. the children sold their old schoolbooks to buy more bamboo.b. the family began celebrating a completely different festival.c. mrs hoa opened a shop that sold lanterns throughout the year.d. mrs hoa worried that her grandchildren might never learn how to make one.write a, b, c or d: [blank 3] question 16.a. the family realised that the festival had already ended several weeks earlier.b. mrs hoa brought out her old tools and began explaining the process.c. the children chose to watch television while mrs hoa worked alone.d. her daughter bought several factory-made lanterns for the lesson.write a, b, c or d: [blank 4] question 17.a. they believe plastic lanterns should replace all handmade ones.b. the family now avoids talking about how festivals were celebrated in the past.c. by passing down the skill, the family has brought an old tradition back to life.d. mrs hoa's grandchildren think the lanterns have no connection with their family.write a, b, c or d: [blank 5]",
+      "legacyQKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. grandma's mid-autumn lanterns when mrs hoa was a child, her family made paper lanterns for the mid-autumn festival every year. her father cut thin pieces of bamboo, while her mother prepared coloured paper. (13) ______. the children carried the finished lanterns around the village on the night of the festival. after mrs hoa moved to the city, she continued the tradition with her own children. at first, they found the work difficult because they had never used bamboo in this way. (14) ______. after several attempts, each child was able to make a simple star-shaped lantern. as the children grew older, they became busy with their studies. the family began buying plastic lanterns instead, and the paper-lantern tradition gradually stopped. (15) ______. several years later, mrs hoa's oldest daughter had a child of her own. she asked her mother to show her how to make the lanterns again. (16) ______. soon, three generations of the family were working together around the same table. the new lanterns were not perfect, but they had a special meaning for the family. mrs hoa's grandchildren now look forward to making them every year. (17) ______. question 13.a. the family usually bought all their lanterns from a shop near the village.b. her parents kept the bamboo in a locked room until the festival ended.c. mrs hoa and her brothers helped attach the paper to the bamboo frames.d. the children preferred playing indoors instead of joining the celebration.write a, b, c or d: {#1} question 14.a. mrs hoa showed them each step and allowed them to practise slowly.b. the children decided that paper lanterns were no longer worth making.c. her neighbours asked the family to use plastic instead of coloured paper.d. mrs hoa completed every lantern herself and did not let the children help.write a, b, c or d: {#2} question 15.a. the children sold their old schoolbooks to buy more bamboo.b. the family began celebrating a completely different festival.c. mrs hoa opened a shop that sold lanterns throughout the year.d. mrs hoa worried that her grandchildren might never learn how to make one.write a, b, c or d: {#3} question 16.a. the family realised that the festival had already ended several weeks earlier.b. mrs hoa brought out her old tools and began explaining the process.c. the children chose to watch television while mrs hoa worked alone.d. her daughter bought several factory-made lanterns for the lesson.write a, b, c or d: {#4} question 17.a. they believe plastic lanterns should replace all handmade ones.b. the family now avoids talking about how festivals were celebrated in the past.c. by passing down the skill, the family has brought an old tradition back to life.d. mrs hoa's grandchildren think the lanterns have no connection with their family.write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "C",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        },
+        {
+          "index": 1,
+          "value": "A"
+        },
+        {
+          "index": 2,
+          "value": "D"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        },
+        {
+          "index": 4,
+          "value": "C"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2000776-4",
+      "questionId": "question-2000776-4",
+      "questionNumber": 4,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Nam: Yes, I have. I attended one in Da Nang last summer.b. Mai: What did you enjoy most about it?c. Nam: I really enjoyed the team-building activities.d. Mai: Have you ever attended a summer course?A. d – b – a – cB. a – d – c – bC. b – c – d – aD. d – a – b – cWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. nam: yes, i have. i attended one in da nang last summer.b. mai: what did you enjoy most about it?c. nam: i really enjoyed the team-building activities.d. mai: have you ever attended a summer course?a. d – b – a – cb. a – d – c – bc. b – c – d – ad. d – a – b – cwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. nam: yes, i have. i attended one in da nang last summer.b. mai: what did you enjoy most about it?c. nam: i really enjoyed the team-building activities.d. mai: have you ever attended a summer course?a. d – b – a – cb. a – d – c – bc. b – c – d – ad. d – a – b – cwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2000776-7",
+      "questionId": "question-2000776-7",
+      "questionNumber": 5,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Student: That was our last question. Thank you very much for telling us about your school days.b. Student: Did you play any games during the breaks?c. Mrs Lan: You're welcome. I'm glad you found the stories useful.d. Mrs Lan: Yes. We often played tug of war or hide-and-seek.A. a – b – d – cB. b – a – c – dC. b – d – a – cD. d – b – a – cWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. student: that was our last question. thank you very much for telling us about your school days.b. student: did you play any games during the breaks?c. mrs lan: you're welcome. i'm glad you found the stories useful.d. mrs lan: yes. we often played tug of war or hide-and-seek.a. a – b – d – cb. b – a – c – dc. b – d – a – cd. d – b – a – cwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. student: that was our last question. thank you very much for telling us about your school days.b. student: did you play any games during the breaks?c. mrs lan: you're welcome. i'm glad you found the stories useful.d. mrs lan: yes. we often played tug of war or hide-and-seek.a. a – b – d – cb. b – a – c – dc. b – d – a – cd. d – b – a – cwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "C",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2000776-8",
+      "questionId": "question-2000776-8",
+      "questionNumber": 6,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. The visit has made Hoa more interested in learning about other cultures.b. At first, she worried that she would have difficulty communicating.c. Hoa has recently returned from a student exchange in Malaysia.d. However, her host family spoke patiently and included her in their daily activities.e. With their encouragement, she tried local dishes and attended a family celebration.A. c – e – b – d – aB. b – c – d – e – aC. c – d – b – a – eD. c – b – d – e – aWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. the visit has made hoa more interested in learning about other cultures.b. at first, she worried that she would have difficulty communicating.c. hoa has recently returned from a student exchange in malaysia.d. however, her host family spoke patiently and included her in their daily activities.e. with their encouragement, she tried local dishes and attended a family celebration.a. c – e – b – d – ab. b – c – d – e – ac. c – d – b – a – ed. c – b – d – e – awrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. the visit has made hoa more interested in learning about other cultures.b. at first, she worried that she would have difficulty communicating.c. hoa has recently returned from a student exchange in malaysia.d. however, her host family spoke patiently and included her in their daily activities.e. with their encouragement, she tried local dishes and attended a family celebration.a. c – e – b – d – ab. b – c – d – e – ac. c – d – b – a – ed. c – b – d – e – awrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2000776-6",
+      "questionId": "question-2000776-6",
+      "questionNumber": 7,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Today, local people carefully preserve it and use it for important village ceremonies.b. An Hoa Communal House is a historic building in the centre of the village.c. This continued use keeps the communal house an important part of local cultural life.d. People built it more than two hundred years ago as a meeting place.A. b – d – a – cB. d – b – c – aC. b – a – d – cD. a – c – b – dWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. today, local people carefully preserve it and use it for important village ceremonies.b. an hoa communal house is a historic building in the centre of the village.c. this continued use keeps the communal house an important part of local cultural life.d. people built it more than two hundred years ago as a meeting place.a. b – d – a – cb. d – b – c – ac. b – a – d – cd. a – c – b – dwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. today, local people carefully preserve it and use it for important village ceremonies.b. an hoa communal house is a historic building in the centre of the village.c. this continued use keeps the communal house an important part of local cultural life.d. people built it more than two hundred years ago as a meeting place.a. b – d – a – cb. d – b – c – ac. b – a – d – cd. a – c – b – dwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2000776-5",
+      "questionId": "question-2000776-5",
+      "questionNumber": 8,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. First, the team leader explained the rules to us.b. At the end of the day, our team received a small prize.c. Last Saturday, I joined my school's problem-solving competition.d. After that, we worked together to complete three difficult tasks.A. c – a – d – bB. a – c – b – dC. c – d – a – bD. a – d – c – bWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. first, the team leader explained the rules to us.b. at the end of the day, our team received a small prize.c. last saturday, i joined my school's problem-solving competition.d. after that, we worked together to complete three difficult tasks.a. c – a – d – bb. a – c – b – dc. c – d – a – bd. a – d – c – bwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. first, the team leader explained the rules to us.b. at the end of the day, our team received a small prize.c. last saturday, i joined my school's problem-solving competition.d. after that, we worked together to complete three difficult tasks.a. c – a – d – bb. a – c – b – dc. c – d – a – bd. a – d – c – bwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
