@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 5",
+    "unit_key": "session_5",
+    "quiz_title": "GR9EX59MOET",
+    "quiz_key": "gr9ex59moet",
+    "cmid": "753696",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_5\/gr9ex59moet.json",
+    "score": "10.00",
+    "score_pct": 0,
+    "question_count": 2,
+    "updated_at": "2026-12-01 19:51:55"
+  },
+  "answers": [
+    {
+      "id": "question-2002305-1",
+      "questionId": "question-2002305-1",
+      "questionNumber": 1,
+      "question": "PART 4. READING COMPREHENSIONQuestions 23–30Mark the letter A, B, C or D to indicate the correct answer to each question from 23 to 30. Question 23.What is the main idea of the passage?A. Nhi began waking much earlier so she could study before school.B. Preparing the night before helped Nhi make mornings less rushed.C. Nhi improved her mornings mainly by sleeping much less.D. Skipping breakfast helped Nhi arrive at school before the bell.Write A, B, C or D: [Blank 1] Question 24.The word \"rushed\" in paragraph 1 is closest in meaning to ______.A. moving at a slow paceB. done in a hurryC. planned well in advanceD. feeling completely restedWrite A, B, C or D: [Blank 2] Question 25.According to paragraph 2, which change did Nhi make before going to bed?A. She checked her timetable and packed her school bag.B. She completed all homework before choosing clothes for school.C. She prepared a large breakfast for the whole family.D. She set her alarm one hour earlier than before.Write A, B, C or D: [Blank 3] Question 26.The phrase \"This reminder\" in paragraph 3 refers to ______.A. a note to check the next day's timetableB. the alarm that woke her fifteen minutes earlierC. the breakfast her family prepared before schoolD. the PE clothes she had forgotten to packWrite A, B, C or D: [Blank 4] Question 27.Which of the following is NOT TRUE according to the passage?A. Nhi set her alarm fifteen minutes earlier.B. Nhi sometimes had a morning that did not go as planned.C. Nhi started waking one full hour earlier every school day.D. Nhi usually had more time to eat after changing her routine.Write A, B, C or D: [Blank 5] Question 28.Which statement best paraphrases Nhi's conclusion?A. Students need major changes before a morning routine can improve.B. A useful routine can come from a few realistic changes.C. Preparing at night removes every problem from the next morning.D. Breakfast matters more than arriving at school on time.Write A, B, C or D: [Blank 6] Question 29.What is the main purpose of paragraph 3?A. To describe the food Nhi preferred for breakfastB. To compare Nhi's school timetable with her friend'sC. To show why Nhi stopped preparing at nightD. To show a problem and how Nhi respondedWrite A, B, C or D: [Blank 7] Question 30.What can be inferred about Nhi?A. Nhi wanted a routine she could keep up.B. Nhi believed every morning should follow exactly the same plan.C. Nhi depended on her family to organise all her school materials.D. Nhi thought waking earlier was the only useful change.Write A, B, C or D: [Blank 8]",
+      "questionKey": "part 4. reading comprehensionquestions 23–30mark the letter a, b, c or d to indicate the correct answer to each question from 23 to 30. question 23.what is the main idea of the passage?a. nhi began waking much earlier so she could study before school.b. preparing the night before helped nhi make mornings less rushed.c. nhi improved her mornings mainly by sleeping much less.d. skipping breakfast helped nhi arrive at school before the bell.write a, b, c or d: [blank 1] question 24.the word \"rushed\" in paragraph 1 is closest in meaning to ______.a. moving at a slow paceb. done in a hurryc. planned well in advanced. feeling completely restedwrite a, b, c or d: [blank 2] question 25.according to paragraph 2, which change did nhi make before going to bed?a. she checked her timetable and packed her school bag.b. she completed all homework before choosing clothes for school.c. she prepared a large breakfast for the whole family.d. she set her alarm one hour earlier than before.write a, b, c or d: [blank 3] question 26.the phrase \"this reminder\" in paragraph 3 refers to ______.a. a note to check the next day's timetableb. the alarm that woke her fifteen minutes earlierc. the breakfast her family prepared before schoold. the pe clothes she had forgotten to packwrite a, b, c or d: [blank 4] question 27.which of the following is not true according to the passage?a. nhi set her alarm fifteen minutes earlier.b. nhi sometimes had a morning that did not go as planned.c. nhi started waking one full hour earlier every school day.d. nhi usually had more time to eat after changing her routine.write a, b, c or d: [blank 5] question 28.which statement best paraphrases nhi's conclusion?a. students need major changes before a morning routine can improve.b. a useful routine can come from a few realistic changes.c. preparing at night removes every problem from the next morning.d. breakfast matters more than arriving at school on time.write a, b, c or d: [blank 6] question 29.what is the main purpose of paragraph 3?a. to describe the food nhi preferred for breakfastb. to compare nhi's school timetable with her friend'sc. to show why nhi stopped preparing at nightd. to show a problem and how nhi respondedwrite a, b, c or d: [blank 7] question 30.what can be inferred about nhi?a. nhi wanted a routine she could keep up.b. nhi believed every morning should follow exactly the same plan.c. nhi depended on her family to organise all her school materials.d. nhi thought waking earlier was the only useful change.write a, b, c or d: [blank 8]",
+      "legacyQKey": "part 4. reading comprehensionquestions 23–30mark the letter a, b, c or d to indicate the correct answer to each question from 23 to 30. question 23.what is the main idea of the passage?a. nhi began waking much earlier so she could study before school.b. preparing the night before helped nhi make mornings less rushed.c. nhi improved her mornings mainly by sleeping much less.d. skipping breakfast helped nhi arrive at school before the bell.write a, b, c or d: {#1} question 24.the word \"rushed\" in paragraph 1 is closest in meaning to ______.a. moving at a slow paceb. done in a hurryc. planned well in advanced. feeling completely restedwrite a, b, c or d: {#2} question 25.according to paragraph 2, which change did nhi make before going to bed?a. she checked her timetable and packed her school bag.b. she completed all homework before choosing clothes for school.c. she prepared a large breakfast for the whole family.d. she set her alarm one hour earlier than before.write a, b, c or d: {#3} question 26.the phrase \"this reminder\" in paragraph 3 refers to ______.a. a note to check the next day's timetableb. the alarm that woke her fifteen minutes earlierc. the breakfast her family prepared before schoold. the pe clothes she had forgotten to packwrite a, b, c or d: {#4} question 27.which of the following is not true according to the passage?a. nhi set her alarm fifteen minutes earlier.b. nhi sometimes had a morning that did not go as planned.c. nhi started waking one full hour earlier every school day.d. nhi usually had more time to eat after changing her routine.write a, b, c or d: {#5} question 28.which statement best paraphrases nhi's conclusion?a. students need major changes before a morning routine can improve.b. a useful routine can come from a few realistic changes.c. preparing at night removes every problem from the next morning.d. breakfast matters more than arriving at school on time.write a, b, c or d: {#6} question 29.what is the main purpose of paragraph 3?a. to describe the food nhi preferred for breakfastb. to compare nhi's school timetable with her friend'sc. to show why nhi stopped preparing at nightd. to show a problem and how nhi respondedwrite a, b, c or d: {#7} question 30.what can be inferred about nhi?a. nhi wanted a routine she could keep up.b. nhi believed every morning should follow exactly the same plan.c. nhi depended on her family to organise all her school materials.d. nhi thought waking earlier was the only useful change.write a, b, c or d: {#8}",
+      "letter": "",
+      "answer": "B",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "A"
+        },
+        {
+          "index": 4,
+          "value": "C"
+        },
+        {
+          "index": 5,
+          "value": "B"
+        },
+        {
+          "index": 6,
+          "value": "D"
+        },
+        {
+          "index": 7,
+          "value": "A"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2002305-2",
+      "questionId": "question-2002305-2",
+      "questionNumber": 2,
+      "question": "PART 4. READING COMPREHENSIONQuestions 31–40Mark the letter A, B, C or D to indicate the correct answer to each question from 31 to 40. Question 31.The phrase \"marked the opening\" in paragraph 2 is closest in meaning to ______.A. delayed the beginningB. recorded the lengthC. changed the locationD. signalled the startWrite A, B, C or D: [Blank 1] Question 32.What did rapid ringing tell families to do?A. Attend an important meeting at the shelter beside the riverB. Move their animals and valuable objects to a safer placeC. Bring goods to the market before the usual opening timeD. Check that the bell could move freely inside its shelterWrite A, B, C or D: [Blank 2] Question 33.How did children learn the bell's different signals?A. They went with adults who checked the bell.B. They studied signal descriptions kept in the local town museum.C. They listened to radio programmes explaining the bell's historical uses.D. They practised the signals with teachers during regular school lessons.Write A, B, C or D: [Blank 3] Question 34.Why did the bell's practical functions gradually disappear?A. Several years of high water had seriously damaged the bell.B. Most residents had moved away from the riverside neighbourhood.C. More convenient methods of communication had become available.D. Local families were no longer willing to care for the shelter.Write A, B, C or D: [Blank 4] Question 35.What can be inferred from paragraph 5?A. The bell remains the main way to warn riverside families of danger.B. Students can practise ringing the bell whenever they visit the river.C. The river festival has become more important than the lunar New Year.D. The town wants to avoid confusion between demonstrations and real warnings.Write A, B, C or D: [Blank 5] Question 36.Which group does \"Others\" in paragraph 6 refer to?A. residents from the town's earlier generationsB. people who want the bell to stayC. students who visit the riverside shelterD. workers at the local town museumWrite A, B, C or D: [Blank 6] Question 37.What is the main purpose of paragraph 4?A. To trace how the bell gradually fell out of daily useB. To describe the town's plan to move the bell into its museumC. To compare the bell patterns used for markets and river warningsD. To show how one family failed to maintain the original shelterWrite A, B, C or D: [Blank 7] Question 38.Which of the following is NOT supported by the passage?A. Different ringing patterns communicated several kinds of information.B. Responsibility for the bell moved between families in the community.C. The town has already transferred the bell to its local museum.D. The town chose to keep the bell in its riverside setting.Write A, B, C or D: [Blank 8] Question 39.Which of the following best summarises the passage?A. A riverside bell continues to provide the town's quickest emergency warnings.B. A practical signalling bell became a lasting connection with local history.C. A museum restored a bell and taught families its original warning patterns.D. A river festival was established to prevent an old bell from being removed.Write A, B, C or D: [Blank 9] Question 40.Which of the following is the best title for the passage?A. Modern Warning Systems in Vinh LocB. The Family Responsible for the Town BellC. Why the Riverside Market Changed LocationD. From Daily Signals to Cultural MemoryWrite A, B, C or D: [Blank 10]",
+      "questionKey": "part 4. reading comprehensionquestions 31–40mark the letter a, b, c or d to indicate the correct answer to each question from 31 to 40. question 31.the phrase \"marked the opening\" in paragraph 2 is closest in meaning to ______.a. delayed the beginningb. recorded the lengthc. changed the locationd. signalled the startwrite a, b, c or d: [blank 1] question 32.what did rapid ringing tell families to do?a. attend an important meeting at the shelter beside the riverb. move their animals and valuable objects to a safer placec. bring goods to the market before the usual opening timed. check that the bell could move freely inside its shelterwrite a, b, c or d: [blank 2] question 33.how did children learn the bell's different signals?a. they went with adults who checked the bell.b. they studied signal descriptions kept in the local town museum.c. they listened to radio programmes explaining the bell's historical uses.d. they practised the signals with teachers during regular school lessons.write a, b, c or d: [blank 3] question 34.why did the bell's practical functions gradually disappear?a. several years of high water had seriously damaged the bell.b. most residents had moved away from the riverside neighbourhood.c. more convenient methods of communication had become available.d. local families were no longer willing to care for the shelter.write a, b, c or d: [blank 4] question 35.what can be inferred from paragraph 5?a. the bell remains the main way to warn riverside families of danger.b. students can practise ringing the bell whenever they visit the river.c. the river festival has become more important than the lunar new year.d. the town wants to avoid confusion between demonstrations and real warnings.write a, b, c or d: [blank 5] question 36.which group does \"others\" in paragraph 6 refer to?a. residents from the town's earlier generationsb. people who want the bell to stayc. students who visit the riverside shelterd. workers at the local town museumwrite a, b, c or d: [blank 6] question 37.what is the main purpose of paragraph 4?a. to trace how the bell gradually fell out of daily useb. to describe the town's plan to move the bell into its museumc. to compare the bell patterns used for markets and river warningsd. to show how one family failed to maintain the original shelterwrite a, b, c or d: [blank 7] question 38.which of the following is not supported by the passage?a. different ringing patterns communicated several kinds of information.b. responsibility for the bell moved between families in the community.c. the town has already transferred the bell to its local museum.d. the town chose to keep the bell in its riverside setting.write a, b, c or d: [blank 8] question 39.which of the following best summarises the passage?a. a riverside bell continues to provide the town's quickest emergency warnings.b. a practical signalling bell became a lasting connection with local history.c. a museum restored a bell and taught families its original warning patterns.d. a river festival was established to prevent an old bell from being removed.write a, b, c or d: [blank 9] question 40.which of the following is the best title for the passage?a. modern warning systems in vinh locb. the family responsible for the town bellc. why the riverside market changed locationd. from daily signals to cultural memorywrite a, b, c or d: [blank 10]",
+      "legacyQKey": "part 4. reading comprehensionquestions 31–40mark the letter a, b, c or d to indicate the correct answer to each question from 31 to 40. question 31.the phrase \"marked the opening\" in paragraph 2 is closest in meaning to ______.a. delayed the beginningb. recorded the lengthc. changed the locationd. signalled the startwrite a, b, c or d: {#1} question 32.what did rapid ringing tell families to do?a. attend an important meeting at the shelter beside the riverb. move their animals and valuable objects to a safer placec. bring goods to the market before the usual opening timed. check that the bell could move freely inside its shelterwrite a, b, c or d: {#2} question 33.how did children learn the bell's different signals?a. they went with adults who checked the bell.b. they studied signal descriptions kept in the local town museum.c. they listened to radio programmes explaining the bell's historical uses.d. they practised the signals with teachers during regular school lessons.write a, b, c or d: {#3} question 34.why did the bell's practical functions gradually disappear?a. several years of high water had seriously damaged the bell.b. most residents had moved away from the riverside neighbourhood.c. more convenient methods of communication had become available.d. local families were no longer willing to care for the shelter.write a, b, c or d: {#4} question 35.what can be inferred from paragraph 5?a. the bell remains the main way to warn riverside families of danger.b. students can practise ringing the bell whenever they visit the river.c. the river festival has become more important than the lunar new year.d. the town wants to avoid confusion between demonstrations and real warnings.write a, b, c or d: {#5} question 36.which group does \"others\" in paragraph 6 refer to?a. residents from the town's earlier generationsb. people who want the bell to stayc. students who visit the riverside shelterd. workers at the local town museumwrite a, b, c or d: {#6} question 37.what is the main purpose of paragraph 4?a. to trace how the bell gradually fell out of daily useb. to describe the town's plan to move the bell into its museumc. to compare the bell patterns used for markets and river warningsd. to show how one family failed to maintain the original shelterwrite a, b, c or d: {#7} question 38.which of the following is not supported by the passage?a. different ringing patterns communicated several kinds of information.b. responsibility for the bell moved between families in the community.c. the town has already transferred the bell to its local museum.d. the town chose to keep the bell in its riverside setting.write a, b, c or d: {#8} question 39.which of the following best summarises the passage?a. a riverside bell continues to provide the town's quickest emergency warnings.b. a practical signalling bell became a lasting connection with local history.c. a museum restored a bell and taught families its original warning patterns.d. a river festival was established to prevent an old bell from being removed.write a, b, c or d: {#9} question 40.which of the following is the best title for the passage?a. modern warning systems in vinh locb. the family responsible for the town bellc. why the riverside market changed locationd. from daily signals to cultural memorywrite a, b, c or d: {#10}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "C"
+        },
+        {
+          "index": 4,
+          "value": "D"
+        },
+        {
+          "index": 5,
+          "value": "B"
+        },
+        {
+          "index": 6,
+          "value": "A"
+        },
+        {
+          "index": 7,
+          "value": "C"
+        },
+        {
+          "index": 8,
+          "value": "B"
+        },
+        {
+          "index": 9,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
