@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 5",
+    "unit_key": "session_5",
+    "quiz_title": "GR9EX58MOET",
+    "quiz_key": "gr9ex58moet",
+    "cmid": "753695",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_5\/gr9ex58moet.json",
+    "score": "1.00",
+    "score_pct": 0,
+    "question_count": 8,
+    "updated_at": "2026-12-01 19:51:23"
+  },
+  "answers": [
+    {
+      "id": "question-2005116-1",
+      "questionId": "question-2005116-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following school advice and choose the option that best fits each numbered blank. EXAM WEEK: STAY CALM AND ORGANISED Exam week is easier if you know what needs to be done. Begin by writing all your test dates and assignment (1) [Blank 1] in one place. Keep your desk clear because too many (2) [Blank 2] can make it hard to concentrate. Our school counsellor's advice is clear: if you have several tasks to finish, you (3) [Blank 3] decide which one is most urgent and give it (4) [Blank 4] . Try to start early, (5) [Blank 5] you do not have to complete everything on the final evening. Even when a test seems difficult, stay (6) [Blank 6] and focus on what you can improve.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.routinesB.prioritiesC.due datesD.moodsÔ (2):A.assignmentsB.schedulesC.calendarsD.distractionsÔ (3):A.willB.mightC.shouldD.canÔ (4):A.balanceB.anxietyC.delayD.priorityÔ (5):A.unlessB.becauseC.althoughD.soÔ (6):A.additionalB.stressed outC.optimisticD.physical",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following school advice and choose the option that best fits each numbered blank. exam week: stay calm and organised exam week is easier if you know what needs to be done. begin by writing all your test dates and assignment (1) [blank 1] in one place. keep your desk clear because too many (2) [blank 2] can make it hard to concentrate. our school counsellor's advice is clear: if you have several tasks to finish, you (3) [blank 3] decide which one is most urgent and give it (4) [blank 4] . try to start early, (5) [blank 5] you do not have to complete everything on the final evening. even when a test seems difficult, stay (6) [blank 6] and focus on what you can improve.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.routinesb.prioritiesc.due datesd.moodsô (2):a.assignmentsb.schedulesc.calendarsd.distractionsô (3):a.willb.mightc.shouldd.canô (4):a.balanceb.anxietyc.delayd.priorityô (5):a.unlessb.becausec.althoughd.soô (6):a.additionalb.stressed outc.optimisticd.physical",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following school advice and choose the option that best fits each numbered blank. exam week: stay calm and organised exam week is easier if you know what needs to be done. begin by writing all your test dates and assignment (1) {#1} in one place. keep your desk clear because too many (2) {#2} can make it hard to concentrate. our school counsellor's advice is clear: if you have several tasks to finish, you (3) {#3} decide which one is most urgent and give it (4) {#4}. try to start early, (5) {#5} you do not have to complete everything on the final evening. even when a test seems difficult, stay (6) {#6} and focus on what you can improve.",
+      "letter": "",
+      "answer": "due dates",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "due dates",
+          "exact_text": "due dates",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "distractions",
+          "exact_text": "distractions",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "should",
+          "exact_text": "should",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "priority",
+          "exact_text": "priority",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "so",
+          "exact_text": "so",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "optimistic",
+          "exact_text": "optimistic",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2005116-2",
+      "questionId": "question-2005116-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following school notice and choose the option that best fits each numbered blank. OLD SCHOOL DAYS EXHIBITION Next month, our school history club will hold an exhibition called Old School Days. The event will help students discover how children studied and spent their free time several (7) [Blank 7] ago. We are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. If you have an old photograph, please tell us what the people in it (8) [Blank 8] when the photograph was taken. Mr Long, a former student, will speak about his school days. He remembers that children often walked barefoot and played (9) [Blank 9] games during their breaks. At first, Mr Long was nervous about speaking to a large audience. He said, \"I wish I (10) [Blank 10] more confident.\" However, he has now agreed to share his memories. After the talk, students can thank the guests (11) [Blank 11] contributing their stories and objects. We hope the exhibition will encourage everyone to preserve these memories (12) [Blank 12] future generations.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.generationsB.monumentsC.cuisinesD.structuresÔ (8):A.have doneB.doC.were doingD.are doingÔ (9):A.occupiedB.traditionalC.historicalD.magnificentÔ (10):A.will beB.amC.have beenD.wereÔ (11):A.fromB.aboutC.withD.forÔ (12):A.fromB.forC.byD.about",
+      "questionKey": "part 1. language in functional textsquestions 7–12read the following school notice and choose the option that best fits each numbered blank. old school days exhibition next month, our school history club will hold an exhibition called old school days. the event will help students discover how children studied and spent their free time several (7) [blank 7] ago. we are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. if you have an old photograph, please tell us what the people in it (8) [blank 8] when the photograph was taken. mr long, a former student, will speak about his school days. he remembers that children often walked barefoot and played (9) [blank 9] games during their breaks. at first, mr long was nervous about speaking to a large audience. he said, \"i wish i (10) [blank 10] more confident.\" however, he has now agreed to share his memories. after the talk, students can thank the guests (11) [blank 11] contributing their stories and objects. we hope the exhibition will encourage everyone to preserve these memories (12) [blank 12] future generations.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.generationsb.monumentsc.cuisinesd.structuresô (8):a.have doneb.doc.were doingd.are doingô (9):a.occupiedb.traditionalc.historicald.magnificentô (10):a.will beb.amc.have beend.wereô (11):a.fromb.aboutc.withd.forô (12):a.fromb.forc.byd.about",
+      "legacyQKey": "part 1. language in functional textsquestions 7–12read the following school notice and choose the option that best fits each numbered blank. old school days exhibition next month, our school history club will hold an exhibition called old school days. the event will help students discover how children studied and spent their free time several (7) {#1} ago. we are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. if you have an old photograph, please tell us what the people in it (8) {#2} when the photograph was taken. mr long, a former student, will speak about his school days. he remembers that children often walked barefoot and played (9) {#3} games during their breaks. at first, mr long was nervous about speaking to a large audience. he said, \"i wish i (10) {#4} more confident.\" however, he has now agreed to share his memories. after the talk, students can thank the guests (11) {#5} contributing their stories and objects. we hope the exhibition will encourage everyone to preserve these memories (12) {#6} future generations.",
+      "letter": "",
+      "answer": "generations",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "generations",
+          "exact_text": "generations",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "were doing",
+          "exact_text": "were doing",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "traditional",
+          "exact_text": "traditional",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "were",
+          "exact_text": "were",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "question-2005116-3",
+      "questionId": "question-2005116-3",
+      "questionNumber": 3,
+      "question": "PART 2. LETTER COMPLETIONQuestions 13–17Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 13 to 17. REHEARSALS AND A GROUP PRESENTATION Tuan's class was preparing a geography presentation for Friday. On Tuesday, he also learned that rehearsals for the school play would continue later than usual on Wednesday and Thursday. He did not want to leave the play, but he also did not want his presentation group to rush everything at the last minute. (13) ______. At the lunchtime meeting, the four students divided the presentation into clear sections. (14) ______. The other members took responsibility for the introduction, research, and slide design. On Wednesday, the group realised that designing the slides was taking much longer than expected. They still needed enough time to practise speaking. (15) ______. This gave them more time to prepare what they actually wanted to say. After Thursday's rehearsal, Tuan felt tired. He knew that staying up very late might make the next school day harder. (16) ______. The presentation went well on Friday, and Tuan was also able to take part in the play rehearsals. He realised that managing a busy week did not always mean giving up one activity completely. (17) ______. Question 13.A. He decided to miss the rehearsal and prepare the whole presentation alone.B. He waited until Thursday evening before mentioning the problem to his group.C. He explained the rehearsal change and suggested meeting at lunchtime on Wednesday.D. He asked the group to give him only the easiest part of the presentation.Write A, B, C or D: [Blank 1] Question 14.A. Tuan chose the map section because he could prepare it at home.B. Tuan chose the introduction because he expected to finish it quickly.C. Tuan agreed to design the slides as well as prepare his map section.D. Tuan suggested that all four students work on every section together.Write A, B, C or D: [Blank 2] Question 15.A. They moved the presentation to the following week without asking their teacher.B. They added more pictures so that each student would have less to say.C. They agreed to spend Thursday evening together finishing every slide.D. They simplified the slides and focused on the most important information.Write A, B, C or D: [Blank 3] Question 16.A. He decided to practise once more, even if it meant going to bed very late.B. He reviewed his speaking notes briefly, prepared his bag, and went to bed.C. He opened the slide file and spent the rest of the evening changing the design.D. He asked the group to meet online again so they could rehearse past midnight.Write A, B, C or D: [Blank 4] Question 17.A. He learned that extracurricular activities are manageable only when schoolwork is light.B. He decided that group members should always follow the same timetable.C. Managing a busy week may require adjusting plans rather than dropping worthwhile activities.D. He concluded that busy weeks are easiest when students complete most tasks on their own.Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. rehearsals and a group presentation tuan's class was preparing a geography presentation for friday. on tuesday, he also learned that rehearsals for the school play would continue later than usual on wednesday and thursday. he did not want to leave the play, but he also did not want his presentation group to rush everything at the last minute. (13) ______. at the lunchtime meeting, the four students divided the presentation into clear sections. (14) ______. the other members took responsibility for the introduction, research, and slide design. on wednesday, the group realised that designing the slides was taking much longer than expected. they still needed enough time to practise speaking. (15) ______. this gave them more time to prepare what they actually wanted to say. after thursday's rehearsal, tuan felt tired. he knew that staying up very late might make the next school day harder. (16) ______. the presentation went well on friday, and tuan was also able to take part in the play rehearsals. he realised that managing a busy week did not always mean giving up one activity completely. (17) ______. question 13.a. he decided to miss the rehearsal and prepare the whole presentation alone.b. he waited until thursday evening before mentioning the problem to his group.c. he explained the rehearsal change and suggested meeting at lunchtime on wednesday.d. he asked the group to give him only the easiest part of the presentation.write a, b, c or d: [blank 1] question 14.a. tuan chose the map section because he could prepare it at home.b. tuan chose the introduction because he expected to finish it quickly.c. tuan agreed to design the slides as well as prepare his map section.d. tuan suggested that all four students work on every section together.write a, b, c or d: [blank 2] question 15.a. they moved the presentation to the following week without asking their teacher.b. they added more pictures so that each student would have less to say.c. they agreed to spend thursday evening together finishing every slide.d. they simplified the slides and focused on the most important information.write a, b, c or d: [blank 3] question 16.a. he decided to practise once more, even if it meant going to bed very late.b. he reviewed his speaking notes briefly, prepared his bag, and went to bed.c. he opened the slide file and spent the rest of the evening changing the design.d. he asked the group to meet online again so they could rehearse past midnight.write a, b, c or d: [blank 4] question 17.a. he learned that extracurricular activities are manageable only when schoolwork is light.b. he decided that group members should always follow the same timetable.c. managing a busy week may require adjusting plans rather than dropping worthwhile activities.d. he concluded that busy weeks are easiest when students complete most tasks on their own.write a, b, c or d: [blank 5]",
+      "legacyQKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. rehearsals and a group presentation tuan's class was preparing a geography presentation for friday. on tuesday, he also learned that rehearsals for the school play would continue later than usual on wednesday and thursday. he did not want to leave the play, but he also did not want his presentation group to rush everything at the last minute. (13) ______. at the lunchtime meeting, the four students divided the presentation into clear sections. (14) ______. the other members took responsibility for the introduction, research, and slide design. on wednesday, the group realised that designing the slides was taking much longer than expected. they still needed enough time to practise speaking. (15) ______. this gave them more time to prepare what they actually wanted to say. after thursday's rehearsal, tuan felt tired. he knew that staying up very late might make the next school day harder. (16) ______. the presentation went well on friday, and tuan was also able to take part in the play rehearsals. he realised that managing a busy week did not always mean giving up one activity completely. (17) ______. question 13.a. he decided to miss the rehearsal and prepare the whole presentation alone.b. he waited until thursday evening before mentioning the problem to his group.c. he explained the rehearsal change and suggested meeting at lunchtime on wednesday.d. he asked the group to give him only the easiest part of the presentation.write a, b, c or d: {#1} question 14.a. tuan chose the map section because he could prepare it at home.b. tuan chose the introduction because he expected to finish it quickly.c. tuan agreed to design the slides as well as prepare his map section.d. tuan suggested that all four students work on every section together.write a, b, c or d: {#2} question 15.a. they moved the presentation to the following week without asking their teacher.b. they added more pictures so that each student would have less to say.c. they agreed to spend thursday evening together finishing every slide.d. they simplified the slides and focused on the most important information.write a, b, c or d: {#3} question 16.a. he decided to practise once more, even if it meant going to bed very late.b. he reviewed his speaking notes briefly, prepared his bag, and went to bed.c. he opened the slide file and spent the rest of the evening changing the design.d. he asked the group to meet online again so they could rehearse past midnight.write a, b, c or d: {#4} question 17.a. he learned that extracurricular activities are manageable only when schoolwork is light.b. he decided that group members should always follow the same timetable.c. managing a busy week may require adjusting plans rather than dropping worthwhile activities.d. he concluded that busy weeks are easiest when students complete most tasks on their own.write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        },
+        {
+          "index": 1,
+          "value": "a"
+        },
+        {
+          "index": 2,
+          "value": "d"
+        },
+        {
+          "index": 3,
+          "value": "b"
+        },
+        {
+          "index": 4,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005116-7",
+      "questionId": "question-2005116-7",
+      "questionNumber": 4,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Student: That was our last question. Thank you very much for telling us about your school days.b. Student: Did you play any games during the breaks?c. Mrs Lan: You're welcome. I'm glad you found the stories useful.d. Mrs Lan: Yes. We often played tug of war or hide-and-seek.A. a – b – d – cB. b – a – c – dC. b – d – a – cD. d – b – a – cWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. student: that was our last question. thank you very much for telling us about your school days.b. student: did you play any games during the breaks?c. mrs lan: you're welcome. i'm glad you found the stories useful.d. mrs lan: yes. we often played tug of war or hide-and-seek.a. a – b – d – cb. b – a – c – dc. b – d – a – cd. d – b – a – cwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. student: that was our last question. thank you very much for telling us about your school days.b. student: did you play any games during the breaks?c. mrs lan: you're welcome. i'm glad you found the stories useful.d. mrs lan: yes. we often played tug of war or hide-and-seek.a. a – b – d – cb. b – a – c – dc. b – d – a – cd. d – b – a – cwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005116-5",
+      "questionId": "question-2005116-5",
+      "questionNumber": 5,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Hearing these details helped us compare home life then with the way families live today.b. Last month, our class interviewed older residents about household life forty years ago.c. Finally, we presented our findings through posters and short recorded talks.d. They described cooking without modern appliances and collecting water from a shared well.A. d – b – a – cB. b – a – d – cC. b – d – a – cD. a – b – c – dWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. hearing these details helped us compare home life then with the way families live today.b. last month, our class interviewed older residents about household life forty years ago.c. finally, we presented our findings through posters and short recorded talks.d. they described cooking without modern appliances and collecting water from a shared well.a. d – b – a – cb. b – a – d – cc. b – d – a – cd. a – b – c – dwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. hearing these details helped us compare home life then with the way families live today.b. last month, our class interviewed older residents about household life forty years ago.c. finally, we presented our findings through posters and short recorded talks.d. they described cooking without modern appliances and collecting water from a shared well.a. d – b – a – cb. b – a – d – cc. b – d – a – cd. a – b – c – dwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005116-4",
+      "questionId": "question-2005116-4",
+      "questionNumber": 6,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Next, he checks how much time that starred task will need.b. Before starting his homework, Khoa writes all his tasks on one page.c. He then marks the most urgent task with a star.d. Only after this check does he begin working on it.A. b – a – c – dB. c – b – a – dC. b – c – d – aD. b – c – a – dWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. next, he checks how much time that starred task will need.b. before starting his homework, khoa writes all his tasks on one page.c. he then marks the most urgent task with a star.d. only after this check does he begin working on it.a. b – a – c – db. c – b – a – dc. b – c – d – ad. b – c – a – dwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. next, he checks how much time that starred task will need.b. before starting his homework, khoa writes all his tasks on one page.c. he then marks the most urgent task with a star.d. only after this check does he begin working on it.a. b – a – c – db. c – b – a – dc. b – c – d – ad. b – c – a – dwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "d",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005116-6",
+      "questionId": "question-2005116-6",
+      "questionNumber": 7,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. This care helps preserve a reminder of the town's past.b. Only one stone gate remains from the wall that once surrounded Minh Chau.c. Local authorities inspect it regularly and repair damaged stones when necessary.d. The wall was gradually removed as the town expanded and needed wider roads.A. d – b – a – cB. b – a – d – cC. a – b – c – dD. b – d – c – aWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. this care helps preserve a reminder of the town's past.b. only one stone gate remains from the wall that once surrounded minh chau.c. local authorities inspect it regularly and repair damaged stones when necessary.d. the wall was gradually removed as the town expanded and needed wider roads.a. d – b – a – cb. b – a – d – cc. a – b – c – dd. b – d – c – awrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. this care helps preserve a reminder of the town's past.b. only one stone gate remains from the wall that once surrounded minh chau.c. local authorities inspect it regularly and repair damaged stones when necessary.d. the wall was gradually removed as the town expanded and needed wider roads.a. d – b – a – cb. b – a – d – cc. a – b – c – dd. b – d – c – awrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "d",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005116-8",
+      "questionId": "question-2005116-8",
+      "questionNumber": 8,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. The completed recordings will be stored in the local library's oral-history collection.b. Then prepare five suitable questions to ask the resident.c. Our youth club is organising an oral-history project about changes in the town.d. After the interview, check all names and dates with the speaker.e. First, choose one resident over the age of sixty to interview.A. c – b – e – d – aB. b – c – e – a – dC. c – e – b – d – aD. c – e – d – b – aWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. the completed recordings will be stored in the local library's oral-history collection.b. then prepare five suitable questions to ask the resident.c. our youth club is organising an oral-history project about changes in the town.d. after the interview, check all names and dates with the speaker.e. first, choose one resident over the age of sixty to interview.a. c – b – e – d – ab. b – c – e – a – dc. c – e – b – d – ad. c – e – d – b – awrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. the completed recordings will be stored in the local library's oral-history collection.b. then prepare five suitable questions to ask the resident.c. our youth club is organising an oral-history project about changes in the town.d. after the interview, check all names and dates with the speaker.e. first, choose one resident over the age of sixty to interview.a. c – b – e – d – ab. b – c – e – a – dc. c – e – b – d – ad. c – e – d – b – awrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
