@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "account_name": "Tristan Oelofse",
+    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_key": "khoi_12",
+    "grade_num": "12",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR12EX57MOET",
+    "quiz_key": "gr12ex57moet",
+    "cmid": "752921",
+    "course_id": "11364",
+    "repo_path": "cloud_configs/khoi_12/session_5_exercises_49_63/gr12ex57moet.json",
+    "score": "10.00",
+    "score_pct": 100.0,
+    "question_count": 18,
+    "updated_at": "2026-12-07 19:48:42"
+  },
+  "answers": [
+    {
+      "answer": "d",
+      "id": "question-2000615-1",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        },
+        {
+          "index": 1,
+          "questionNumber": 24,
+          "value": "c"
+        },
+        {
+          "index": 2,
+          "value": "a"
+        },
+        {
+          "index": 3,
+          "value": "b"
+        },
+        {
+          "index": 4,
+          "value": "d"
+        },
+        {
+          "index": 5,
+          "value": "d"
+        },
+        {
+          "index": 6,
+          "value": "c"
+        },
+        {
+          "index": 7,
+          "value": "b"
+        }
+      ],
+      "legacyQKey": "part 4 — reading comprehension passage 1 — questions 23–30 read the following email extracts and mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. what is the passage mainly about?a. why plastic collection services should replace household habitsb. how shops can sell more convenient forms of packagingc. why residents prefer storing food in cardboard containersd. how residents reduce plastic waste through everyday choices write a, b, c or d: {#1} question 24. the phrase \"rinse out\" in an's email is closest in meaning to ______.a. replaceb. separatec. washd. collect write a, b, c or d: {#2} question 25. why does mai ask the food stall to leave out the plastic spoon?a. she already has a spoon she can use.b. the stall charges extra for every plastic spoon.c. she collects all the spoons for local recycling.d. she has decided to stop eating lunch at work. write a, b, c or d: {#3} question 26. the word \"they\" in linh's email refers to ______.a. the plastic items accepted by the collection serviceb. the takeaway containers linh uses to keep foodc. the shopping boxes tuan borrows from the shopd. the plastic spoons provided with mai's takeaway meals write a, b, c or d: {#4} question 27. which statement is not supported by the passage?a. tuan checks whether he needs a bag before shopping.b. mai asks the food stall to leave out plastic spoons.c. linh gives some containers a further use at home.d. an puts every plastic item in the collection bin. write a, b, c or d: {#5} question 28. which option best paraphrases an's statement that \"a recycling symbol alone does not tell me whether that service accepts an item\"?a. an asks the shop to remove symbols from plastic packaging.b. an chooses products according to the colours of their recycling symbols.c. an assumes that a recycling symbol guarantees collection everywhere.d. an checks local instructions instead of relying only on the symbol. write a, b, c or d: {#6} question 29. what is the main purpose of an's email?a. to compare the price of different plastic containersb. to explain why residents should stop buying foodc. to show how preparation affects the recycling processd. to describe the equipment used to produce plastic write a, b, c or d: {#7} question 30. what can be inferred from mai's and linh's examples?a. both habits depend on local services accepting items for recycling.b. existing items can meet needs that might otherwise require new ones.c. both habits require food sellers to change their usual service.d. these habits prevent people from having food left after meals. write a, b, c or d: {#8}",
+      "letter": "",
+      "options": [],
+      "question": "PART 4 — READING COMPREHENSION Passage 1 — Questions 23–30 Read the following email extracts and mark the letter A, B, C, or D to indicate the correct answer to each question. Question 23. What is the passage mainly about?A. Why plastic collection services should replace household habitsB. How shops can sell more convenient forms of packagingC. Why residents prefer storing food in cardboard containersD. How residents reduce plastic waste through everyday choices Write A, B, C or D: {#1} Question 24. The phrase \"rinse out\" in An's email is closest in meaning to ______.A. replaceB. separateC. washD. collect Write A, B, C or D: {#2} Question 25. Why does Mai ask the food stall to leave out the plastic spoon?A. She already has a spoon she can use.B. The stall charges extra for every plastic spoon.C. She collects all the spoons for local recycling.D. She has decided to stop eating lunch at work. Write A, B, C or D: {#3} Question 26. The word \"They\" in Linh's email refers to ______.A. the plastic items accepted by the collection serviceB. the takeaway containers Linh uses to keep foodC. the shopping boxes Tuan borrows from the shopD. the plastic spoons provided with Mai's takeaway meals Write A, B, C or D: {#4} Question 27. Which statement is NOT supported by the passage?A. Tuan checks whether he needs a bag before shopping.B. Mai asks the food stall to leave out plastic spoons.C. Linh gives some containers a further use at home.D. An puts every plastic item in the collection bin. Write A, B, C or D: {#5} Question 28. Which option best paraphrases An's statement that \"A recycling symbol alone does not tell me whether that service accepts an item\"?A. An asks the shop to remove symbols from plastic packaging.B. An chooses products according to the colours of their recycling symbols.C. An assumes that a recycling symbol guarantees collection everywhere.D. An checks local instructions instead of relying only on the symbol. Write A, B, C or D: {#6} Question 29. What is the main purpose of An's email?A. To compare the price of different plastic containersB. To explain why residents should stop buying foodC. To show how preparation affects the recycling processD. To describe the equipment used to produce plastic Write A, B, C or D: {#7} Question 30. What can be inferred from Mai's and Linh's examples?A. Both habits depend on local services accepting items for recycling.B. Existing items can meet needs that might otherwise require new ones.C. Both habits require food sellers to change their usual service.D. These habits prevent people from having food left after meals. Write A, B, C or D: {#8}",
+      "questionId": "question-2000615-1",
+      "questionKey": "part 4 — reading comprehension passage 1 — questions 23–30 read the following email extracts and mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. what is the passage mainly about?a. why plastic collection services should replace household habitsb. how shops can sell more convenient forms of packagingc. why residents prefer storing food in cardboard containersd. how residents reduce plastic waste through everyday choices write a, b, c or d: {#1} question 24. the phrase \"rinse out\" in an's email is closest in meaning to ______.a. replaceb. separatec. washd. collect write a, b, c or d: {#2} question 25. why does mai ask the food stall to leave out the plastic spoon?a. she already has a spoon she can use.b. the stall charges extra for every plastic spoon.c. she collects all the spoons for local recycling.d. she has decided to stop eating lunch at work. write a, b, c or d: {#3} question 26. the word \"they\" in linh's email refers to ______.a. the plastic items accepted by the collection serviceb. the takeaway containers linh uses to keep foodc. the shopping boxes tuan borrows from the shopd. the plastic spoons provided with mai's takeaway meals write a, b, c or d: {#4} question 27. which statement is not supported by the passage?a. tuan checks whether he needs a bag before shopping.b. mai asks the food stall to leave out plastic spoons.c. linh gives some containers a further use at home.d. an puts every plastic item in the collection bin. write a, b, c or d: {#5} question 28. which option best paraphrases an's statement that \"a recycling symbol alone does not tell me whether that service accepts an item\"?a. an asks the shop to remove symbols from plastic packaging.b. an chooses products according to the colours of their recycling symbols.c. an assumes that a recycling symbol guarantees collection everywhere.d. an checks local instructions instead of relying only on the symbol. write a, b, c or d: {#6} question 29. what is the main purpose of an's email?a. to compare the price of different plastic containersb. to explain why residents should stop buying foodc. to show how preparation affects the recycling processd. to describe the equipment used to produce plastic write a, b, c or d: {#7} question 30. what can be inferred from mai's and linh's examples?a. both habits depend on local services accepting items for recycling.b. existing items can meet needs that might otherwise require new ones.c. both habits require food sellers to change their usual service.d. these habits prevent people from having food left after meals. write a, b, c or d: {#8}",
+      "questionNumber": 1,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "b",
+      "id": "question-2000615-2",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        },
+        {
+          "index": 1,
+          "value": "c"
+        },
+        {
+          "index": 2,
+          "value": "c"
+        },
+        {
+          "index": 3,
+          "value": "b"
+        },
+        {
+          "index": 4,
+          "value": "a"
+        },
+        {
+          "index": 5,
+          "value": "a"
+        },
+        {
+          "index": 6,
+          "value": "d"
+        },
+        {
+          "index": 7,
+          "value": "d"
+        },
+        {
+          "index": 8,
+          "value": "a"
+        },
+        {
+          "index": 9,
+          "value": "d"
+        }
+      ],
+      "legacyQKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. the word \"observed\" in paragraph 1 is closest in meaning to ______.a. predictedb. recordedc. preferredd. required write a, b, c or d: {#1} question 32. how did the recorded public-transport share change across the two decades?a. it fell in 2015–2025 after rising during the preceding ten years.b. it remained unchanged in 2005–2015 before rising during the next decade.c. it rose by fewer percentage points in 2015–2025 than in 2005–2015.d. it rose by the same number of percentage points in both decades. write a, b, c or d: {#2} question 33. the phrase \"both groups\" in paragraph 3 refers to ______.a. workers near central routes and workers living in outer districtsb. workers surveyed in 2005 and workers expected to travel in 2035c. workers using public transport and workers travelling by card. bus drivers and workers responsible for planning public transport services write a, b, c or d: {#3} question 34. which of the following best paraphrases the bold sentence in paragraph 3?a. the rising public-transport share establishes that fewer workers travelled by car.b. the rising public-transport share does not establish that the number of car users fell.c. the rising public-transport share establishes that the number of car users stayed unchanged.d. the rising public-transport share does not allow the number of car users to grow. write a, b, c or d: {#4} question 35. a planner wants to calculate the number of workers using public transport in 2025. which additional information would be most useful?a. the total number of workers living in mariton in 2025b. the proportion of workers using public transport during 2005c. the operating hours of buses serving mariton's outer residential districtsd. the percentage of workers expected to use public transport in 2035 write a, b, c or d: {#5} question 36. where in paragraph 2 does the following sentence best fit?the plan behind the forecast proposed more frequent buses and new routes to growing residential districts.a. [i]b. [ii]c. [iv]d. [iii] write a, b, c or d: {#6} question 37. what is the main purpose of paragraph 4?a. to explain why workers near daytime routes should stop using public transportb. to recommend replacing daytime bus routes with services operating only at nightc. to establish that the forecast includes every worker living in an outer districtd. to illustrate how access can differ despite an increasing public-transport share write a, b, c or d: {#7} question 38. which of the following is not supported by the passage?a. the observed share of public-transport users increased between 2005 and 2025.b. routes and operating hours help explain differences in workers' transport access.c. passenger counts require information beyond the percentages given in the graph.d. the 2035 percentage records the result of a survey that has already finished. write a, b, c or d: {#8} question 39. which of the following best summarises the passage?a. public-transport use rose as a share of workers, but forecasts and access questions require careful interpretation.b. public-transport use rose at an increasing rate, making the forecast a record of completed change.c. public-transport use rose as a share of workers, establishing that fewer workers travelled by car.d. public-transport use rose because all workers gained equally convenient routes and suitable operating hours. write a, b, c or d: {#9} question 40. which of the following is the best title for the passage?a. how forecasts replace surveys in urban transport planningb. why mariton's workers have stopped travelling by carc. why rising transport shares prove equal access to servicesd. urban transport trends: reading the figures and their limits write a, b, c or d: {#10}",
+      "letter": "",
+      "options": [],
+      "question": "PART 4 — READING COMPREHENSION Passage 2 — Questions 31–40 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 31. The word \"observed\" in paragraph 1 is closest in meaning to ______.A. predictedB. recordedC. preferredD. required Write A, B, C or D: {#1} Question 32. How did the recorded public-transport share change across the two decades?A. It fell in 2015–2025 after rising during the preceding ten years.B. It remained unchanged in 2005–2015 before rising during the next decade.C. It rose by fewer percentage points in 2015–2025 than in 2005–2015.D. It rose by the same number of percentage points in both decades. Write A, B, C or D: {#2} Question 33. The phrase \"both groups\" in paragraph 3 refers to ______.A. workers near central routes and workers living in outer districtsB. workers surveyed in 2005 and workers expected to travel in 2035C. workers using public transport and workers travelling by carD. bus drivers and workers responsible for planning public transport services Write A, B, C or D: {#3} Question 34. Which of the following best paraphrases the bold sentence in paragraph 3?A. The rising public-transport share establishes that fewer workers travelled by car.B. The rising public-transport share does not establish that the number of car users fell.C. The rising public-transport share establishes that the number of car users stayed unchanged.D. The rising public-transport share does not allow the number of car users to grow. Write A, B, C or D: {#4} Question 35. A planner wants to calculate the number of workers using public transport in 2025. Which additional information would be most useful?A. The total number of workers living in Mariton in 2025B. The proportion of workers using public transport during 2005C. The operating hours of buses serving Mariton's outer residential districtsD. The percentage of workers expected to use public transport in 2035 Write A, B, C or D: {#5} Question 36. Where in paragraph 2 does the following sentence best fit?The plan behind the forecast proposed more frequent buses and new routes to growing residential districts.A. [I]B. [II]C. [IV]D. [III] Write A, B, C or D: {#6} Question 37. What is the main purpose of paragraph 4?A. To explain why workers near daytime routes should stop using public transportB. To recommend replacing daytime bus routes with services operating only at nightC. To establish that the forecast includes every worker living in an outer districtD. To illustrate how access can differ despite an increasing public-transport share Write A, B, C or D: {#7} Question 38. Which of the following is NOT supported by the passage?A. The observed share of public-transport users increased between 2005 and 2025.B. Routes and operating hours help explain differences in workers' transport access.C. Passenger counts require information beyond the percentages given in the graph.D. The 2035 percentage records the result of a survey that has already finished. Write A, B, C or D: {#8} Question 39. Which of the following best summarises the passage?A. Public-transport use rose as a share of workers, but forecasts and access questions require careful interpretation.B. Public-transport use rose at an increasing rate, making the forecast a record of completed change.C. Public-transport use rose as a share of workers, establishing that fewer workers travelled by car.D. Public-transport use rose because all workers gained equally convenient routes and suitable operating hours. Write A, B, C or D: {#9} Question 40. Which of the following is the best title for the passage?A. How Forecasts Replace Surveys in Urban Transport PlanningB. Why Mariton's Workers Have Stopped Travelling by CarC. Why Rising Transport Shares Prove Equal Access to ServicesD. Urban Transport Trends: Reading the Figures and Their Limits Write A, B, C or D: {#10}",
+      "questionId": "question-2000615-2",
+      "questionKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. the word \"observed\" in paragraph 1 is closest in meaning to ______.a. predictedb. recordedc. preferredd. required write a, b, c or d: {#1} question 32. how did the recorded public-transport share change across the two decades?a. it fell in 2015–2025 after rising during the preceding ten years.b. it remained unchanged in 2005–2015 before rising during the next decade.c. it rose by fewer percentage points in 2015–2025 than in 2005–2015.d. it rose by the same number of percentage points in both decades. write a, b, c or d: {#2} question 33. the phrase \"both groups\" in paragraph 3 refers to ______.a. workers near central routes and workers living in outer districtsb. workers surveyed in 2005 and workers expected to travel in 2035c. workers using public transport and workers travelling by card. bus drivers and workers responsible for planning public transport services write a, b, c or d: {#3} question 34. which of the following best paraphrases the bold sentence in paragraph 3?a. the rising public-transport share establishes that fewer workers travelled by car.b. the rising public-transport share does not establish that the number of car users fell.c. the rising public-transport share establishes that the number of car users stayed unchanged.d. the rising public-transport share does not allow the number of car users to grow. write a, b, c or d: {#4} question 35. a planner wants to calculate the number of workers using public transport in 2025. which additional information would be most useful?a. the total number of workers living in mariton in 2025b. the proportion of workers using public transport during 2005c. the operating hours of buses serving mariton's outer residential districtsd. the percentage of workers expected to use public transport in 2035 write a, b, c or d: {#5} question 36. where in paragraph 2 does the following sentence best fit?the plan behind the forecast proposed more frequent buses and new routes to growing residential districts.a. [i]b. [ii]c. [iv]d. [iii] write a, b, c or d: {#6} question 37. what is the main purpose of paragraph 4?a. to explain why workers near daytime routes should stop using public transportb. to recommend replacing daytime bus routes with services operating only at nightc. to establish that the forecast includes every worker living in an outer districtd. to illustrate how access can differ despite an increasing public-transport share write a, b, c or d: {#7} question 38. which of the following is not supported by the passage?a. the observed share of public-transport users increased between 2005 and 2025.b. routes and operating hours help explain differences in workers' transport access.c. passenger counts require information beyond the percentages given in the graph.d. the 2035 percentage records the result of a survey that has already finished. write a, b, c or d: {#8} question 39. which of the following best summarises the passage?a. public-transport use rose as a share of workers, but forecasts and access questions require careful interpretation.b. public-transport use rose at an increasing rate, making the forecast a record of completed change.c. public-transport use rose as a share of workers, establishing that fewer workers travelled by car.d. public-transport use rose because all workers gained equally convenient routes and suitable operating hours. write a, b, c or d: {#9} question 40. which of the following is the best title for the passage?a. how forecasts replace surveys in urban transport planningb. why mariton's workers have stopped travelling by carc. why rising transport shares prove equal access to servicesd. urban transport trends: reading the figures and their limits write a, b, c or d: {#10}",
+      "questionNumber": 2,
+      "selects": [],
+      "rightAnswer": ""
+    }
+  ]
+}
