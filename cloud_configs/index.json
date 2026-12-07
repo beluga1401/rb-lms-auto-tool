@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 18:26:16",
-  "total_configs": 119,
+  "updated_at": "2026-12-07 18:27:33",
+  "total_configs": 120,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -2143,6 +2143,24 @@
       "score_pct": 100.0,
       "question_count": 72,
       "updated_at": "2026-12-07 18:26:16"
+    },
+    {
+      "account_name": "Trần Đình Phát",
+      "class_name": "Khối 11 (LGK LC-Lớp 11XH (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 11XH (2026-2027)",
+      "class_key": "khoi_11",
+      "grade_num": "11",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR11EX56MOET",
+      "quiz_key": "gr11ex56moet",
+      "cmid": "752944",
+      "course_id": "4775",
+      "repo_path": "cloud_configs/khoi_11/session_5_exercises_49_63/gr11ex56moet.json",
+      "score": "100.00 trên 100.00",
+      "score_pct": 100.0,
+      "question_count": 115,
+      "updated_at": "2026-12-07 18:27:33"
     }
   ]
 }
