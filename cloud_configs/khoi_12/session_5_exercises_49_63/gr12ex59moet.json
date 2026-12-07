@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "account_name": "Tristan Oelofse",
+    "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+    "class_key": "khoi_12",
+    "grade_num": "12",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR12EX59MOET",
+    "quiz_key": "gr12ex59moet",
+    "cmid": "752923",
+    "course_id": "11364",
+    "repo_path": "cloud_configs/khoi_12/session_5_exercises_49_63/gr12ex59moet.json",
+    "score": "10.00",
+    "score_pct": 100.0,
+    "question_count": 40,
+    "updated_at": "2026-12-07 19:50:04"
+  },
+  "answers": [
+    {
+      "answer": "A. turn off",
+      "id": "question-2004256-1",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. greener visits to the sports centre please help us use water and electricity responsibly. after using an exercise room, remember to (1) {#1} the lights if nobody remains inside. visitors who want a bottle designed for repeated use should bring a (2) {#2} water bottle. drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. we refill a large drinking-water jug each morning, (3) {#3}. please take only the water you need and leave the area clean for the next person. our volunteers are preparing signs to raise (4) {#4} awareness. the signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. to prepare (5) {#5} next month's green day, the centre will also display leaflets about resource-saving habits. report leaking taps to reception (6) {#6} they can be repaired. a small problem should not become a daily waste of clean water.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. GREENER VISITS TO THE SPORTS CENTRE Please help us use water and electricity responsibly. After using an exercise room, remember to (1) [Blank 1] the lights if nobody remains inside. Visitors who want a bottle designed for repeated use should bring a (2) [Blank 2] water bottle. Drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. We refill a large drinking-water jug each morning, (3) [Blank 3] . Please take only the water you need and leave the area clean for the next person. Our volunteers are preparing signs to raise (4) [Blank 4] awareness. The signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. To prepare (5) [Blank 5] next month's Green Day, the centre will also display leaflets about resource-saving habits. Report leaking taps to reception (6) [Blank 6] they can be repaired. A small problem should not become a daily waste of clean water.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.turn offB.look upC.carry outD.turn onÔ (2):A.recyclableB.contaminatedC.reusableD.single-useÔ (3):A.which provides water only for the centre's volunteersB.which shows how much water each visitor drinksC.which reduces the need for single-use bottlesD.which means visitors must leave their bottles at receptionÔ (4):A.seasonalB.environmentalC.physicalD.personalÔ (5):A.forB.onC.atD.aboutÔ (6):A.so thatB.even thoughC.unlessD.as if",
+      "questionId": "question-2004256-1",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. greener visits to the sports centre please help us use water and electricity responsibly. after using an exercise room, remember to (1) [blank 1] the lights if nobody remains inside. visitors who want a bottle designed for repeated use should bring a (2) [blank 2] water bottle. drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. we refill a large drinking-water jug each morning, (3) [blank 3] . please take only the water you need and leave the area clean for the next person. our volunteers are preparing signs to raise (4) [blank 4] awareness. the signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. to prepare (5) [blank 5] next month's green day, the centre will also display leaflets about resource-saving habits. report leaking taps to reception (6) [blank 6] they can be repaired. a small problem should not become a daily waste of clean water.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.turn offb.look upc.carry outd.turn onô (2):a.recyclableb.contaminatedc.reusabled.single-useô (3):a.which provides water only for the centre's volunteersb.which shows how much water each visitor drinksc.which reduces the need for single-use bottlesd.which means visitors must leave their bottles at receptionô (4):a.seasonalb.environmentalc.physicald.personalô (5):a.forb.onc.atd.aboutô (6):a.so thatb.even thoughc.unlessd.as if",
+      "questionNumber": 1,
+      "selects": [
+        {
+          "index": 0,
+          "value": "A. turn off"
+        },
+        {
+          "index": 1,
+          "value": "C. reusable"
+        },
+        {
+          "index": 2,
+          "value": "C. which reduces the need for single-use bottles"
+        },
+        {
+          "index": 3,
+          "value": "B. environmental"
+        },
+        {
+          "index": 4,
+          "value": "A. for"
+        },
+        {
+          "index": 5,
+          "value": "A. so that"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "answer": "B. affordable",
+      "id": "question-2004256-2",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (7) {#1} homes and compare rent with other living costs. since the district expanded, two apartment buildings (8) {#2} beside the railway station. a reliable bus (9) {#3} connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (10) {#4} the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (11) {#5} can make a short journey surprisingly slow. the desk provides useful information. (12) {#6}, it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. HOUSING ADVICE FOR NEW RESIDENTS The Lakeside council has opened a housing advice desk for people moving into the district. Advisers can help families find (7) [Blank 7] homes and compare rent with other living costs. Since the district expanded, two apartment buildings (8) [Blank 8] beside the railway station. A reliable bus (9) [Blank 9] connects the station with the hospital and the industrial area. The farther a home is from someone's workplace, (10) [Blank 10] the daily journey may take. Before signing a rental agreement, check travel times during periods of heavy traffic. Road (11) [Blank 11] can make a short journey surprisingly slow. The desk provides useful information. (12) [Blank 12] , it cannot promise that a suitable flat will be available immediately. Please bring details of your budget and preferred location.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.affordabilityB.affordableC.affordablyD.affordÔ (8):A.have been builtB.had builtC.are buildingD.builtÔ (9):A.serviceB.serveC.servedD.servingÔ (10):A.as longB.the longerC.longestD.long and longÔ (11):A.connectionB.directionC.destinationD.congestionÔ (12):A.For exampleB.SimilarlyC.ThereforeD.However",
+      "questionId": "question-2004256-2",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (7) [blank 7] homes and compare rent with other living costs. since the district expanded, two apartment buildings (8) [blank 8] beside the railway station. a reliable bus (9) [blank 9] connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (10) [blank 10] the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (11) [blank 11] can make a short journey surprisingly slow. the desk provides useful information. (12) [blank 12] , it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.affordabilityb.affordablec.affordablyd.affordô (8):a.have been builtb.had builtc.are buildingd.builtô (9):a.serviceb.servec.servedd.servingô (10):a.as longb.the longerc.longestd.long and longô (11):a.connectionb.directionc.destinationd.congestionô (12):a.for exampleb.similarlyc.therefored.however",
+      "questionNumber": 2,
+      "selects": [
+        {
+          "index": 0,
+          "value": "B. affordable"
+        },
+        {
+          "index": 1,
+          "value": "A. have been built"
+        },
+        {
+          "index": 2,
+          "value": "A. service"
+        },
+        {
+          "index": 3,
+          "value": "B. the longer"
+        },
+        {
+          "index": 4,
+          "value": "D. congestion"
+        },
+        {
+          "index": 5,
+          "value": "D. However"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "answer": "B",
+      "id": "question-2004256-3",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "B"
+        },
+        {
+          "index": 3,
+          "value": "A"
+        },
+        {
+          "index": 4,
+          "value": "C"
+        }
+      ],
+      "legacyQKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. twenty years ago, hillcrest was a village outside the city. most homes stood along a narrow road, while the nearest secondary school and hospital were several kilometres away. (13) ______. reaching either facility involved a long walk followed by a bus ride. hillcrest is now part of the expanding city. since 2015, (14) ______. these developments have attracted families seeking larger homes outside the crowded centre. however, many adults still work in central districts, so they travel towards the city each morning. the main road has become busier. a direct bus now connects hillcrest with the hospital, but its first departure is at nine. morning appointments there begin at eight. (15) ______. for residents without cars, the new connection therefore has a practical limitation despite removing the need to change buses. a report also describes population trends. between 2000 and 2020, the urban share of the region's population rose from 30 to 45 per cent. over the same period, the rural share fell from 70 to 55 per cent. in other words, (16) ______. these percentages describe how the population was distributed; they do not, by themselves, tell readers how many people lived in either area. hillcrest's development needs to be assessed through residents' routines. for those with the earliest hospital appointments, (17) ______. evaluating urban development involves checking how new services fit the needs of the people using them. question 13.a. residents could usually reach both facilities without leaving their own streetb. residents had to travel beyond their neighbourhood to use these essential servicesc. residents had to change buses between the school and the nearby hospitald. residents lived farther from the school than they did from the hospital write a, b, c or d: {#1} question 14.a. many new housing estates will spread along the main roadb. many new housing estates have spread along the main roadc. many new housing estates had spread along the main road by 2012d. many new housing estates spread along the main road in 2010 write a, b, c or d: {#2} question 15.a. the first bus arrives before patients need to attend their earliest appointmentsb. the service starts too late for patients attending the earliest hospital appointmentsc. the hospital starts seeing patients after the first bus leaves the villaged. the new route requires patients to change buses before reaching the hospital write a, b, c or d: {#3} question 16.a. the urban share gained fifteen percentage points, while the rural share lost fifteenb. the urban share reached fifteen per cent, while the rural share remained unchangedc. both shares increased by fifteen percentage points over the same reporting periodd. the rural population lost fifteen thousand people, while the urban population gained fifteen write a, b, c or d: {#4} question 17.a. providing a later return bus would solve their difficulty getting there on timeb. building another bus stop would remove the need to change the departure timec. introducing an earlier departure would address the difficulty described in the reportd. increasing the number of seats would allow the first bus to arrive earlier write a, b, c or d: {#5}",
+      "letter": "",
+      "options": [],
+      "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and mark the letter A, B, C, or D to indicate the option that best fits each numbered blank from 13 to 17. Twenty years ago, Hillcrest was a village outside the city. Most homes stood along a narrow road, while the nearest secondary school and hospital were several kilometres away. (13) ______. Reaching either facility involved a long walk followed by a bus ride. Hillcrest is now part of the expanding city. Since 2015, (14) ______. These developments have attracted families seeking larger homes outside the crowded centre. However, many adults still work in central districts, so they travel towards the city each morning. The main road has become busier. A direct bus now connects Hillcrest with the hospital, but its first departure is at nine. Morning appointments there begin at eight. (15) ______. For residents without cars, the new connection therefore has a practical limitation despite removing the need to change buses. A report also describes population trends. Between 2000 and 2020, the urban share of the region's population rose from 30 to 45 per cent. Over the same period, the rural share fell from 70 to 55 per cent. In other words, (16) ______. These percentages describe how the population was distributed; they do not, by themselves, tell readers how many people lived in either area. Hillcrest's development needs to be assessed through residents' routines. For those with the earliest hospital appointments, (17) ______. Evaluating urban development involves checking how new services fit the needs of the people using them. Question 13.A. Residents could usually reach both facilities without leaving their own streetB. Residents had to travel beyond their neighbourhood to use these essential servicesC. Residents had to change buses between the school and the nearby hospitalD. Residents lived farther from the school than they did from the hospital Write A, B, C or D: {#1} Question 14.A. many new housing estates will spread along the main roadB. many new housing estates have spread along the main roadC. many new housing estates had spread along the main road by 2012D. many new housing estates spread along the main road in 2010 Write A, B, C or D: {#2} Question 15.A. The first bus arrives before patients need to attend their earliest appointmentsB. The service starts too late for patients attending the earliest hospital appointmentsC. The hospital starts seeing patients after the first bus leaves the villageD. The new route requires patients to change buses before reaching the hospital Write A, B, C or D: {#3} Question 16.A. the urban share gained fifteen percentage points, while the rural share lost fifteenB. the urban share reached fifteen per cent, while the rural share remained unchangedC. both shares increased by fifteen percentage points over the same reporting periodD. the rural population lost fifteen thousand people, while the urban population gained fifteen Write A, B, C or D: {#4} Question 17.A. providing a later return bus would solve their difficulty getting there on timeB. building another bus stop would remove the need to change the departure timeC. introducing an earlier departure would address the difficulty described in the reportD. increasing the number of seats would allow the first bus to arrive earlier Write A, B, C or D: {#5}",
+      "questionId": "question-2004256-3",
+      "questionKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. twenty years ago, hillcrest was a village outside the city. most homes stood along a narrow road, while the nearest secondary school and hospital were several kilometres away. (13) ______. reaching either facility involved a long walk followed by a bus ride. hillcrest is now part of the expanding city. since 2015, (14) ______. these developments have attracted families seeking larger homes outside the crowded centre. however, many adults still work in central districts, so they travel towards the city each morning. the main road has become busier. a direct bus now connects hillcrest with the hospital, but its first departure is at nine. morning appointments there begin at eight. (15) ______. for residents without cars, the new connection therefore has a practical limitation despite removing the need to change buses. a report also describes population trends. between 2000 and 2020, the urban share of the region's population rose from 30 to 45 per cent. over the same period, the rural share fell from 70 to 55 per cent. in other words, (16) ______. these percentages describe how the population was distributed; they do not, by themselves, tell readers how many people lived in either area. hillcrest's development needs to be assessed through residents' routines. for those with the earliest hospital appointments, (17) ______. evaluating urban development involves checking how new services fit the needs of the people using them. question 13.a. residents could usually reach both facilities without leaving their own streetb. residents had to travel beyond their neighbourhood to use these essential servicesc. residents had to change buses between the school and the nearby hospitald. residents lived farther from the school than they did from the hospital write a, b, c or d: {#1} question 14.a. many new housing estates will spread along the main roadb. many new housing estates have spread along the main roadc. many new housing estates had spread along the main road by 2012d. many new housing estates spread along the main road in 2010 write a, b, c or d: {#2} question 15.a. the first bus arrives before patients need to attend their earliest appointmentsb. the service starts too late for patients attending the earliest hospital appointmentsc. the hospital starts seeing patients after the first bus leaves the villaged. the new route requires patients to change buses before reaching the hospital write a, b, c or d: {#3} question 16.a. the urban share gained fifteen percentage points, while the rural share lost fifteenb. the urban share reached fifteen per cent, while the rural share remained unchangedc. both shares increased by fifteen percentage points over the same reporting periodd. the rural population lost fifteen thousand people, while the urban population gained fifteen write a, b, c or d: {#4} question 17.a. providing a later return bus would solve their difficulty getting there on timeb. building another bus stop would remove the need to change the departure timec. introducing an earlier departure would address the difficulty described in the reportd. increasing the number of seats would allow the first bus to arrive earlier write a, b, c or d: {#5}",
+      "questionNumber": 3,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "A",
+      "id": "question-2004256-7",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. once the fruit peels have been covered with the second layer of dry leaves, water the pile lightly so that the materials are damp.b. cover the bottom of the bin with a layer of dry leaves.c. cover these fruit peels with another layer of dry leaves.d. choose a suitable bin for your compost pile.e. place fruit peels on top of the dry leaves at the bottom.a. d – b – e – c – ab. b – d – c – e – ac. d – e – b – a – cd. d – b – c – a – e write a, b, c, or d - {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Once the fruit peels have been covered with the second layer of dry leaves, water the pile lightly so that the materials are damp.b. Cover the bottom of the bin with a layer of dry leaves.c. Cover these fruit peels with another layer of dry leaves.d. Choose a suitable bin for your compost pile.e. Place fruit peels on top of the dry leaves at the bottom.A. d – b – e – c – aB. b – d – c – e – aC. d – e – b – a – cD. d – b – c – a – e Write A, B, C, or D - {#1}",
+      "questionId": "question-2004256-7",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. once the fruit peels have been covered with the second layer of dry leaves, water the pile lightly so that the materials are damp.b. cover the bottom of the bin with a layer of dry leaves.c. cover these fruit peels with another layer of dry leaves.d. choose a suitable bin for your compost pile.e. place fruit peels on top of the dry leaves at the bottom.a. d – b – e – c – ab. b – d – c – e – ac. d – e – b – a – cd. d – b – c – a – e write a, b, c, or d - {#1}",
+      "questionNumber": 4,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "B",
+      "id": "question-2004256-8",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question dear mr nam,a. for this comparison, i would like to borrow the map you mentioned.b. our group is preparing a project comparing this urban area's earlier layout with its present one.c. this extension of the main road will help us explain how access has changed as the housing area has expanded.d. that map shows the main road's shorter route in 2010 alongside its longer route today.yours sincerely,maia. a – b – d – cb. b – a – d – cc. b – d – a – cd. b – a – c – d write a, b, c, or d - {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question Dear Mr Nam,a. For this comparison, I would like to borrow the map you mentioned.b. Our group is preparing a project comparing this urban area's earlier layout with its present one.c. This extension of the main road will help us explain how access has changed as the housing area has expanded.d. That map shows the main road's shorter route in 2010 alongside its longer route today.Yours sincerely,MaiA. a – b – d – cB. b – a – d – cC. b – d – a – cD. b – a – c – d Write A, B, C, or D - {#1}",
+      "questionId": "question-2004256-8",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question dear mr nam,a. for this comparison, i would like to borrow the map you mentioned.b. our group is preparing a project comparing this urban area's earlier layout with its present one.c. this extension of the main road will help us explain how access has changed as the housing area has expanded.d. that map shows the main road's shorter route in 2010 alongside its longer route today.yours sincerely,maia. a – b – d – cb. b – a – d – cc. b – d – a – cd. b – a – c – d write a, b, c, or d - {#1}",
+      "questionNumber": 5,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "A",
+      "id": "question-2004256-5",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. nam: do you think the sports centre will accept our refill-station proposal?b. mai: i think it will. the manager has asked us for details about the running costs.c. nam: then let's add those figures to the proposal before we submit it.d. mai: good idea. that should help the manager make a decision.a. a – b – c – db. a – c – b – dc. b – a – d – cd. c – d – a – b write a, b, c, or d - {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Nam: Do you think the sports centre will accept our refill-station proposal?b. Mai: I think it will. The manager has asked us for details about the running costs.c. Nam: Then let's add those figures to the proposal before we submit it.d. Mai: Good idea. That should help the manager make a decision.A. a – b – c – dB. a – c – b – dC. b – a – d – cD. c – d – a – b Write A, B, C, or D - {#1}",
+      "questionId": "question-2004256-5",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. nam: do you think the sports centre will accept our refill-station proposal?b. mai: i think it will. the manager has asked us for details about the running costs.c. nam: then let's add those figures to the proposal before we submit it.d. mai: good idea. that should help the manager make a decision.a. a – b – c – db. a – c – b – dc. b – a – d – cd. c – d – a – b write a, b, c, or d - {#1}",
+      "questionNumber": 6,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "C",
+      "id": "question-2004256-4",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. having outlined these effects, we recommend keeping each menu until it needs to be updated.b. this report examines the café's daily menu printing.c. this daily replacement wastes paper and the resources used to make it.d. the problem identified is that fresh menus are printed even when the dishes have not changed.a. b – c – d – ab. d – b – a – cc. b – d – c – ad. b – a – d – c write a, b, c, or d - {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Having outlined these effects, we recommend keeping each menu until it needs to be updated.b. This report examines the café's daily menu printing.c. This daily replacement wastes paper and the resources used to make it.d. The problem identified is that fresh menus are printed even when the dishes have not changed.A. b – c – d – aB. d – b – a – cC. b – d – c – aD. b – a – d – c Write A, B, C, or D - {#1}",
+      "questionId": "question-2004256-4",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. having outlined these effects, we recommend keeping each menu until it needs to be updated.b. this report examines the café's daily menu printing.c. this daily replacement wastes paper and the resources used to make it.d. the problem identified is that fresh menus are printed even when the dishes have not changed.a. b – c – d – ab. d – b – a – cc. b – d – c – ad. b – a – d – c write a, b, c, or d - {#1}",
+      "questionNumber": 7,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "d",
+      "id": "question-2004256-6",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. lan: we need a way for everyone to read this long file before friday's meeting.b. minh: let's print a copy for each person.c. lan: that would use a lot of paper. can everyone open it on their phone?d. minh: yes. i'll send the link to the group instead.e. lan: great. i'll add a reminder to your link asking them to read it before the meeting.a. a – c – b – d – eb. b – a – d – c – ec. a – b – d – e – cd. a – b – c – d – e write a, b, c, or d - {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. Question a. Lan: We need a way for everyone to read this long file before Friday's meeting.b. Minh: Let's print a copy for each person.c. Lan: That would use a lot of paper. Can everyone open it on their phone?d. Minh: Yes. I'll send the link to the group instead.e. Lan: Great. I'll add a reminder to your link asking them to read it before the meeting.A. a – c – b – d – eB. b – a – d – c – eC. a – b – d – e – cD. a – b – c – d – e Write A, B, C, or D - {#1}",
+      "questionId": "question-2004256-6",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a meaningful text or conversation. question a. lan: we need a way for everyone to read this long file before friday's meeting.b. minh: let's print a copy for each person.c. lan: that would use a lot of paper. can everyone open it on their phone?d. minh: yes. i'll send the link to the group instead.e. lan: great. i'll add a reminder to your link asking them to read it before the meeting.a. a – c – b – d – eb. b – a – d – c – ec. a – b – d – e – cd. a – b – c – d – e write a, b, c, or d - {#1}",
+      "questionNumber": 8,
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "answer": "A",
+      "id": "question-2018664-1",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        },
+        {
+          "index": 1,
+          "value": "D"
+        },
+        {
+          "index": 2,
+          "value": "C"
+        },
+        {
+          "index": 3,
+          "value": "D"
+        },
+        {
+          "index": 4,
+          "value": "A"
+        },
+        {
+          "index": 5,
+          "value": "D"
+        },
+        {
+          "index": 6,
+          "value": "D"
+        },
+        {
+          "index": 7,
+          "value": "C"
+        }
+      ],
+      "legacyQKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. which of the following best expresses the main idea of the passage?a. how urban growth changed westhaven's surroundings, services and living pressuresb. why westhaven's residents decided to return to their former villagec. how westhaven replaced its local shops with distant shopping centresd. why transport improvements prevented further building throughout the westhaven district write a, b, c or d: {#1} question 24. the word \"affordable\" in paragraph 4 is closest in meaning to ______.a. privately ownedb. recently builtc. centrally locatedd. reasonably priced write a, b, c or d: {#2} question 25. the phrase \"these routes\" in paragraph 3 refers to ______.a. the roads leading towards the former railway stationb. the rail lines connecting westhaven with nearby townsc. the bus services connecting westhaven with other districtsd. the paths running between the new housing blocks write a, b, c or d: {#3} question 26. according to paragraph 4, which feature was included in the new housing?a. fewer homes available to workers than before the district expandedb. free accommodation for workers who could not afford their rentc. flats reserved for people visiting from outside the local districtd. smaller flats intended for local workers who had lower incomes write a, b, c or d: {#4} question 27. which of the following is not true according to the passage?a. every household gained a home that it could comfortably afford.b. some shops appeared at street level below the new flats.c. passengers could reach hospitals without changing buses in the centre.d. some older residents appreciated having essential services nearer their homes. write a, b, c or d: {#5} question 28. which of the following best paraphrases the bold sentence in paragraph 4?a. residents found that shopping nearby had become cheaper than before.b. having nearby shops meant that residents stopped travelling outside westhaven.c. all new shops offered products that had previously been unavailable.d. easier access to shops did not guarantee affordable prices there. write a, b, c or d: {#6} question 29. what is the main purpose of paragraph 3?a. to show why the former railway station needed additional platformsb. to explain why bus passengers stopped travelling to other districtsc. to compare the prices charged by several hospitals in westhavend. to describe how transport links and nearby services became more convenient write a, b, c or d: {#7} question 30. what can be inferred about judging urban development only by the number of facilities?a. this approach establishes whether every resident can afford local services.b. this approach reveals how much individual households spend on housing.c. this approach may miss important differences in residents' living circumstances.d. this approach explains why residents originally chose their present homes. write a, b, c or d: {#8}",
+      "letter": "",
+      "options": [],
+      "question": "PART 4 — READING COMPREHENSION Passage 1 — Questions 23–30 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 23. Which of the following best expresses the main idea of the passage?A. How urban growth changed Westhaven's surroundings, services and living pressuresB. Why Westhaven's residents decided to return to their former villageC. How Westhaven replaced its local shops with distant shopping centresD. Why transport improvements prevented further building throughout the Westhaven district Write A, B, C or D: {#1} Question 24. The word \"affordable\" in paragraph 4 is closest in meaning to ______.A. privately ownedB. recently builtC. centrally locatedD. reasonably priced Write A, B, C or D: {#2} Question 25. The phrase \"These routes\" in paragraph 3 refers to ______.A. the roads leading towards the former railway stationB. the rail lines connecting Westhaven with nearby townsC. the bus services connecting Westhaven with other districtsD. the paths running between the new housing blocks Write A, B, C or D: {#3} Question 26. According to paragraph 4, which feature was included in the new housing?A. Fewer homes available to workers than before the district expandedB. Free accommodation for workers who could not afford their rentC. Flats reserved for people visiting from outside the local districtD. Smaller flats intended for local workers who had lower incomes Write A, B, C or D: {#4} Question 27. Which of the following is NOT true according to the passage?A. Every household gained a home that it could comfortably afford.B. Some shops appeared at street level below the new flats.C. Passengers could reach hospitals without changing buses in the centre.D. Some older residents appreciated having essential services nearer their homes. Write A, B, C or D: {#5} Question 28. Which of the following best paraphrases the bold sentence in paragraph 4?A. Residents found that shopping nearby had become cheaper than before.B. Having nearby shops meant that residents stopped travelling outside Westhaven.C. All new shops offered products that had previously been unavailable.D. Easier access to shops did not guarantee affordable prices there. Write A, B, C or D: {#6} Question 29. What is the main purpose of paragraph 3?A. To show why the former railway station needed additional platformsB. To explain why bus passengers stopped travelling to other districtsC. To compare the prices charged by several hospitals in WesthavenD. To describe how transport links and nearby services became more convenient Write A, B, C or D: {#7} Question 30. What can be inferred about judging urban development only by the number of facilities?A. This approach establishes whether every resident can afford local services.B. This approach reveals how much individual households spend on housing.C. This approach may miss important differences in residents' living circumstances.D. This approach explains why residents originally chose their present homes. Write A, B, C or D: {#8}",
+      "questionId": "question-2018664-1",
+      "questionKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. which of the following best expresses the main idea of the passage?a. how urban growth changed westhaven's surroundings, services and living pressuresb. why westhaven's residents decided to return to their former villagec. how westhaven replaced its local shops with distant shopping centresd. why transport improvements prevented further building throughout the westhaven district write a, b, c or d: {#1} question 24. the word \"affordable\" in paragraph 4 is closest in meaning to ______.a. privately ownedb. recently builtc. centrally locatedd. reasonably priced write a, b, c or d: {#2} question 25. the phrase \"these routes\" in paragraph 3 refers to ______.a. the roads leading towards the former railway stationb. the rail lines connecting westhaven with nearby townsc. the bus services connecting westhaven with other districtsd. the paths running between the new housing blocks write a, b, c or d: {#3} question 26. according to paragraph 4, which feature was included in the new housing?a. fewer homes available to workers than before the district expandedb. free accommodation for workers who could not afford their rentc. flats reserved for people visiting from outside the local districtd. smaller flats intended for local workers who had lower incomes write a, b, c or d: {#4} question 27. which of the following is not true according to the passage?a. every household gained a home that it could comfortably afford.b. some shops appeared at street level below the new flats.c. passengers could reach hospitals without changing buses in the centre.d. some older residents appreciated having essential services nearer their homes. write a, b, c or d: {#5} question 28. which of the following best paraphrases the bold sentence in paragraph 4?a. residents found that shopping nearby had become cheaper than before.b. having nearby shops meant that residents stopped travelling outside westhaven.c. all new shops offered products that had previously been unavailable.d. easier access to shops did not guarantee affordable prices there. write a, b, c or d: {#6} question 29. what is the main purpose of paragraph 3?a. to show why the former railway station needed additional platformsb. to explain why bus passengers stopped travelling to other districtsc. to compare the prices charged by several hospitals in westhavend. to describe how transport links and nearby services became more convenient write a, b, c or d: {#7} question 30. what can be inferred about judging urban development only by the number of facilities?a. this approach establishes whether every resident can afford local services.b. this approach reveals how much individual households spend on housing.c. this approach may miss important differences in residents' living circumstances.d. this approach explains why residents originally chose their present homes. write a, b, c or d: {#8}",
+      "questionNumber": 1,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "C",
+      "id": "question-2018664-2",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        },
+        {
+          "index": 1,
+          "value": "A"
+        },
+        {
+          "index": 2,
+          "value": "C"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        },
+        {
+          "index": 4,
+          "value": "A"
+        },
+        {
+          "index": 5,
+          "value": "C"
+        },
+        {
+          "index": 6,
+          "value": "B"
+        },
+        {
+          "index": 7,
+          "value": "D"
+        },
+        {
+          "index": 8,
+          "value": "A"
+        },
+        {
+          "index": 9,
+          "value": "C"
+        }
+      ],
+      "legacyQKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. what is the main idea of the passage?a. how volunteers could store decorations after a neighbourhood festivalb. why checking old lights was the main festival preparation taskc. how organisers could reduce waste from festival decorationsd. which decoration materials organisers should choose for the next festival write a, b, c or d: {#1} question 32. which detail is stated in the passage?a. some paper decorations were fixed to reusable frames.b. every family purchased new lights for the festival.c. the volunteers replaced every decoration after one evening.d. all decorations were accepted by the local recycling service. write a, b, c or d: {#2} question 33. the word \"retain\" in paragraph 4 is closest in meaning to ______.a. describeb. borrowc. keepd. change write a, b, c or d: {#3} question 34. the word \"which\" in paragraph 1 refers to ______.a. visitors buying decorations from several different local shopsb. organisers choosing decorations only for their initial appearancec. volunteers keeping the frames for use at another eventd. residents checking whether the stored lights still worked write a, b, c or d: {#4} question 35. which statement best expresses the meaning of the first sentence of paragraph 3?a. reusing an item requires preparations beyond its first use.b. reusing items depends mainly on choosing materials before purchase.c. keeping items is sufficient once another event is planned.d. storing items should precede an inspection of their condition. write a, b, c or d: {#5} question 36. what can be inferred from the passage?a. selecting durable materials can take the place of storage planning.b. checking old lights removes the need to inspect other decorations.c. a reusable decoration may still be discarded without arrangements.d. disposal arrangements primarily determine a decoration's initial visual design. write a, b, c or d: {#6} question 37. what is the main purpose of paragraph 3?a. to explain why visitors should arrive before sunsetb. to show how practical arrangements support future reusec. to describe how factories produce new festival decorationsd. to compare the popularity of different annual community celebrations write a, b, c or d: {#7} question 38. where does the following sentence best fit in paragraph 3?without someone responsible for that return, the storage place and the record alone will not ensure that the items are kept.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: {#8} question 39. which statement best summarises the report's recommendations?a. reduce short-lived purchases and organise the future reuse of suitable decorations.b. select paper decorations and prioritise recycling remaining materials after the festival.c. check and store decorations but postpone responsibility decisions until the next festival.d. retain existing frames and buy replacements before reviewing the other decorations' condition. write a, b, c or d: {#9} question 40. which is the best title for the passage?a. preparing storage arrangements for decorations after a community festivalb. choosing between the different materials used for festival decorationsc. planning festival decorations for more than one eveningd. reviewing the measured results of a festival waste reduction plan write a, b, c or d: {#10}",
+      "letter": "",
+      "options": [],
+      "question": "PART 4 — READING COMPREHENSION Passage 2 — Questions 31–40 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 31. What is the main idea of the passage?A. How volunteers could store decorations after a neighbourhood festivalB. Why checking old lights was the main festival preparation taskC. How organisers could reduce waste from festival decorationsD. Which decoration materials organisers should choose for the next festival Write A, B, C or D: {#1} Question 32. Which detail is stated in the passage?A. Some paper decorations were fixed to reusable frames.B. Every family purchased new lights for the festival.C. The volunteers replaced every decoration after one evening.D. All decorations were accepted by the local recycling service. Write A, B, C or D: {#2} Question 33. The word \"retain\" in paragraph 4 is closest in meaning to ______.A. describeB. borrowC. keepD. change Write A, B, C or D: {#3} Question 34. The word \"which\" in paragraph 1 refers to ______.A. visitors buying decorations from several different local shopsB. organisers choosing decorations only for their initial appearanceC. volunteers keeping the frames for use at another eventD. residents checking whether the stored lights still worked Write A, B, C or D: {#4} Question 35. Which statement best expresses the meaning of the first sentence of paragraph 3?A. Reusing an item requires preparations beyond its first use.B. Reusing items depends mainly on choosing materials before purchase.C. Keeping items is sufficient once another event is planned.D. Storing items should precede an inspection of their condition. Write A, B, C or D: {#5} Question 36. What can be inferred from the passage?A. Selecting durable materials can take the place of storage planning.B. Checking old lights removes the need to inspect other decorations.C. A reusable decoration may still be discarded without arrangements.D. Disposal arrangements primarily determine a decoration's initial visual design. Write A, B, C or D: {#6} Question 37. What is the main purpose of paragraph 3?A. To explain why visitors should arrive before sunsetB. To show how practical arrangements support future reuseC. To describe how factories produce new festival decorationsD. To compare the popularity of different annual community celebrations Write A, B, C or D: {#7} Question 38. Where does the following sentence best fit in paragraph 3?Without someone responsible for that return, the storage place and the record alone will not ensure that the items are kept.A. [I]B. [II]C. [III]D. [IV] Write A, B, C or D: {#8} Question 39. Which statement best summarises the report's recommendations?A. Reduce short-lived purchases and organise the future reuse of suitable decorations.B. Select paper decorations and prioritise recycling remaining materials after the festival.C. Check and store decorations but postpone responsibility decisions until the next festival.D. Retain existing frames and buy replacements before reviewing the other decorations' condition. Write A, B, C or D: {#9} Question 40. Which is the best title for the passage?A. Preparing Storage Arrangements for Decorations After a Community FestivalB. Choosing Between the Different Materials Used for Festival DecorationsC. Planning Festival Decorations for More Than One EveningD. Reviewing the Measured Results of a Festival Waste Reduction Plan Write A, B, C or D: {#10}",
+      "questionId": "question-2018664-2",
+      "questionKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. what is the main idea of the passage?a. how volunteers could store decorations after a neighbourhood festivalb. why checking old lights was the main festival preparation taskc. how organisers could reduce waste from festival decorationsd. which decoration materials organisers should choose for the next festival write a, b, c or d: {#1} question 32. which detail is stated in the passage?a. some paper decorations were fixed to reusable frames.b. every family purchased new lights for the festival.c. the volunteers replaced every decoration after one evening.d. all decorations were accepted by the local recycling service. write a, b, c or d: {#2} question 33. the word \"retain\" in paragraph 4 is closest in meaning to ______.a. describeb. borrowc. keepd. change write a, b, c or d: {#3} question 34. the word \"which\" in paragraph 1 refers to ______.a. visitors buying decorations from several different local shopsb. organisers choosing decorations only for their initial appearancec. volunteers keeping the frames for use at another eventd. residents checking whether the stored lights still worked write a, b, c or d: {#4} question 35. which statement best expresses the meaning of the first sentence of paragraph 3?a. reusing an item requires preparations beyond its first use.b. reusing items depends mainly on choosing materials before purchase.c. keeping items is sufficient once another event is planned.d. storing items should precede an inspection of their condition. write a, b, c or d: {#5} question 36. what can be inferred from the passage?a. selecting durable materials can take the place of storage planning.b. checking old lights removes the need to inspect other decorations.c. a reusable decoration may still be discarded without arrangements.d. disposal arrangements primarily determine a decoration's initial visual design. write a, b, c or d: {#6} question 37. what is the main purpose of paragraph 3?a. to explain why visitors should arrive before sunsetb. to show how practical arrangements support future reusec. to describe how factories produce new festival decorationsd. to compare the popularity of different annual community celebrations write a, b, c or d: {#7} question 38. where does the following sentence best fit in paragraph 3?without someone responsible for that return, the storage place and the record alone will not ensure that the items are kept.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: {#8} question 39. which statement best summarises the report's recommendations?a. reduce short-lived purchases and organise the future reuse of suitable decorations.b. select paper decorations and prioritise recycling remaining materials after the festival.c. check and store decorations but postpone responsibility decisions until the next festival.d. retain existing frames and buy replacements before reviewing the other decorations' condition. write a, b, c or d: {#9} question 40. which is the best title for the passage?a. preparing storage arrangements for decorations after a community festivalb. choosing between the different materials used for festival decorationsc. planning festival decorations for more than one eveningd. reviewing the measured results of a festival waste reduction plan write a, b, c or d: {#10}",
+      "questionNumber": 2,
+      "selects": [],
+      "rightAnswer": ""
+    }
+  ]
+}
