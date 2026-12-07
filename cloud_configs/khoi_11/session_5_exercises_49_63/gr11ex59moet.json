@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 11",
+    "raw_class_name": "Khối 11",
+    "class_key": "khoi_11",
+    "grade_num": "11",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR11EX59MOET",
+    "quiz_key": "gr11ex59moet",
+    "cmid": "752947",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_11\/session_5_exercises_49_63\/gr11ex59moet.json",
+    "score": "10.00",
+    "score_pct": 0,
+    "question_count": 2,
+    "updated_at": "2026-12-07 07:00:25"
+  },
+  "answers": [
+    {
+      "id": "question-2027328-1",
+      "questionId": "question-2027328-1",
+      "questionNumber": 1,
+      "question": "PART 4 — READING COMPREHENSION Passage 1 — Questions 23–30 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 23.What is the passage mainly about?A. Why youth programmes should focus mainly on classroom presentationsB. How local schools replaced lessons with community volunteer workC. How a regional student project combined teamwork with community activitiesD. Why visiting students needed more time to explore the host city Write A, B, C or D: [Blank 1] Question 24.The word \"practical\" in paragraph 3 is closest in meaning to ______.A. useful in real situationsB. planned for a long timeC. difficult to completeD. well known to everyone Write A, B, C or D: [Blank 2] Question 25.The phrase \"This arrangement\" in paragraph 2 refers to ______.A. the orientation held on the programme's first morningB. the community centres selected for the projectC. the visiting students from several partner schoolsD. the mixed teams of local and visiting students Write A, B, C or D: [Blank 3] Question 26.According to paragraph 3, what did students do before choosing a community task?A. They attended talks about local community problems.B. They designed posters for a regional competition.C. They joined language classes for the whole afternoon.D. They discussed task options with centre staff. Write A, B, C or D: [Blank 4] Question 27.Which of the following is NOT TRUE according to the passage?A. Teams included both local students and visiting students.B. Students chose their activities without consulting centre staff.C. Each team visited a community centre during the programme.D. Teams shared their learning at the end of the programme. Write A, B, C or D: [Blank 5] Question 28.Which of the following best paraphrases the overall purpose of the project?A. The project linked useful community work with direct student cooperation.B. The programme mainly allowed visitors to explore the city independently.C. The project required visitors to complete several tasks without local guidance.D. The programme focused mainly on comparing school systems in several countries. Write A, B, C or D: [Blank 6] Question 29.What is the main purpose of paragraph 4?A. To explain why several students decided to leave the project earlyB. To compare the community project with an earlier regional programme nearbyC. To describe the selection process used before students joined the exchangeD. To report what students did and learned during their final reflection Write A, B, C or D: [Blank 7] Question 30.What can be inferred from the participants' comments?A. Working on a shared task helped students communicate more naturally.B. Community work succeeded because participants already knew one another.C. Students learned more from presentations than from practical cooperation.D. Mixed teams worked well because all members had identical skills. Write A, B, C or D: [Blank 8]",
+      "questionKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23.what is the passage mainly about?a. why youth programmes should focus mainly on classroom presentationsb. how local schools replaced lessons with community volunteer workc. how a regional student project combined teamwork with community activitiesd. why visiting students needed more time to explore the host city write a, b, c or d: [blank 1] question 24.the word \"practical\" in paragraph 3 is closest in meaning to ______.a. useful in real situationsb. planned for a long timec. difficult to completed. well known to everyone write a, b, c or d: [blank 2] question 25.the phrase \"this arrangement\" in paragraph 2 refers to ______.a. the orientation held on the programme's first morningb. the community centres selected for the projectc. the visiting students from several partner schoolsd. the mixed teams of local and visiting students write a, b, c or d: [blank 3] question 26.according to paragraph 3, what did students do before choosing a community task?a. they attended talks about local community problems.b. they designed posters for a regional competition.c. they joined language classes for the whole afternoon.d. they discussed task options with centre staff. write a, b, c or d: [blank 4] question 27.which of the following is not true according to the passage?a. teams included both local students and visiting students.b. students chose their activities without consulting centre staff.c. each team visited a community centre during the programme.d. teams shared their learning at the end of the programme. write a, b, c or d: [blank 5] question 28.which of the following best paraphrases the overall purpose of the project?a. the project linked useful community work with direct student cooperation.b. the programme mainly allowed visitors to explore the city independently.c. the project required visitors to complete several tasks without local guidance.d. the programme focused mainly on comparing school systems in several countries. write a, b, c or d: [blank 6] question 29.what is the main purpose of paragraph 4?a. to explain why several students decided to leave the project earlyb. to compare the community project with an earlier regional programme nearbyc. to describe the selection process used before students joined the exchanged. to report what students did and learned during their final reflection write a, b, c or d: [blank 7] question 30.what can be inferred from the participants' comments?a. working on a shared task helped students communicate more naturally.b. community work succeeded because participants already knew one another.c. students learned more from presentations than from practical cooperation.d. mixed teams worked well because all members had identical skills. write a, b, c or d: [blank 8]",
+      "legacyQKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23.what is the passage mainly about?a. why youth programmes should focus mainly on classroom presentationsb. how local schools replaced lessons with community volunteer workc. how a regional student project combined teamwork with community activitiesd. why visiting students needed more time to explore the host city write a, b, c or d: {#1} question 24.the word \"practical\" in paragraph 3 is closest in meaning to ______.a. useful in real situationsb. planned for a long timec. difficult to completed. well known to everyone write a, b, c or d: {#2} question 25.the phrase \"this arrangement\" in paragraph 2 refers to ______.a. the orientation held on the programme's first morningb. the community centres selected for the projectc. the visiting students from several partner schoolsd. the mixed teams of local and visiting students write a, b, c or d: {#3} question 26.according to paragraph 3, what did students do before choosing a community task?a. they attended talks about local community problems.b. they designed posters for a regional competition.c. they joined language classes for the whole afternoon.d. they discussed task options with centre staff. write a, b, c or d: {#4} question 27.which of the following is not true according to the passage?a. teams included both local students and visiting students.b. students chose their activities without consulting centre staff.c. each team visited a community centre during the programme.d. teams shared their learning at the end of the programme. write a, b, c or d: {#5} question 28.which of the following best paraphrases the overall purpose of the project?a. the project linked useful community work with direct student cooperation.b. the programme mainly allowed visitors to explore the city independently.c. the project required visitors to complete several tasks without local guidance.d. the programme focused mainly on comparing school systems in several countries. write a, b, c or d: {#6} question 29.what is the main purpose of paragraph 4?a. to explain why several students decided to leave the project earlyb. to compare the community project with an earlier regional programme nearbyc. to describe the selection process used before students joined the exchanged. to report what students did and learned during their final reflection write a, b, c or d: {#7} question 30.what can be inferred from the participants' comments?a. working on a shared task helped students communicate more naturally.b. community work succeeded because participants already knew one another.c. students learned more from presentations than from practical cooperation.d. mixed teams worked well because all members had identical skills. write a, b, c or d: {#8}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        },
+        {
+          "index": 1,
+          "value": "a"
+        },
+        {
+          "index": 2,
+          "value": "d"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "b"
+        },
+        {
+          "index": 5,
+          "value": "a"
+        },
+        {
+          "index": 6,
+          "value": "d"
+        },
+        {
+          "index": 7,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2027328-2",
+      "questionId": "question-2027328-2",
+      "questionNumber": 2,
+      "question": "PART 4 — READING COMPREHENSION Passage 2 — Questions 31–40 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 31.The word \"inclusive\" in paragraph 1 is closest in meaning to ______.A. too expensive for most citiesB. simple to replace when damagedC. controlled mainly by digital devicesD. suitable for many different users Write A, B, C or D: [Blank 1] Question 32.Why did the designers include printed maps and physical controls?A. To help buses move more quickly between the redesigned stopsB. To ensure the service could be used without a smartphoneC. To collect more detailed information about individual bus passengersD. To persuade residents to stop using printed travel information Write A, B, C or D: [Blank 2] Question 33.The phrase \"These additions\" in paragraph 2 refers to ______.A. the added maps, controls, and audio information at the stopsB. the decision to store passenger images at each bus stopC. the increase in passenger numbers during the first monthD. the problems caused by crowded buses in the city centre Write A, B, C or D: [Blank 3] Question 34.Which of the following best paraphrases the design principle described in paragraph 1?A. Smart transport works well only when every passenger owns a modern phone.B. Smart services can use technology without making basic access depend on phones.C. Cities should remove digital services whenever some residents find them difficult.D. Printed information is always more reliable than digital information for passengers. Write A, B, C or D: [Blank 4] Question 35.What can be inferred about the designers' idea of a \"smart\" transport system?A. They believed the smartest system was the one using the most devices.B. They regarded printed information as a temporary feature that should soon disappear.C. They expected passengers to learn the new app before using any bus.D. They viewed smart design as technology that remained useful to different passengers. Write A, B, C or D: [Blank 5] Question 36.Where in paragraph 4 does the following sentence best fit?This mixed use suggested that no single information format worked best for everyone.A. [I]B. [II]C. [III]D. [IV] Write A, B, C or D: [Blank 6] Question 37.What is the main purpose of paragraph 4?A. To compare Eastview's transport habits with those of nearby citiesB. To report trial results and practical issues that still needed attentionC. To describe how engineers manufactured the electronic displays for the stopsD. To explain why buses were chosen instead of trains for the project Write A, B, C or D: [Blank 7] Question 38.Which of the following is NOT supported by the passage?A. Some passengers checked the real-time displays instead of relying only on the app.B. Designers provided non-digital ways to obtain basic travel information.C. The system stored images showing the identities of individual passengers.D. The city adjusted several features after practical problems appeared. Write A, B, C or D: [Blank 8] Question 39.Which of the following best summarises the passage?A. Smart bus stops succeed only when most passengers regularly use mobile apps.B. Eastview's trial failed because printed information could not work with smart technology.C. Smart transport works better when digital convenience is combined with accessible alternatives.D. Cities can improve transport simply by adding more digital equipment to each stop. Write A, B, C or D: [Blank 9] Question 40.Which of the following is the best title for the passage?A. Why Printed Maps Still Control City TransportB. Smart Stops That Work for More PeopleC. Building Faster Roads for Tomorrow's BusesD. How One App Replaced Every Bus Stop Write A, B, C or D: [Blank 10]",
+      "questionKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31.the word \"inclusive\" in paragraph 1 is closest in meaning to ______.a. too expensive for most citiesb. simple to replace when damagedc. controlled mainly by digital devicesd. suitable for many different users write a, b, c or d: [blank 1] question 32.why did the designers include printed maps and physical controls?a. to help buses move more quickly between the redesigned stopsb. to ensure the service could be used without a smartphonec. to collect more detailed information about individual bus passengersd. to persuade residents to stop using printed travel information write a, b, c or d: [blank 2] question 33.the phrase \"these additions\" in paragraph 2 refers to ______.a. the added maps, controls, and audio information at the stopsb. the decision to store passenger images at each bus stopc. the increase in passenger numbers during the first monthd. the problems caused by crowded buses in the city centre write a, b, c or d: [blank 3] question 34.which of the following best paraphrases the design principle described in paragraph 1?a. smart transport works well only when every passenger owns a modern phone.b. smart services can use technology without making basic access depend on phones.c. cities should remove digital services whenever some residents find them difficult.d. printed information is always more reliable than digital information for passengers. write a, b, c or d: [blank 4] question 35.what can be inferred about the designers' idea of a \"smart\" transport system?a. they believed the smartest system was the one using the most devices.b. they regarded printed information as a temporary feature that should soon disappear.c. they expected passengers to learn the new app before using any bus.d. they viewed smart design as technology that remained useful to different passengers. write a, b, c or d: [blank 5] question 36.where in paragraph 4 does the following sentence best fit?this mixed use suggested that no single information format worked best for everyone.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: [blank 6] question 37.what is the main purpose of paragraph 4?a. to compare eastview's transport habits with those of nearby citiesb. to report trial results and practical issues that still needed attentionc. to describe how engineers manufactured the electronic displays for the stopsd. to explain why buses were chosen instead of trains for the project write a, b, c or d: [blank 7] question 38.which of the following is not supported by the passage?a. some passengers checked the real-time displays instead of relying only on the app.b. designers provided non-digital ways to obtain basic travel information.c. the system stored images showing the identities of individual passengers.d. the city adjusted several features after practical problems appeared. write a, b, c or d: [blank 8] question 39.which of the following best summarises the passage?a. smart bus stops succeed only when most passengers regularly use mobile apps.b. eastview's trial failed because printed information could not work with smart technology.c. smart transport works better when digital convenience is combined with accessible alternatives.d. cities can improve transport simply by adding more digital equipment to each stop. write a, b, c or d: [blank 9] question 40.which of the following is the best title for the passage?a. why printed maps still control city transportb. smart stops that work for more peoplec. building faster roads for tomorrow's busesd. how one app replaced every bus stop write a, b, c or d: [blank 10]",
+      "legacyQKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31.the word \"inclusive\" in paragraph 1 is closest in meaning to ______.a. too expensive for most citiesb. simple to replace when damagedc. controlled mainly by digital devicesd. suitable for many different users write a, b, c or d: {#1} question 32.why did the designers include printed maps and physical controls?a. to help buses move more quickly between the redesigned stopsb. to ensure the service could be used without a smartphonec. to collect more detailed information about individual bus passengersd. to persuade residents to stop using printed travel information write a, b, c or d: {#2} question 33.the phrase \"these additions\" in paragraph 2 refers to ______.a. the added maps, controls, and audio information at the stopsb. the decision to store passenger images at each bus stopc. the increase in passenger numbers during the first monthd. the problems caused by crowded buses in the city centre write a, b, c or d: {#3} question 34.which of the following best paraphrases the design principle described in paragraph 1?a. smart transport works well only when every passenger owns a modern phone.b. smart services can use technology without making basic access depend on phones.c. cities should remove digital services whenever some residents find them difficult.d. printed information is always more reliable than digital information for passengers. write a, b, c or d: {#4} question 35.what can be inferred about the designers' idea of a \"smart\" transport system?a. they believed the smartest system was the one using the most devices.b. they regarded printed information as a temporary feature that should soon disappear.c. they expected passengers to learn the new app before using any bus.d. they viewed smart design as technology that remained useful to different passengers. write a, b, c or d: {#5} question 36.where in paragraph 4 does the following sentence best fit?this mixed use suggested that no single information format worked best for everyone.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: {#6} question 37.what is the main purpose of paragraph 4?a. to compare eastview's transport habits with those of nearby citiesb. to report trial results and practical issues that still needed attentionc. to describe how engineers manufactured the electronic displays for the stopsd. to explain why buses were chosen instead of trains for the project write a, b, c or d: {#7} question 38.which of the following is not supported by the passage?a. some passengers checked the real-time displays instead of relying only on the app.b. designers provided non-digital ways to obtain basic travel information.c. the system stored images showing the identities of individual passengers.d. the city adjusted several features after practical problems appeared. write a, b, c or d: {#8} question 39.which of the following best summarises the passage?a. smart bus stops succeed only when most passengers regularly use mobile apps.b. eastview's trial failed because printed information could not work with smart technology.c. smart transport works better when digital convenience is combined with accessible alternatives.d. cities can improve transport simply by adding more digital equipment to each stop. write a, b, c or d: {#9} question 40.which of the following is the best title for the passage?a. why printed maps still control city transportb. smart stops that work for more peoplec. building faster roads for tomorrow's busesd. how one app replaced every bus stop write a, b, c or d: {#10}",
+      "letter": "",
+      "answer": "d",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        },
+        {
+          "index": 1,
+          "value": "b"
+        },
+        {
+          "index": 2,
+          "value": "a"
+        },
+        {
+          "index": 3,
+          "value": "b"
+        },
+        {
+          "index": 4,
+          "value": "d"
+        },
+        {
+          "index": 5,
+          "value": "c"
+        },
+        {
+          "index": 6,
+          "value": "b"
+        },
+        {
+          "index": 7,
+          "value": "c"
+        },
+        {
+          "index": 8,
+          "value": "c"
+        },
+        {
+          "index": 9,
+          "value": "b"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
