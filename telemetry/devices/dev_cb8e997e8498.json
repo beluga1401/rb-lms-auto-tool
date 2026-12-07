@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Trịnh Quốc Tiến",
   "last_login_user": "",
-  "updated_at": "2026-12-07 19:41:36",
+  "updated_at": "2026-12-07 19:41:39",
   "total_records": 1,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "752937",
       "attempt_id": "1914157",
-      "score": "Đã hoàn thành",
-      "score_pct": -1,
+      "score": "100.00",
+      "score_pct": 100,
       "time_taken": "",
       "state": "Đã hoàn thành",
-      "source": "completed_notice",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/processattempt.php",
-      "recorded_at": "2026-12-07 19:41:36"
+      "source": "quiz_view_summary",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/view.php?id=752937",
+      "recorded_at": "2026-12-07 19:41:39"
     }
   ]
 }
