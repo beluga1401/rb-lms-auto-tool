@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 19:36:05",
-  "total_configs": 120,
+  "updated_at": "2026-12-07 19:48:42",
+  "total_configs": 121,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -2161,6 +2161,24 @@
       "score_pct": 100.0,
       "question_count": 90,
       "updated_at": "2026-12-07 19:36:05"
+    },
+    {
+      "account_name": "Tristan Oelofse",
+      "class_name": "Khối 12 (LGK LC-Lớp 12TN (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 12TN (2026-2027)",
+      "class_key": "khoi_12",
+      "grade_num": "12",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR12EX57MOET",
+      "quiz_key": "gr12ex57moet",
+      "cmid": "752921",
+      "course_id": "11364",
+      "repo_path": "cloud_configs/khoi_12/session_5_exercises_49_63/gr12ex57moet.json",
+      "score": "10.00",
+      "score_pct": 100.0,
+      "question_count": 18,
+      "updated_at": "2026-12-07 19:48:42"
     }
   ]
 }
