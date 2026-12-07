@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "account_name": "Student_Mobile",
-    "class_name": "Khối 11",
-    "raw_class_name": "Khối 11",
+    "account_name": "Trần Đình Phát",
+    "class_name": "Khối 11 (LGK LC-Lớp 11XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 11XH (2026-2027)",
     "class_key": "khoi_11",
     "grade_num": "11",
     "unit_name": "SESSION 5 - EXERCISES 49-63",
@@ -10,12 +10,12 @@
     "quiz_title": "GR11EX60MOET",
     "quiz_key": "gr11ex60moet",
     "cmid": "752948",
-    "course_id": "11364",
-    "repo_path": "cloud_configs\/khoi_11\/session_5_exercises_49_63\/gr11ex60moet.json",
-    "score": "1.00",
-    "score_pct": 0,
-    "question_count": 8,
-    "updated_at": "2026-12-07 07:01:10"
+    "course_id": "4775",
+    "repo_path": "cloud_configs/khoi_11/session_5_exercises_49_63/gr11ex60moet.json",
+    "score": "100.00 trên 100.00",
+    "score_pct": 100.0,
+    "question_count": 66,
+    "updated_at": "2026-12-07 18:44:52"
   },
   "answers": [
     {
@@ -254,6 +254,476 @@
         }
       ],
       "selects": []
+    },
+    {
+      "id": "question-2024998-1",
+      "questionId": "question-2024998-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following information text and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. REGIONAL STUDENT DAY Our school will welcome students from several partner schools next Friday. Taking part in a (1) [Blank 1] gives students a chance to learn about one another's ideas and traditions. Students interested in (2) [Blank 2] the programme should register by Monday. The morning programme includes a team challenge in which one student guides the group and helps divide tasks. This activity is designed to develop (3) [Blank 3] . In the afternoon, participants will enjoy (4) [Blank 4] ideas with students from other countries during a short group task. (5) [Blank 5] , each team will share one thing it learned about communicating across cultures. Everyone can help strengthen positive (6) [Blank 6] by listening carefully and sharing ideas.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.cultural exchangeB.current issueC.leadership skillD.contributionÔ (2):A.joinedB.to joinC.joiningD.joinÔ (3):A.cultural exchangesB.current issuesC.leadership skillsD.contributionsÔ (4):A.discussedB.discussingC.discussD.to discussÔ (5):A.OtherwiseB.For exampleC.HoweverD.At the end of the dayÔ (6):A.relationsB.programmesC.exchangesD.issues",
+      "questionKey": "part 1 — language in functional textsquestions 1–6read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. regional student day our school will welcome students from several partner schools next friday. taking part in a (1) gives students a chance to learn about one another's ideas and traditions. students interested in (2) the programme should register by monday. the morning programme includes a team challenge in which one student guides the group and helps divide tasks. this activity is designed to develop (3) . in the afternoon, participants will enjoy (4) ideas with students from other countries during a short group task. (5) , each team will share one thing it learned about communicating across cultures. everyone can help strengthen positive (6) by listening carefully and sharing ideas.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.cultural exchangeb.current issuec.leadership skilld.contributionô (2):a.joinedb.to joinc.joiningd.joinô (3):a.cultural exchangesb.current issuesc.leadership skillsd.contributionsô (4):a.discussedb.discussingc.discussd.to discussô (5):a.otherwiseb.for examplec.howeverd.at the end of the dayô (6):a.relationsb.programmesc.exchangesd.issues",
+      "legacyQKey": "part 1 — language in functional textsquestions 1–6read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. regional student day our school will welcome students from several partner schools next friday. taking part in a (1) {#1} gives students a chance to learn about one another's ideas and traditions. students interested in (2) {#2} the programme should register by monday. the morning programme includes a team challenge in which one student guides the group and helps divide tasks. this activity is designed to develop (3) {#3}. in the afternoon, participants will enjoy (4) {#4} ideas with students from other countries during a short group task. (5) {#5}, each team will share one thing it learned about communicating across cultures. everyone can help strengthen positive (6) {#6} by listening carefully and sharing ideas.",
+      "letter": "",
+      "answer": "cultural exchange",
+      "options": [
+        "cultural exchange"
+      ],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "cultural exchange",
+          "exact_text": "cultural exchange",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "joining",
+          "exact_text": "joining",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "leadership skills",
+          "exact_text": "leadership skills",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "discussing",
+          "exact_text": "discussing",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "At the end of the day",
+          "exact_text": "At the end of the day",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "relations",
+          "exact_text": "relations",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-2",
+      "questionId": "question-2024998-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following information text and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. CLEANER COOKING AT HOME Some households still use coal or wood in simple stoves. (7) [Blank 7] for cooking or heating, these solid fuels can release soot and other pollutants. The tiny black particles in soot include black carbon. (8) [Blank 8] sunlight and releasing it as heat, black carbon has a strong warming effect. Families can reduce these (9) [Blank 9] by using cleaner fuels or electricity from renewable sources. Before buying a new stove, check whether it can use energy (10) [Blank 10] and safely. Switching away from solid fuels can also improve indoor air quality. (11) [Blank 11] , one change can benefit both the climate and people's health. If your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) [Blank 12] .📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.To useB.UsingC.UsedD.UseÔ (8):A.TrappingB.TrapC.TrappedD.To trapÔ (9):A.emissionsB.impactsC.fuelsD.sourcesÔ (10):A.efficienciesB.efficiencyC.efficientlyD.efficientÔ (11):A.OtherwiseB.HoweverC.In this wayD.For exampleÔ (12):A.emissionB.sourceC.impactD.balance",
+      "questionKey": "part 1 — language in functional textsquestions 7–12read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. cleaner cooking at home some households still use coal or wood in simple stoves. (7) for cooking or heating, these solid fuels can release soot and other pollutants. the tiny black particles in soot include black carbon. (8) sunlight and releasing it as heat, black carbon has a strong warming effect. families can reduce these (9) by using cleaner fuels or electricity from renewable sources. before buying a new stove, check whether it can use energy (10) and safely. switching away from solid fuels can also improve indoor air quality. (11) , one change can benefit both the climate and people's health. if your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) .📋bảng lựa chọn các ô trống (cloze options):ô (7):a.to useb.usingc.usedd.useô (8):a.trappingb.trapc.trappedd.to trapô (9):a.emissionsb.impactsc.fuelsd.sourcesô (10):a.efficienciesb.efficiencyc.efficientlyd.efficientô (11):a.otherwiseb.howeverc.in this wayd.for exampleô (12):a.emissionb.sourcec.impactd.balance",
+      "legacyQKey": "part 1 — language in functional textsquestions 7–12read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. cleaner cooking at home some households still use coal or wood in simple stoves. (7) {#1} for cooking or heating, these solid fuels can release soot and other pollutants. the tiny black particles in soot include black carbon. (8) {#2} sunlight and releasing it as heat, black carbon has a strong warming effect. families can reduce these (9) {#3} by using cleaner fuels or electricity from renewable sources. before buying a new stove, check whether it can use energy (10) {#4} and safely. switching away from solid fuels can also improve indoor air quality. (11) {#5}, one change can benefit both the climate and people's health. if your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) {#6}.",
+      "letter": "",
+      "answer": "Used",
+      "options": [
+        "Used"
+      ],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "Used",
+          "exact_text": "Used",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "Trapping",
+          "exact_text": "Trapping",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "emissions",
+          "exact_text": "emissions",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "efficiently",
+          "exact_text": "efficiently",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "In this way",
+          "exact_text": "In this way",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "impact",
+          "exact_text": "impact",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-3",
+      "questionId": "question-2024998-3",
+      "questionNumber": 3,
+      "question": "PART 2 — PASSAGE COMPLETIONQuestions 13–17Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. A REGIONAL STUDENT PROJECT Students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. Before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. Organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. On the day, each team ran its session for another group. The activity involved (15) ______ clear instructions and answering questions. After each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. Because students both taught and learned, (17) ______.Question 13.A. They therefore created a Student Skills Exchange where participants taught one another practical skills.B. The schools therefore decided to replace all interactive activities with formal lectures.C. Students were asked to prepare national history presentations and avoid group work.D. Organisers concluded that participants should only observe activities led by teachers. Write A, B, C or D: [Blank 1] Question 14.A. This meant every team had to teach exactly the same skill.B. Grouping related suggestions reduced repetition and helped students plan their workshops together.C. Participants were told not to discuss their ideas with students from other schools.D. The organisers used these suggestions to cancel workshops that required teamwork. Write A, B, C or D: [Blank 2] Question 15.A. gaveB. giveC. givingD. to giving Write A, B, C or D: [Blank 2] Question 16.A. The notes were used mainly to rank teams from best to worst.B. Students were told to keep their questions private after each workshop.C. Organisers ended the exchange before participants could review the sessions.D. These short reflections helped participants notice which ideas they wanted to explore further. Write A, B, C or D: [Blank 4] Question 17.A. students felt that only the most experienced speakers had contributedB. participants concluded that teaching others was less useful than listeningC. many participants felt they had contributed knowledge while gaining new skillsD. the organisers decided future exchanges should remove student-led workshops Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2 — passage completionquestions 13–17read the following passage and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. a regional student project students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. on the day, each team ran its session for another group. the activity involved (15) ______ clear instructions and answering questions. after each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. because students both taught and learned, (17) ______.question 13.a. they therefore created a student skills exchange where participants taught one another practical skills.b. the schools therefore decided to replace all interactive activities with formal lectures.c. students were asked to prepare national history presentations and avoid group work.d. organisers concluded that participants should only observe activities led by teachers. write a, b, c or d: question 14.a. this meant every team had to teach exactly the same skill.b. grouping related suggestions reduced repetition and helped students plan their workshops together.c. participants were told not to discuss their ideas with students from other schools.d. the organisers used these suggestions to cancel workshops that required teamwork. write a, b, c or d: question 15.a. gaveb. givec. givingd. to giving write a, b, c or d: question 16.a. the notes were used mainly to rank teams from best to worst.b. students were told to keep their questions private after each workshop.c. organisers ended the exchange before participants could review the sessions.d. these short reflections helped participants notice which ideas they wanted to explore further. write a, b, c or d: question 17.a. students felt that only the most experienced speakers had contributedb. participants concluded that teaching others was less useful than listeningc. many participants felt they had contributed knowledge while gaining new skillsd. the organisers decided future exchanges should remove student-led workshops write a, b, c or d:",
+      "legacyQKey": "part 2 — passage completionquestions 13–17read the following passage and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. a regional student project students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. on the day, each team ran its session for another group. the activity involved (15) ______ clear instructions and answering questions. after each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. because students both taught and learned, (17) ______.question 13.a. they therefore created a student skills exchange where participants taught one another practical skills.b. the schools therefore decided to replace all interactive activities with formal lectures.c. students were asked to prepare national history presentations and avoid group work.d. organisers concluded that participants should only observe activities led by teachers. write a, b, c or d: {#1}question 14.a. this meant every team had to teach exactly the same skill.b. grouping related suggestions reduced repetition and helped students plan their workshops together.c. participants were told not to discuss their ideas with students from other schools.d. the organisers used these suggestions to cancel workshops that required teamwork. write a, b, c or d: {#2}question 15.a. gaveb. givec. givingd. to giving write a, b, c or d: {#3}question 16.a. the notes were used mainly to rank teams from best to worst.b. students were told to keep their questions private after each workshop.c. organisers ended the exchange before participants could review the sessions.d. these short reflections helped participants notice which ideas they wanted to explore further. write a, b, c or d: {#4}question 17.a. students felt that only the most experienced speakers had contributedb. participants concluded that teaching others was less useful than listeningc. many participants felt they had contributed knowledge while gaining new skillsd. the organisers decided future exchanges should remove student-led workshops write a, b, c or d: {#5}",
+      "letter": "A",
+      "answer": "a",
+      "options": [
+        "a"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        },
+        {
+          "index": 1,
+          "value": "b"
+        },
+        {
+          "index": 2,
+          "value": "c",
+          "questionNumber": 15
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "c"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-4",
+      "questionId": "question-2024998-4",
+      "questionNumber": 4,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 18.a. Because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. When fossil fuels are burned, they release greenhouse gases into the atmosphere.c. This additional heat contributes to a rise in the earth's temperature.d. These gases trap some of the heat that would otherwise escape.e. For this reason, reducing fossil-fuel use can help limit global warming. A. b – a – d – c – eB. d – b – a – c – eC. b – d – c – a – eD. b – d – a – c – eWrite A, B, C or D: [Blank 18]",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 18.a. because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. when fossil fuels are burned, they release greenhouse gases into the atmosphere.c. this additional heat contributes to a rise in the earth's temperature.d. these gases trap some of the heat that would otherwise escape.e. for this reason, reducing fossil-fuel use can help limit global warming. a. b – a – d – c – eb. d – b – a – c – ec. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d:",
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 18.a. because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. when fossil fuels are burned, they release greenhouse gases into the atmosphere.c. this additional heat contributes to a rise in the earth's temperature.d. these gases trap some of the heat that would otherwise escape.e. for this reason, reducing fossil-fuel use can help limit global warming. a. b – a – d – c – eb. d – b – a – c – ec. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d: {#1}",
+      "letter": "D",
+      "answer": "d",
+      "options": [
+        "d"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-5",
+      "questionId": "question-2024998-5",
+      "questionNumber": 5,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 19.a. First, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. I believe ending deforestation should be a major climate priority.c. Second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. For these two reasons, protecting forests can help slow global warming.e. There are two main reasons for this view. A. b – a – e – c – dB. e – b – a – c – dC. b – e – a – c – dD. b – e – c – a – dWrite A, B, C or D: [Blank 19]",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 19.a. first, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. i believe ending deforestation should be a major climate priority.c. second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. for these two reasons, protecting forests can help slow global warming.e. there are two main reasons for this view. a. b – a – e – c – db. e – b – a – c – dc. b – e – a – c – dd. b – e – c – a – dwrite a, b, c or d:",
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 19.a. first, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. i believe ending deforestation should be a major climate priority.c. second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. for these two reasons, protecting forests can help slow global warming.e. there are two main reasons for this view. a. b – a – e – c – db. e – b – a – c – dc. b – e – a – c – dd. b – e – c – a – dwrite a, b, c or d: {#1}",
+      "letter": "C",
+      "answer": "c",
+      "options": [
+        "c"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-6",
+      "questionId": "question-2024998-6",
+      "questionNumber": 6,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 20.a. Lan: Thanks for warning me. I'll move it away from the dry grass.b. Minh: Watch out! I wouldn't light that campfire here if I were you.c. Lan: Why not? The ground looks clear to me.d. Minh: The grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. Lan: I didn't know the risk was that high. A. b – d – c – e – aB. b – c – d – e – aC. c – b – d – a – eD. b – c – e – d – aWrite A, B, C or D: [Blank 20]",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 20.a. lan: thanks for warning me. i'll move it away from the dry grass.b. minh: watch out! i wouldn't light that campfire here if i were you.c. lan: why not? the ground looks clear to me.d. minh: the grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. lan: i didn't know the risk was that high. a. b – d – c – e – ab. b – c – d – e – ac. c – b – d – a – ed. b – c – e – d – awrite a, b, c or d:",
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 20.a. lan: thanks for warning me. i'll move it away from the dry grass.b. minh: watch out! i wouldn't light that campfire here if i were you.c. lan: why not? the ground looks clear to me.d. minh: the grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. lan: i didn't know the risk was that high. a. b – d – c – e – ab. b – c – d – e – ac. c – b – d – a – ed. b – c – e – d – awrite a, b, c or d: {#1}",
+      "letter": "B",
+      "answer": "b",
+      "options": [
+        "b"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-7",
+      "questionId": "question-2024998-7",
+      "questionNumber": 7,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 21.a. To accept your place, please complete the attached confirmation form by Friday.b. That online orientation will explain the programme goals, team roles, and travel arrangements.c. You have been selected to take part in the Regional Youth Forum next month.d. After submitting this confirmation, you will receive a link to the online orientation.e. After reviewing those orientation details, contact the programme office if anything remains unclear. A. c – d – a – b – eB. a – c – d – b – eC. c – a – d – b – eD. c – a – b – d – e Write A, B, C or D: [Blank 21]",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 21.a. to accept your place, please complete the attached confirmation form by friday.b. that online orientation will explain the programme goals, team roles, and travel arrangements.c. you have been selected to take part in the regional youth forum next month.d. after submitting this confirmation, you will receive a link to the online orientation.e. after reviewing those orientation details, contact the programme office if anything remains unclear. a. c – d – a – b – eb. a – c – d – b – ec. c – a – d – b – ed. c – a – b – d – e write a, b, c or d:",
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 21.a. to accept your place, please complete the attached confirmation form by friday.b. that online orientation will explain the programme goals, team roles, and travel arrangements.c. you have been selected to take part in the regional youth forum next month.d. after submitting this confirmation, you will receive a link to the online orientation.e. after reviewing those orientation details, contact the programme office if anything remains unclear. a. c – d – a – b – eb. a – c – d – b – ec. c – a – d – b – ed. c – a – b – d – e write a, b, c or d: {#1}",
+      "letter": "C",
+      "answer": "c",
+      "options": [
+        "c"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "id": "question-2024998-8",
+      "questionId": "question-2024998-8",
+      "questionNumber": 8,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 22.a. The group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. After identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. To justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. After establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. The final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. A. a – c – b – d – eB. b – a – c – d – eC. a – b – d – c – eD. a – b – c – d – eWrite A, B, C or D: [Blank 22]",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 22.a. the group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. after identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. to justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. after establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. the final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. a. a – c – b – d – eb. b – a – c – d – ec. a – b – d – c – ed. a – b – c – d – ewrite a, b, c or d:",
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 22.a. the group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. after identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. to justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. after establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. the final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. a. a – c – b – d – eb. b – a – c – d – ec. a – b – d – c – ed. a – b – c – d – ewrite a, b, c or d: {#1}",
+      "letter": "D",
+      "answer": "d",
+      "options": [
+        "d"
+      ],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": [],
+      "dragdrops": []
+    },
+    {
+      "answer": "B. cultural exchange",
+      "id": "question-2029377-1",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional textsquestions 1–6read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. regional student day our school will welcome students from several partner schools next friday. taking part in a (1) {#1} gives students a chance to learn about one another's ideas and traditions. students interested in (2) {#2} the programme should register by monday. the morning programme includes a team challenge in which one student guides the group and helps divide tasks. this activity is designed to develop (3) {#3}. in the afternoon, participants will enjoy (4) {#4} ideas with students from other countries during a short group task. (5) {#5}, each team will share one thing it learned about communicating across cultures. everyone can help strengthen positive (6) {#6} by listening carefully and sharing ideas.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following information text and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. REGIONAL STUDENT DAY Our school will welcome students from several partner schools next Friday. Taking part in a (1) [Blank 1] gives students a chance to learn about one another's ideas and traditions. Students interested in (2) [Blank 2] the programme should register by Monday. The morning programme includes a team challenge in which one student guides the group and helps divide tasks. This activity is designed to develop (3) [Blank 3] . In the afternoon, participants will enjoy (4) [Blank 4] ideas with students from other countries during a short group task. (5) [Blank 5] , each team will share one thing it learned about communicating across cultures. Everyone can help strengthen positive (6) [Blank 6] by listening carefully and sharing ideas.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.current issueB.cultural exchangeC.leadership skillD.contributionÔ (2):A.joiningB.joinC.to joinD.joinedÔ (3):A.contributionsB.leadership skillsC.current issuesD.cultural exchangesÔ (4):A.to discussB.discussingC.discussedD.discussÔ (5):A.OtherwiseB.HoweverC.At the end of the dayD.For exampleÔ (6):A.programmesB.exchangesC.issuesD.relations",
+      "questionId": "question-2029377-1",
+      "questionKey": "part 1 — language in functional textsquestions 1–6read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6. regional student day our school will welcome students from several partner schools next friday. taking part in a (1) [blank 1] gives students a chance to learn about one another's ideas and traditions. students interested in (2) [blank 2] the programme should register by monday. the morning programme includes a team challenge in which one student guides the group and helps divide tasks. this activity is designed to develop (3) [blank 3] . in the afternoon, participants will enjoy (4) [blank 4] ideas with students from other countries during a short group task. (5) [blank 5] , each team will share one thing it learned about communicating across cultures. everyone can help strengthen positive (6) [blank 6] by listening carefully and sharing ideas.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.current issueb.cultural exchangec.leadership skilld.contributionô (2):a.joiningb.joinc.to joind.joinedô (3):a.contributionsb.leadership skillsc.current issuesd.cultural exchangesô (4):a.to discussb.discussingc.discussedd.discussô (5):a.otherwiseb.howeverc.at the end of the dayd.for exampleô (6):a.programmesb.exchangesc.issuesd.relations",
+      "questionNumber": 1,
+      "selects": [
+        {
+          "index": 0,
+          "value": "B. cultural exchange"
+        },
+        {
+          "index": 1,
+          "value": "A. joining"
+        },
+        {
+          "index": 2,
+          "value": "B. leadership skills"
+        },
+        {
+          "index": 3,
+          "value": "B. discussing"
+        },
+        {
+          "index": 4,
+          "value": "C. At the end of the day"
+        },
+        {
+          "index": 5,
+          "value": "D. relations"
+        }
+      ],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "B. Used",
+      "id": "question-2029377-2",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional textsquestions 7–12read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. cleaner cooking at home some households still use coal or wood in simple stoves. (7) {#1} for cooking or heating, these solid fuels can release soot and other pollutants. the tiny black particles in soot include black carbon. (8) {#2} sunlight and releasing it as heat, black carbon has a strong warming effect. families can reduce these (9) {#3} by using cleaner fuels or electricity from renewable sources. before buying a new stove, check whether it can use energy (10) {#4} and safely. switching away from solid fuels can also improve indoor air quality. (11) {#5}, one change can benefit both the climate and people's health. if your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) {#6}.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following information text and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. CLEANER COOKING AT HOME Some households still use coal or wood in simple stoves. (7) [Blank 7] for cooking or heating, these solid fuels can release soot and other pollutants. The tiny black particles in soot include black carbon. (8) [Blank 8] sunlight and releasing it as heat, black carbon has a strong warming effect. Families can reduce these (9) [Blank 9] by using cleaner fuels or electricity from renewable sources. Before buying a new stove, check whether it can use energy (10) [Blank 10] and safely. Switching away from solid fuels can also improve indoor air quality. (11) [Blank 11] , one change can benefit both the climate and people's health. If your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) [Blank 12] .📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.To useB.UsedC.UsingD.UseÔ (8):A.To trapB.TrapC.TrappingD.TrappedÔ (9):A.sourcesB.fuelsC.emissionsD.impactsÔ (10):A.efficientlyB.efficiencyC.efficienciesD.efficientÔ (11):A.HoweverB.OtherwiseC.In this wayD.For exampleÔ (12):A.sourceB.impactC.emissionD.balance",
+      "questionId": "question-2029377-2",
+      "questionKey": "part 1 — language in functional textsquestions 7–12read the following information text and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12. cleaner cooking at home some households still use coal or wood in simple stoves. (7) [blank 7] for cooking or heating, these solid fuels can release soot and other pollutants. the tiny black particles in soot include black carbon. (8) [blank 8] sunlight and releasing it as heat, black carbon has a strong warming effect. families can reduce these (9) [blank 9] by using cleaner fuels or electricity from renewable sources. before buying a new stove, check whether it can use energy (10) [blank 10] and safely. switching away from solid fuels can also improve indoor air quality. (11) [blank 11] , one change can benefit both the climate and people's health. if your family is planning to replace an old stove, compare the available options and choose the one with the lowest environmental (12) [blank 12] .📋bảng lựa chọn các ô trống (cloze options):ô (7):a.to useb.usedc.usingd.useô (8):a.to trapb.trapc.trappingd.trappedô (9):a.sourcesb.fuelsc.emissionsd.impactsô (10):a.efficientlyb.efficiencyc.efficienciesd.efficientô (11):a.howeverb.otherwisec.in this wayd.for exampleô (12):a.sourceb.impactc.emissiond.balance",
+      "questionNumber": 2,
+      "selects": [
+        {
+          "index": 0,
+          "value": "B. Used"
+        },
+        {
+          "index": 1,
+          "value": "C. Trapping"
+        },
+        {
+          "index": 2,
+          "value": "C. emissions"
+        },
+        {
+          "index": 3,
+          "value": "A. efficiently"
+        },
+        {
+          "index": 4,
+          "value": "C. In this way"
+        },
+        {
+          "index": 5,
+          "value": "B. impact"
+        }
+      ],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "a",
+      "id": "question-2029377-3",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        },
+        {
+          "index": 1,
+          "value": "b"
+        },
+        {
+          "index": 2,
+          "questionNumber": 15,
+          "value": "c"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "c"
+        }
+      ],
+      "legacyQKey": "part 2 — passage completionquestions 13–17read the following passage and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. a regional student project students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. on the day, each team ran its session for another group. the activity involved (15) ______ clear instructions and answering questions. after each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. because students both taught and learned, (17) ______.question 13.a. they therefore created a student skills exchange where participants taught one another practical skills.b. the schools therefore decided to replace all interactive activities with formal lectures.c. students were asked to prepare national history presentations and avoid group work.d. organisers concluded that participants should only observe activities led by teachers. write a, b, c or d: {#1}question 14.a. this meant every team had to teach exactly the same skill.b. grouping related suggestions reduced repetition and helped students plan their workshops together.c. participants were told not to discuss their ideas with students from other schools.d. the organisers used these suggestions to cancel workshops that required teamwork. write a, b, c or d: {#2}question 15.a. gaveb. givec. givingd. to giving write a, b, c or d: {#3}question 16.a. the notes were used mainly to rank teams from best to worst.b. students were told to keep their questions private after each workshop.c. organisers ended the exchange before participants could review the sessions.d. these short reflections helped participants notice which ideas they wanted to explore further. write a, b, c or d: {#4}question 17.a. students felt that only the most experienced speakers had contributedb. participants concluded that teaching others was less useful than listeningc. many participants felt they had contributed knowledge while gaining new skillsd. the organisers decided future exchanges should remove student-led workshops write a, b, c or d: {#5}",
+      "letter": "",
+      "options": [],
+      "question": "PART 2 — PASSAGE COMPLETIONQuestions 13–17Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. A REGIONAL STUDENT PROJECT Students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. Before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. Organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. On the day, each team ran its session for another group. The activity involved (15) ______ clear instructions and answering questions. After each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. Because students both taught and learned, (17) ______.Question 13.A. They therefore created a Student Skills Exchange where participants taught one another practical skills.B. The schools therefore decided to replace all interactive activities with formal lectures.C. Students were asked to prepare national history presentations and avoid group work.D. Organisers concluded that participants should only observe activities led by teachers. Write A, B, C or D: {#1}Question 14.A. This meant every team had to teach exactly the same skill.B. Grouping related suggestions reduced repetition and helped students plan their workshops together.C. Participants were told not to discuss their ideas with students from other schools.D. The organisers used these suggestions to cancel workshops that required teamwork. Write A, B, C or D: {#2}Question 15.A. gaveB. giveC. givingD. to giving Write A, B, C or D: {#3}Question 16.A. The notes were used mainly to rank teams from best to worst.B. Students were told to keep their questions private after each workshop.C. Organisers ended the exchange before participants could review the sessions.D. These short reflections helped participants notice which ideas they wanted to explore further. Write A, B, C or D: {#4}Question 17.A. students felt that only the most experienced speakers had contributedB. participants concluded that teaching others was less useful than listeningC. many participants felt they had contributed knowledge while gaining new skillsD. the organisers decided future exchanges should remove student-led workshops Write A, B, C or D: {#5}",
+      "questionId": "question-2029377-3",
+      "questionKey": "part 2 — passage completionquestions 13–17read the following passage and mark the letter a, b, c, or d on your answer sheet to indicate the option that best fits each of the numbered blanks from 13 to 17. a regional student project students at five partner schools wanted exchange participants to contribute more actively instead of only attending presentations. (13) ______. before the event, each participant submitted one practical skill they could teach, such as planning a school event, making a short video, or organising a team task. organisers grouped similar suggestions and asked small teams to prepare 15-minute mini-workshops. (14) ______. on the day, each team ran its session for another group. the activity involved (15) ______ clear instructions and answering questions. after each session, participants wrote one useful idea they had learned from another team and one question they still had. (16) ______. because students both taught and learned, (17) ______.question 13.a. they therefore created a student skills exchange where participants taught one another practical skills.b. the schools therefore decided to replace all interactive activities with formal lectures.c. students were asked to prepare national history presentations and avoid group work.d. organisers concluded that participants should only observe activities led by teachers. write a, b, c or d: {#1}question 14.a. this meant every team had to teach exactly the same skill.b. grouping related suggestions reduced repetition and helped students plan their workshops together.c. participants were told not to discuss their ideas with students from other schools.d. the organisers used these suggestions to cancel workshops that required teamwork. write a, b, c or d: {#2}question 15.a. gaveb. givec. givingd. to giving write a, b, c or d: {#3}question 16.a. the notes were used mainly to rank teams from best to worst.b. students were told to keep their questions private after each workshop.c. organisers ended the exchange before participants could review the sessions.d. these short reflections helped participants notice which ideas they wanted to explore further. write a, b, c or d: {#4}question 17.a. students felt that only the most experienced speakers had contributedb. participants concluded that teaching others was less useful than listeningc. many participants felt they had contributed knowledge while gaining new skillsd. the organisers decided future exchanges should remove student-led workshops write a, b, c or d: {#5}",
+      "questionNumber": 3,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "d",
+      "id": "question-2029377-4",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 18.a. because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. when fossil fuels are burned, they release greenhouse gases into the atmosphere.c. this additional heat contributes to a rise in the earth's temperature.d. these gases trap some of the heat that would otherwise escape.e. for this reason, reducing fossil-fuel use can help limit global warming. a. b – a – d – c – eb. d – b – a – c – ec. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d: {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 18.a. Because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. When fossil fuels are burned, they release greenhouse gases into the atmosphere.c. This additional heat contributes to a rise in the earth's temperature.d. These gases trap some of the heat that would otherwise escape.e. For this reason, reducing fossil-fuel use can help limit global warming. A. b – a – d – c – eB. d – b – a – c – eC. b – d – c – a – eD. b – d – a – c – eWrite A, B, C or D: {#1}",
+      "questionId": "question-2029377-4",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 18.a. because of this heat-trapping effect, more heat remains in the atmosphere instead of escaping into space.b. when fossil fuels are burned, they release greenhouse gases into the atmosphere.c. this additional heat contributes to a rise in the earth's temperature.d. these gases trap some of the heat that would otherwise escape.e. for this reason, reducing fossil-fuel use can help limit global warming. a. b – a – d – c – eb. d – b – a – c – ec. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d: {#1}",
+      "questionNumber": 4,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "c",
+      "id": "question-2029377-5",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 19.a. first, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. i believe ending deforestation should be a major climate priority.c. second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. for these two reasons, protecting forests can help slow global warming.e. there are two main reasons for this view. a. b – a – e – c – db. e – b – a – c – dc. b – e – a – c – dd. b – e – c – a – dwrite a, b, c or d: {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 19.a. First, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. I believe ending deforestation should be a major climate priority.c. Second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. For these two reasons, protecting forests can help slow global warming.e. There are two main reasons for this view. A. b – a – e – c – dB. e – b – a – c – dC. b – e – a – c – dD. b – e – c – a – dWrite A, B, C or D: {#1}",
+      "questionId": "question-2029377-5",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 19.a. first, trees remove carbon dioxide from the atmosphere and store carbon as they grow.b. i believe ending deforestation should be a major climate priority.c. second, when forests are cut down or burnt, stored carbon is released into the atmosphere.d. for these two reasons, protecting forests can help slow global warming.e. there are two main reasons for this view. a. b – a – e – c – db. e – b – a – c – dc. b – e – a – c – dd. b – e – c – a – dwrite a, b, c or d: {#1}",
+      "questionNumber": 5,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "b",
+      "id": "question-2029377-6",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 20.a. lan: thanks for warning me. i'll move it away from the dry grass.b. minh: watch out! i wouldn't light that campfire here if i were you.c. lan: why not? the ground looks clear to me.d. minh: the grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. lan: i didn't know the risk was that high. a. b – d – c – e – ab. b – c – d – e – ac. c – b – d – a – ed. b – c – e – d – awrite a, b, c or d: {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 20.a. Lan: Thanks for warning me. I'll move it away from the dry grass.b. Minh: Watch out! I wouldn't light that campfire here if I were you.c. Lan: Why not? The ground looks clear to me.d. Minh: The grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. Lan: I didn't know the risk was that high. A. b – d – c – e – aB. b – c – d – e – aC. c – b – d – a – eD. b – c – e – d – aWrite A, B, C or D: {#1}",
+      "questionId": "question-2029377-6",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 20.a. lan: thanks for warning me. i'll move it away from the dry grass.b. minh: watch out! i wouldn't light that campfire here if i were you.c. lan: why not? the ground looks clear to me.d. minh: the grass is very dry, so the fire could spread quickly and produce a lot of smoke.e. lan: i didn't know the risk was that high. a. b – d – c – e – ab. b – c – d – e – ac. c – b – d – a – ed. b – c – e – d – awrite a, b, c or d: {#1}",
+      "questionNumber": 6,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "c",
+      "id": "question-2029377-7",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 21.a. to accept your place, please complete the attached confirmation form by friday.b. that online orientation will explain the programme goals, team roles, and travel arrangements.c. you have been selected to take part in the regional youth forum next month.d. after submitting this confirmation, you will receive a link to the online orientation.e. after reviewing those orientation details, contact the programme office if anything remains unclear. a. c – d – a – b – eb. a – c – d – b – ec. c – a – d – b – ed. c – a – b – d – e write a, b, c or d: {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 21.a. To accept your place, please complete the attached confirmation form by Friday.b. That online orientation will explain the programme goals, team roles, and travel arrangements.c. You have been selected to take part in the Regional Youth Forum next month.d. After submitting this confirmation, you will receive a link to the online orientation.e. After reviewing those orientation details, contact the programme office if anything remains unclear. A. c – d – a – b – eB. a – c – d – b – eC. c – a – d – b – eD. c – a – b – d – e Write A, B, C or D: {#1}",
+      "questionId": "question-2029377-7",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 21.a. to accept your place, please complete the attached confirmation form by friday.b. that online orientation will explain the programme goals, team roles, and travel arrangements.c. you have been selected to take part in the regional youth forum next month.d. after submitting this confirmation, you will receive a link to the online orientation.e. after reviewing those orientation details, contact the programme office if anything remains unclear. a. c – d – a – b – eb. a – c – d – b – ec. c – a – d – b – ed. c – a – b – d – e write a, b, c or d: {#1}",
+      "questionNumber": 7,
+      "selects": [],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "d",
+      "id": "question-2029377-8",
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "legacyQKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 22.a. the group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. after identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. to justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. after establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. the final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. a. a – c – b – d – eb. b – a – c – d – ec. a – b – d – c – ed. a – b – c – d – ewrite a, b, c or d: {#1}",
+      "letter": "",
+      "options": [],
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATIONMark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.Question 22.a. The group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. After identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. To justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. After establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. The final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. A. a – c – b – d – eB. b – a – c – d – eC. a – b – d – c – eD. a – b – c – d – eWrite A, B, C or D: {#1}",
+      "questionId": "question-2029377-8",
+      "questionKey": "part 3 — text and dialogue organisationmark the letter a, b, c, or d on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text.question 22.a. the group first listed two common examples of unnecessary energy use: lights left on and fans running in empty rooms.b. after identifying both examples, the group chose wasted electricity as the behaviour most students could change immediately.c. to justify that choice, its report explained that electricity may be generated from fossil fuels, so unnecessary use can increase fuel demand.d. after establishing that link, the group recommended switching off lights and fans whenever rooms were empty.e. the final paragraph clarified that the recommendation targeted wasted energy rather than necessary electricity use. a. a – c – b – d – eb. b – a – c – d – ec. a – b – d – c – ed. a – b – c – d – ewrite a, b, c or d: {#1}",
+      "questionNumber": 8,
+      "selects": [],
+      "rightAnswer": ""
     }
   ]
 }
