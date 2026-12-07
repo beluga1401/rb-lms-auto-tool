@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 19:50:04",
+  "updated_at": "2026-12-07 19:50:12",
   "total_configs": 123,
   "configs": [
     {
@@ -2211,10 +2211,10 @@
       "cmid": "752923",
       "course_id": "11364",
       "repo_path": "cloud_configs/khoi_12/session_5_exercises_49_63/gr12ex59moet.json",
-      "score": "10.00",
+      "score": "100.0%",
       "score_pct": 100.0,
       "question_count": 40,
-      "updated_at": "2026-12-07 19:50:04"
+      "updated_at": "2026-12-07 19:50:12"
     }
   ]
 }
