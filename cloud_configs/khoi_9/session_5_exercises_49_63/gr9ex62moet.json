@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR9EX62MOET",
+    "quiz_key": "gr9ex62moet",
+    "cmid": "753699",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_5_exercises_49_63\/gr9ex62moet.json",
+    "score": "1.00",
+    "score_pct": 0,
+    "question_count": 8,
+    "updated_at": "2026-12-08 19:35:38"
+  },
+  "answers": [
+    {
+      "id": "question-2005260-1",
+      "questionId": "question-2005260-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following text and choose the option that best fits each numbered blank. MY FIRST SOFT-SKILLS COURSE I (1) [Blank 1] just completed a weekend soft-skills course at our youth centre. It was one of the most (2) [Blank 2] experiences I have ever had. I still think about what I learned there. During the course, we (3) [Blank 3] in small groups on different projects. At first, my mind (4) [Blank 4] when I had to speak in front of everyone. However, the trainers showed us how to organise our ideas and (5) [Blank 5] problems together. I have never attended a course like this (6) [Blank 6] . I now feel much more confident about sharing my ideas with others.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.didB.amC.haveD.wasÔ (2):A.helplessB.unpleasantC.memorableD.ordinaryÔ (3):A.workedB.workC.are workingD.have workedÔ (4):A.became missingB.turned emptyC.went blankD.made silentÔ (5):A.collectB.solveC.tourD.receiveÔ (6):A.sinceB.beforeC.alreadyD.last year",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following text and choose the option that best fits each numbered blank. my first soft-skills course i (1) [blank 1] just completed a weekend soft-skills course at our youth centre. it was one of the most (2) [blank 2] experiences i have ever had. i still think about what i learned there. during the course, we (3) [blank 3] in small groups on different projects. at first, my mind (4) [blank 4] when i had to speak in front of everyone. however, the trainers showed us how to organise our ideas and (5) [blank 5] problems together. i have never attended a course like this (6) [blank 6] . i now feel much more confident about sharing my ideas with others.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.didb.amc.haved.wasô (2):a.helplessb.unpleasantc.memorabled.ordinaryô (3):a.workedb.workc.are workingd.have workedô (4):a.became missingb.turned emptyc.went blankd.made silentô (5):a.collectb.solvec.tourd.receiveô (6):a.sinceb.beforec.alreadyd.last year",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following text and choose the option that best fits each numbered blank. my first soft-skills course i (1) {#1} just completed a weekend soft-skills course at our youth centre. it was one of the most (2) {#2} experiences i have ever had. i still think about what i learned there. during the course, we (3) {#3} in small groups on different projects. at first, my mind (4) {#4} when i had to speak in front of everyone. however, the trainers showed us how to organise our ideas and (5) {#5} problems together. i have never attended a course like this (6) {#6}. i now feel much more confident about sharing my ideas with others.",
+      "letter": "",
+      "answer": "have",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "have",
+          "exact_text": "have",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "memorable",
+          "exact_text": "memorable",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "worked",
+          "exact_text": "worked",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "went blank",
+          "exact_text": "went blank",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "solve",
+          "exact_text": "solve",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "before",
+          "exact_text": "before",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2005260-2",
+      "questionId": "question-2005260-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following school notice and choose the option that best fits each numbered blank. OLD SCHOOL DAYS EXHIBITION Next month, our school history club will hold an exhibition called Old School Days. The event will help students discover how children studied and spent their free time several (7) [Blank 7] ago. We are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. If you have an old photograph, please tell us what the people in it (8) [Blank 8] when the photograph was taken. Mr Long, a former student, will speak about his school days. He remembers that children often walked barefoot and played (9) [Blank 9] games during their breaks. At first, Mr Long was nervous about speaking to a large audience. He said, \"I wish I (10) [Blank 10] more confident.\" However, he has now agreed to share his memories. After the talk, students can thank the guests (11) [Blank 11] contributing their stories and objects. We hope the exhibition will encourage everyone to preserve these memories (12) [Blank 12] future generations.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.monumentsB.structuresC.generationsD.cuisinesÔ (8):A.are doingB.have doneC.were doingD.doÔ (9):A.magnificentB.occupiedC.traditionalD.historicalÔ (10):A.amB.have beenC.will beD.wereÔ (11):A.forB.fromC.withD.aboutÔ (12):A.byB.aboutC.forD.from",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following school notice and choose the option that best fits each numbered blank. old school days exhibition next month, our school history club will hold an exhibition called old school days. the event will help students discover how children studied and spent their free time several (7) [blank 7] ago. we are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. if you have an old photograph, please tell us what the people in it (8) [blank 8] when the photograph was taken. mr long, a former student, will speak about his school days. he remembers that children often walked barefoot and played (9) [blank 9] games during their breaks. at first, mr long was nervous about speaking to a large audience. he said, \"i wish i (10) [blank 10] more confident.\" however, he has now agreed to share his memories. after the talk, students can thank the guests (11) [blank 11] contributing their stories and objects. we hope the exhibition will encourage everyone to preserve these memories (12) [blank 12] future generations.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.monumentsb.structuresc.generationsd.cuisinesô (8):a.are doingb.have donec.were doingd.doô (9):a.magnificentb.occupiedc.traditionald.historicalô (10):a.amb.have beenc.will bed.wereô (11):a.forb.fromc.withd.aboutô (12):a.byb.aboutc.ford.from",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following school notice and choose the option that best fits each numbered blank. old school days exhibition next month, our school history club will hold an exhibition called old school days. the event will help students discover how children studied and spent their free time several (7) {#1} ago. we are asking parents and grandparents to lend us old schoolbooks, photographs, uniforms, and other objects. if you have an old photograph, please tell us what the people in it (8) {#2} when the photograph was taken. mr long, a former student, will speak about his school days. he remembers that children often walked barefoot and played (9) {#3} games during their breaks. at first, mr long was nervous about speaking to a large audience. he said, \"i wish i (10) {#4} more confident.\" however, he has now agreed to share his memories. after the talk, students can thank the guests (11) {#5} contributing their stories and objects. we hope the exhibition will encourage everyone to preserve these memories (12) {#6} future generations.",
+      "letter": "",
+      "answer": "generations",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "generations",
+          "exact_text": "generations",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "were doing",
+          "exact_text": "were doing",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "traditional",
+          "exact_text": "traditional",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "were",
+          "exact_text": "were",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "question-2005260-3",
+      "questionId": "question-2005260-3",
+      "questionNumber": 3,
+      "question": "PART 2. LETTER COMPLETIONQuestions 13–17Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 13 to 17. A DAY AT AN ANIMAL CARE CENTRE Last summer, Mai took part in a community-service day at an animal care centre. (13) ______. She expected to spend most of the day playing with the animals. When Mai arrived, a volunteer explained that the centre needed help with many ordinary tasks. (14) ______. At first, Mai was slightly disappointed because the work did not seem very exciting. Later that morning, Mai noticed that one dog's water bowl was empty. (15) ______. The volunteer thanked her and explained why careful observation was important at the centre. In the afternoon, Mai helped prepare sleeping areas for several young animals. By the end of the day, she was tired, but she no longer felt disappointed. (16) ______. Mai has returned to the centre twice since that experience. (17) ______. Question 13.A. She regularly volunteered at several large animal centres.B. It was her first time volunteering at an animal centre.C. Her family asked her to bring an animal home.D. She already knew every volunteer at the centre.Write A, B, C or D: [Blank 1] Question 14.A. The animals were moved to another centre immediately.B. Mai was told to organise a performance for visitors.C. Her first jobs were cleaning bowls and preparing food.D. The volunteers allowed her to avoid all the routine work.Write A, B, C or D: [Blank 2] Question 15.A. She filled it and informed one of the volunteers.B. She waited for another student to notice the problem.C. She took the bowl home without asking for permission.D. She decided that the dog was probably not thirsty.Write A, B, C or D: [Blank 3] Question 16.A. She decided that only exciting activities were worth doing.B. She complained that nobody had thanked her for her work.C. She wished she had spent the day somewhere more enjoyable.D. She understood that useful work was not always exciting.Write A, B, C or D: [Blank 4] Question 17.A. She has refused to do any ordinary tasks there.B. She has become more aware of animals' everyday needs.C. She has asked the centre to stop accepting volunteers.D. She has decided that animal care is always easy.Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. a day at an animal care centre last summer, mai took part in a community-service day at an animal care centre. (13) ______. she expected to spend most of the day playing with the animals. when mai arrived, a volunteer explained that the centre needed help with many ordinary tasks. (14) ______. at first, mai was slightly disappointed because the work did not seem very exciting. later that morning, mai noticed that one dog's water bowl was empty. (15) ______. the volunteer thanked her and explained why careful observation was important at the centre. in the afternoon, mai helped prepare sleeping areas for several young animals. by the end of the day, she was tired, but she no longer felt disappointed. (16) ______. mai has returned to the centre twice since that experience. (17) ______. question 13.a. she regularly volunteered at several large animal centres.b. it was her first time volunteering at an animal centre.c. her family asked her to bring an animal home.d. she already knew every volunteer at the centre.write a, b, c or d: [blank 1] question 14.a. the animals were moved to another centre immediately.b. mai was told to organise a performance for visitors.c. her first jobs were cleaning bowls and preparing food.d. the volunteers allowed her to avoid all the routine work.write a, b, c or d: [blank 2] question 15.a. she filled it and informed one of the volunteers.b. she waited for another student to notice the problem.c. she took the bowl home without asking for permission.d. she decided that the dog was probably not thirsty.write a, b, c or d: [blank 3] question 16.a. she decided that only exciting activities were worth doing.b. she complained that nobody had thanked her for her work.c. she wished she had spent the day somewhere more enjoyable.d. she understood that useful work was not always exciting.write a, b, c or d: [blank 4] question 17.a. she has refused to do any ordinary tasks there.b. she has become more aware of animals' everyday needs.c. she has asked the centre to stop accepting volunteers.d. she has decided that animal care is always easy.write a, b, c or d: [blank 5]",
+      "legacyQKey": "part 2. letter completionquestions 13–17read the following passage and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17. a day at an animal care centre last summer, mai took part in a community-service day at an animal care centre. (13) ______. she expected to spend most of the day playing with the animals. when mai arrived, a volunteer explained that the centre needed help with many ordinary tasks. (14) ______. at first, mai was slightly disappointed because the work did not seem very exciting. later that morning, mai noticed that one dog's water bowl was empty. (15) ______. the volunteer thanked her and explained why careful observation was important at the centre. in the afternoon, mai helped prepare sleeping areas for several young animals. by the end of the day, she was tired, but she no longer felt disappointed. (16) ______. mai has returned to the centre twice since that experience. (17) ______. question 13.a. she regularly volunteered at several large animal centres.b. it was her first time volunteering at an animal centre.c. her family asked her to bring an animal home.d. she already knew every volunteer at the centre.write a, b, c or d: {#1} question 14.a. the animals were moved to another centre immediately.b. mai was told to organise a performance for visitors.c. her first jobs were cleaning bowls and preparing food.d. the volunteers allowed her to avoid all the routine work.write a, b, c or d: {#2} question 15.a. she filled it and informed one of the volunteers.b. she waited for another student to notice the problem.c. she took the bowl home without asking for permission.d. she decided that the dog was probably not thirsty.write a, b, c or d: {#3} question 16.a. she decided that only exciting activities were worth doing.b. she complained that nobody had thanked her for her work.c. she wished she had spent the day somewhere more enjoyable.d. she understood that useful work was not always exciting.write a, b, c or d: {#4} question 17.a. she has refused to do any ordinary tasks there.b. she has become more aware of animals' everyday needs.c. she has asked the centre to stop accepting volunteers.d. she has decided that animal care is always easy.write a, b, c or d: {#5}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        },
+        {
+          "index": 1,
+          "value": "c"
+        },
+        {
+          "index": 2,
+          "value": "a"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "b"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005260-5",
+      "questionId": "question-2005260-5",
+      "questionNumber": 4,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Once these ingredients are combined, the dish is usually served with fresh vegetables and a light dipping sauce.b. Mi quang is a traditional noodle dish from central Viet Nam.c. Today, families prepare it both for ordinary meals and for special guests.d. Its main ingredients include noodles, meat or seafood, herbs, and a small amount of broth.A. b – d – a – cB. d – b – c – aC. b – a – d – cD. a – c – b – dWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. once these ingredients are combined, the dish is usually served with fresh vegetables and a light dipping sauce.b. mi quang is a traditional noodle dish from central viet nam.c. today, families prepare it both for ordinary meals and for special guests.d. its main ingredients include noodles, meat or seafood, herbs, and a small amount of broth.a. b – d – a – cb. d – b – c – ac. b – a – d – cd. a – c – b – dwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. once these ingredients are combined, the dish is usually served with fresh vegetables and a light dipping sauce.b. mi quang is a traditional noodle dish from central viet nam.c. today, families prepare it both for ordinary meals and for special guests.d. its main ingredients include noodles, meat or seafood, herbs, and a small amount of broth.a. b – d – a – cb. d – b – c – ac. b – a – d – cd. a – c – b – dwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "a",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005260-6",
+      "questionId": "question-2005260-6",
+      "questionNumber": 5,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. This care helps preserve a reminder of the town's past.b. Only one stone gate remains from the wall that once surrounded Minh Chau.c. Local authorities inspect it regularly and repair damaged stones when necessary.d. The wall was gradually removed as the town expanded and needed wider roads.A. d – b – a – cB. b – a – d – cC. a – b – c – dD. b – d – c – aWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. this care helps preserve a reminder of the town's past.b. only one stone gate remains from the wall that once surrounded minh chau.c. local authorities inspect it regularly and repair damaged stones when necessary.d. the wall was gradually removed as the town expanded and needed wider roads.a. d – b – a – cb. b – a – d – cc. a – b – c – dd. b – d – c – awrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. this care helps preserve a reminder of the town's past.b. only one stone gate remains from the wall that once surrounded minh chau.c. local authorities inspect it regularly and repair damaged stones when necessary.d. the wall was gradually removed as the town expanded and needed wider roads.a. d – b – a – cb. b – a – d – cc. a – b – c – dd. b – d – c – awrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "d",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005260-8",
+      "questionId": "question-2005260-8",
+      "questionNumber": 6,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Then give your labelled photographs to your class teacher before Friday.b. Our school history club is collecting photographs of school life in the past.c. The selected pictures will appear in an exhibition in the school library.d. First, write the owner's name, the approximate date, and a short description on each label.e. We hope the exhibition will help students understand how school life has changed.A. b – d – a – c – eB. b – a – d – c – eC. a – b – c – d – eD. b – c – a – e – dWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. then give your labelled photographs to your class teacher before friday.b. our school history club is collecting photographs of school life in the past.c. the selected pictures will appear in an exhibition in the school library.d. first, write the owner's name, the approximate date, and a short description on each label.e. we hope the exhibition will help students understand how school life has changed.a. b – d – a – c – eb. b – a – d – c – ec. a – b – c – d – ed. b – c – a – e – dwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. then give your labelled photographs to your class teacher before friday.b. our school history club is collecting photographs of school life in the past.c. the selected pictures will appear in an exhibition in the school library.d. first, write the owner's name, the approximate date, and a short description on each label.e. we hope the exhibition will help students understand how school life has changed.a. b – d – a – c – eb. b – a – d – c – ec. a – b – c – d – ed. b – c – a – e – dwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "a",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005260-7",
+      "questionId": "question-2005260-7",
+      "questionNumber": 7,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. After the tent fell a second time, one of the instructors showed us how to secure it properly.b. Since then, I have become more confident about camping.c. My first experience of putting up a tent was not easy.d. The tent fell down twice because I had not followed the instructions.e. After some practice, my partner and I finally completed the task.A. c – a – d – e – bB. d – c – a – b – eC. c – d – a – e – bD. d – a – c – e – bWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. after the tent fell a second time, one of the instructors showed us how to secure it properly.b. since then, i have become more confident about camping.c. my first experience of putting up a tent was not easy.d. the tent fell down twice because i had not followed the instructions.e. after some practice, my partner and i finally completed the task.a. c – a – d – e – bb. d – c – a – b – ec. c – d – a – e – bd. d – a – c – e – bwrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. after the tent fell a second time, one of the instructors showed us how to secure it properly.b. since then, i have become more confident about camping.c. my first experience of putting up a tent was not easy.d. the tent fell down twice because i had not followed the instructions.e. after some practice, my partner and i finally completed the task.a. c – a – d – e – bb. d – c – a – b – ec. c – d – a – e – bd. d – a – c – e – bwrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2005260-4",
+      "questionId": "question-2005260-4",
+      "questionNumber": 8,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. Questiona. Teacher: That's all right, but please try to arrive on time tomorrow.b. Linh: I'm really sorry I'm late, Ms Hoa.c. Teacher: Thanks for apologising, Linh. What happened?d. Linh: The bus broke down on my way to school.A. c – b – d – aB. b – c – d – aC. b – d – a – cD. d – c – b – aWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. teacher: that's all right, but please try to arrive on time tomorrow.b. linh: i'm really sorry i'm late, ms hoa.c. teacher: thanks for apologising, linh. what happened?d. linh: the bus broke down on my way to school.a. c – b – d – ab. b – c – d – ac. b – d – a – cd. d – c – b – awrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a meaningful text or conversation. questiona. teacher: that's all right, but please try to arrive on time tomorrow.b. linh: i'm really sorry i'm late, ms hoa.c. teacher: thanks for apologising, linh. what happened?d. linh: the bus broke down on my way to school.a. c – b – d – ab. b – c – d – ac. b – d – a – cd. d – c – b – awrite a, b, c or d – {#1}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
