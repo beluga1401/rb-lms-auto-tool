@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9",
+    "raw_class_name": "Khối 9",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 6 - ÔN THI HK1",
+    "unit_key": "session_6_on_thi_hk1",
+    "quiz_title": "GR9EX64MOET",
+    "quiz_key": "gr9ex64moet",
+    "cmid": "757911",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_9\/session_6_on_thi_hk1\/gr9ex64moet.json",
+    "score": "4.00",
+    "score_pct": 0,
+    "question_count": 4,
+    "updated_at": "2026-12-08 19:37:34"
+  },
+  "answers": [
+    {
+      "id": "question-2030896-1",
+      "questionId": "question-2030896-1",
+      "questionNumber": 1,
+      "question": "II. Language Choose A, B, C or D to choose the best answer. 1. We took the ______ because its trains run underground from our hotel to the city centre.A. tramB. coachC. metroD. sky trainWrite A, B, C, or D: [Blank 1] 2. At rush hour, cars and lorries form a long queue on the main road and can barely move.What is this situation called?A. Traffic congestionB. A road closureC. A traffic diversionD. A speed restrictionWrite A, B, C, or D: [Blank 2] 3. The carriage was ______ with passengers. There was hardly any room to stand.A. linedB. sharedC. coveredD. packedWrite A, B, C, or D: [Blank 3] 4. I use a bicycle to ______ the city and visit different places.A. carry outB. get aroundC. cut down onD. come down withWrite A, B, C, or D: [Blank 4] 5. As the number of people in the city rises, its roads become more congested. Which sentence expresses this relationship?A. The smaller the city's population becomes, the heavier its traffic gets.B. The larger the city's population becomes, the more roads it builds.C. The larger the city's population becomes, the lighter its traffic gets.D. The larger the city's population becomes, the heavier its traffic gets.Write A, B, C, or D: [Blank 5] 6. The school asked families to cut down on car trips by walking to school twice a week. What does 'cut down on' mean here?A. stop using cars completelyB. make fewer trips by carC. drive shorter distancesD. drive at lower speedsWrite A, B, C, or D: [Blank 6] 7. A new rail service covers the same distance as the old service. It runs at a higher speed, so a trip now takes 18 minutes instead of 25. Which sentence describes what happens?A. The faster the train runs, the more time the journey takes.B. The faster the train runs, the farther it travels.C. The faster the train runs, the less time the journey takes.D. The slower the train runs, the less time the journey takes.Write A, B, C, or D: [Blank 7] 8. A passenger wants to buy a ticket before boarding and cannot use stairs. The station has a lift and stairs. Which offer meets both needs?A. Would you like me to show you the lift to the ticket office?B. Would you like me to show you the stairs to the ticket office?C. Would you like me to take you by lift straight to the platform?D. Would you like me to ask the driver about buying a ticket on board?Write A, B, C, or D: [Blank 8]",
+      "questionKey": "ii. language choose a, b, c or d to choose the best answer. 1. we took the ______ because its trains run underground from our hotel to the city centre.a. tramb. coachc. metrod. sky trainwrite a, b, c, or d: [blank 1] 2. at rush hour, cars and lorries form a long queue on the main road and can barely move.what is this situation called?a. traffic congestionb. a road closurec. a traffic diversiond. a speed restrictionwrite a, b, c, or d: [blank 2] 3. the carriage was ______ with passengers. there was hardly any room to stand.a. linedb. sharedc. coveredd. packedwrite a, b, c, or d: [blank 3] 4. i use a bicycle to ______ the city and visit different places.a. carry outb. get aroundc. cut down ond. come down withwrite a, b, c, or d: [blank 4] 5. as the number of people in the city rises, its roads become more congested. which sentence expresses this relationship?a. the smaller the city's population becomes, the heavier its traffic gets.b. the larger the city's population becomes, the more roads it builds.c. the larger the city's population becomes, the lighter its traffic gets.d. the larger the city's population becomes, the heavier its traffic gets.write a, b, c, or d: [blank 5] 6. the school asked families to cut down on car trips by walking to school twice a week. what does 'cut down on' mean here?a. stop using cars completelyb. make fewer trips by carc. drive shorter distancesd. drive at lower speedswrite a, b, c, or d: [blank 6] 7. a new rail service covers the same distance as the old service. it runs at a higher speed, so a trip now takes 18 minutes instead of 25. which sentence describes what happens?a. the faster the train runs, the more time the journey takes.b. the faster the train runs, the farther it travels.c. the faster the train runs, the less time the journey takes.d. the slower the train runs, the less time the journey takes.write a, b, c, or d: [blank 7] 8. a passenger wants to buy a ticket before boarding and cannot use stairs. the station has a lift and stairs. which offer meets both needs?a. would you like me to show you the lift to the ticket office?b. would you like me to show you the stairs to the ticket office?c. would you like me to take you by lift straight to the platform?d. would you like me to ask the driver about buying a ticket on board?write a, b, c, or d: [blank 8]",
+      "legacyQKey": "ii. language choose a, b, c or d to choose the best answer. 1. we took the ______ because its trains run underground from our hotel to the city centre.a. tramb. coachc. metrod. sky trainwrite a, b, c, or d: {#1} 2. at rush hour, cars and lorries form a long queue on the main road and can barely move.what is this situation called?a. traffic congestionb. a road closurec. a traffic diversiond. a speed restrictionwrite a, b, c, or d: {#2} 3. the carriage was ______ with passengers. there was hardly any room to stand.a. linedb. sharedc. coveredd. packedwrite a, b, c, or d: {#3} 4. i use a bicycle to ______ the city and visit different places.a. carry outb. get aroundc. cut down ond. come down withwrite a, b, c, or d: {#4} 5. as the number of people in the city rises, its roads become more congested. which sentence expresses this relationship?a. the smaller the city's population becomes, the heavier its traffic gets.b. the larger the city's population becomes, the more roads it builds.c. the larger the city's population becomes, the lighter its traffic gets.d. the larger the city's population becomes, the heavier its traffic gets.write a, b, c, or d: {#5} 6. the school asked families to cut down on car trips by walking to school twice a week. what does 'cut down on' mean here?a. stop using cars completelyb. make fewer trips by carc. drive shorter distancesd. drive at lower speedswrite a, b, c, or d: {#6} 7. a new rail service covers the same distance as the old service. it runs at a higher speed, so a trip now takes 18 minutes instead of 25. which sentence describes what happens?a. the faster the train runs, the more time the journey takes.b. the faster the train runs, the farther it travels.c. the faster the train runs, the less time the journey takes.d. the slower the train runs, the less time the journey takes.write a, b, c, or d: {#7} 8. a passenger wants to buy a ticket before boarding and cannot use stairs. the station has a lift and stairs. which offer meets both needs?a. would you like me to show you the lift to the ticket office?b. would you like me to show you the stairs to the ticket office?c. would you like me to take you by lift straight to the platform?d. would you like me to ask the driver about buying a ticket on board?write a, b, c, or d: {#8}",
+      "letter": "",
+      "answer": "C",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C"
+        },
+        {
+          "index": 1,
+          "value": "A"
+        },
+        {
+          "index": 2,
+          "value": "D"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        },
+        {
+          "index": 4,
+          "value": "D"
+        },
+        {
+          "index": 5,
+          "value": "B"
+        },
+        {
+          "index": 6,
+          "value": "C"
+        },
+        {
+          "index": 7,
+          "value": "A"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2030896-2",
+      "questionId": "question-2030896-2",
+      "questionNumber": 2,
+      "question": "III. Reading Choose A, B, C or D for Questions 17–20. 1. Where do the students get off Route 8 before walking to catch Route 14?A. Outside the post office B. Outside the libraryC. Outside the sports hallD. Outside the swimming poolWrite A, B, C, or D: [Blank 1] 2. What do the students want the new sign to show?A. The fares for each routeB. The departure times for both routesC. The distance to the schoolD. The names of nearby streetsWrite A, B, C, or D: [Blank 2] 3. What is the main purpose of the entry?A. To suggest an easier bus transferB. To propose a timetable signC. To request a shelter at a stopD. To explain why students miss a busWrite A, B, C, or D: [Blank 3] 4. Where can both routes use a shared stop with room for a shelter?A. Library CornerB. The sports hallC. Willow SquareD. The post officeWrite A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading choose a, b, c or d for questions 17–20. 1. where do the students get off route 8 before walking to catch route 14?a. outside the post office b. outside the libraryc. outside the sports halld. outside the swimming poolwrite a, b, c, or d: [blank 1] 2. what do the students want the new sign to show?a. the fares for each routeb. the departure times for both routesc. the distance to the schoold. the names of nearby streetswrite a, b, c, or d: [blank 2] 3. what is the main purpose of the entry?a. to suggest an easier bus transferb. to propose a timetable signc. to request a shelter at a stopd. to explain why students miss a buswrite a, b, c, or d: [blank 3] 4. where can both routes use a shared stop with room for a shelter?a. library cornerb. the sports hallc. willow squared. the post officewrite a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading choose a, b, c or d for questions 17–20. 1. where do the students get off route 8 before walking to catch route 14?a. outside the post office b. outside the libraryc. outside the sports halld. outside the swimming poolwrite a, b, c, or d: {#1} 2. what do the students want the new sign to show?a. the fares for each routeb. the departure times for both routesc. the distance to the schoold. the names of nearby streetswrite a, b, c, or d: {#2} 3. what is the main purpose of the entry?a. to suggest an easier bus transferb. to propose a timetable signc. to request a shelter at a stopd. to explain why students miss a buswrite a, b, c, or d: {#3} 4. where can both routes use a shared stop with room for a shelter?a. library cornerb. the sports hallc. willow squared. the post officewrite a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "C"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2030896-3",
+      "questionId": "question-2030896-3",
+      "questionNumber": 3,
+      "question": "III. Reading Choose A, B, C or D. 1. On which street does the pavement end near a busy crossing?A. Maple LaneB. Oak StreetC. Market StreetD. Palm StreetWrite A, B, C, or D: [Blank 1] 2. What improvement does the writer suggest?A. Move the station entranceB. Build a bridge over the crossingC. Extend the pavement to the crossingD. Install a lift at the health centreWrite A, B, C, or D: [Blank 2] 3. What does 'a sticking point' mean in the first paragraph?A. A difficulty that gets in the wayB. A spot where people stop to restC. A point where two routes meetD. A place where visitors ask for helpWrite A, B, C, or D: [Blank 3] 4. Which route avoids the work zone and has no steps?A. The route through Maple LaneB. The River PathC. The route through the marketD. The Oak Bridge routeWrite A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading choose a, b, c or d. 1. on which street does the pavement end near a busy crossing?a. maple laneb. oak streetc. market streetd. palm streetwrite a, b, c, or d: [blank 1] 2. what improvement does the writer suggest?a. move the station entranceb. build a bridge over the crossingc. extend the pavement to the crossingd. install a lift at the health centrewrite a, b, c, or d: [blank 2] 3. what does 'a sticking point' mean in the first paragraph?a. a difficulty that gets in the wayb. a spot where people stop to restc. a point where two routes meetd. a place where visitors ask for helpwrite a, b, c, or d: [blank 3] 4. which route avoids the work zone and has no steps?a. the route through maple laneb. the river pathc. the route through the marketd. the oak bridge routewrite a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading choose a, b, c or d. 1. on which street does the pavement end near a busy crossing?a. maple laneb. oak streetc. market streetd. palm streetwrite a, b, c, or d: {#1} 2. what improvement does the writer suggest?a. move the station entranceb. build a bridge over the crossingc. extend the pavement to the crossingd. install a lift at the health centrewrite a, b, c, or d: {#2} 3. what does 'a sticking point' mean in the first paragraph?a. a difficulty that gets in the wayb. a spot where people stop to restc. a point where two routes meetd. a place where visitors ask for helpwrite a, b, c, or d: {#3} 4. which route avoids the work zone and has no steps?a. the route through maple laneb. the river pathc. the route through the marketd. the oak bridge routewrite a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        },
+        {
+          "index": 1,
+          "value": "C"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2030896-4",
+      "questionId": "question-2030896-4",
+      "questionNumber": 4,
+      "question": "IV. Writing Paraphrasing. Choose A, B, C or D to choose the option closest in meaning to the sentence or sentences given. 1. As the train gets more crowded, it gets harder to find a seat.A. The more crowded the train gets, the easier it is to find a seat.B. The more crowded the train gets, the harder it is to find a seat.C. The more crowded the train gets, the harder it is to get on.D. The less crowded the train gets, the harder it is to find a seat.Write A, B, C, or D: [Blank 1] 2. Last Friday, I spent time with my friends at a café near the station.A. On Fridays, I usually hang out with my friends at a café near the station.B. Last Friday, I was going to hang out with my friends at a café near the station.C. I hung out with my friends at a café near the station last Friday.D. I dropped my friends off at a café near the station last Friday.Write A, B, C, or D: [Blank 2] 3. A journey takes more time. As a result, it becomes less convenient.A. The longer a journey takes, the less convenient it becomes.B. The longer a journey takes, the more convenient it becomes.C. The longer a journey takes, the less comfortable it becomes.D. The longer the wait for a train is, the less convenient the journey becomes.Write A, B, C, or D: [Blank 3] 4. The council will put the new bus plan into action next month.A. The council is carrying out the new bus plan this month.B. The council will draw up the new bus plan next month.C. The council will decide next month whether to carry out the new bus plan.D. The council will carry out the new bus plan next month.Write A, B, C, or D: [Blank 4]",
+      "questionKey": "iv. writing paraphrasing. choose a, b, c or d to choose the option closest in meaning to the sentence or sentences given. 1. as the train gets more crowded, it gets harder to find a seat.a. the more crowded the train gets, the easier it is to find a seat.b. the more crowded the train gets, the harder it is to find a seat.c. the more crowded the train gets, the harder it is to get on.d. the less crowded the train gets, the harder it is to find a seat.write a, b, c, or d: [blank 1] 2. last friday, i spent time with my friends at a café near the station.a. on fridays, i usually hang out with my friends at a café near the station.b. last friday, i was going to hang out with my friends at a café near the station.c. i hung out with my friends at a café near the station last friday.d. i dropped my friends off at a café near the station last friday.write a, b, c, or d: [blank 2] 3. a journey takes more time. as a result, it becomes less convenient.a. the longer a journey takes, the less convenient it becomes.b. the longer a journey takes, the more convenient it becomes.c. the longer a journey takes, the less comfortable it becomes.d. the longer the wait for a train is, the less convenient the journey becomes.write a, b, c, or d: [blank 3] 4. the council will put the new bus plan into action next month.a. the council is carrying out the new bus plan this month.b. the council will draw up the new bus plan next month.c. the council will decide next month whether to carry out the new bus plan.d. the council will carry out the new bus plan next month.write a, b, c, or d: [blank 4]",
+      "legacyQKey": "iv. writing paraphrasing. choose a, b, c or d to choose the option closest in meaning to the sentence or sentences given. 1. as the train gets more crowded, it gets harder to find a seat.a. the more crowded the train gets, the easier it is to find a seat.b. the more crowded the train gets, the harder it is to find a seat.c. the more crowded the train gets, the harder it is to get on.d. the less crowded the train gets, the harder it is to find a seat.write a, b, c, or d: {#1} 2. last friday, i spent time with my friends at a café near the station.a. on fridays, i usually hang out with my friends at a café near the station.b. last friday, i was going to hang out with my friends at a café near the station.c. i hung out with my friends at a café near the station last friday.d. i dropped my friends off at a café near the station last friday.write a, b, c, or d: {#2} 3. a journey takes more time. as a result, it becomes less convenient.a. the longer a journey takes, the less convenient it becomes.b. the longer a journey takes, the more convenient it becomes.c. the longer a journey takes, the less comfortable it becomes.d. the longer the wait for a train is, the less convenient the journey becomes.write a, b, c, or d: {#3} 4. the council will put the new bus plan into action next month.a. the council is carrying out the new bus plan this month.b. the council will draw up the new bus plan next month.c. the council will decide next month whether to carry out the new bus plan.d. the council will carry out the new bus plan next month.write a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "B",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        },
+        {
+          "index": 1,
+          "value": "C"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "D"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
