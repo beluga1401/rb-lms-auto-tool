@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:37:34",
+  "updated_at": "2026-12-08 19:40:29",
   "total_configs": 128,
   "configs": [
     {
@@ -2242,24 +2242,6 @@
       "grade_num": "9",
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "unit_key": "session_5_exercises_49_63",
-      "quiz_title": "GR9EX61MOET",
-      "quiz_key": "gr9ex61moet",
-      "cmid": "753698",
-      "course_id": "11364",
-      "repo_path": "cloud_configs\/khoi_9\/session_5_exercises_49_63\/gr9ex61moet.json",
-      "score": "10.00",
-      "score_pct": 0,
-      "question_count": 2,
-      "updated_at": "2026-12-08 19:35:12"
-    },
-    {
-      "account_name": "Student_Mobile",
-      "class_name": "Khối 9",
-      "raw_class_name": "Khối 9",
-      "class_key": "khoi_9",
-      "grade_num": "9",
-      "unit_name": "SESSION 5 - EXERCISES 49-63",
-      "unit_key": "session_5_exercises_49_63",
       "quiz_title": "GR9EX62MOET",
       "quiz_key": "gr9ex62moet",
       "cmid": "753699",
@@ -2305,6 +2287,24 @@
       "score_pct": 0,
       "question_count": 4,
       "updated_at": "2026-12-08 19:37:34"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 9 (LGK LC-Lớp 9A2 (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 9A2 (2026-2027)",
+      "class_key": "khoi_9",
+      "grade_num": "9",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR9EX61MOET",
+      "quiz_key": "gr9ex61moet",
+      "cmid": "753707",
+      "course_id": "4772",
+      "repo_path": "cloud_configs\/khoi_9\/session_5_exercises_49_63\/gr9ex61moet.json",
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "question_count": 2,
+      "updated_at": "2026-12-08 19:40:29"
     }
   ]
 }
