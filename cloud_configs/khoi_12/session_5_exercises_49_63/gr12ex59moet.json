@@ -15,7 +15,7 @@
     "score": "100.0%",
     "score_pct": 100,
     "question_count": 12,
-    "updated_at": "2026-12-07 20:09:46"
+    "updated_at": "2026-12-10 20:11:49"
   },
   "answers": [
     {
@@ -374,7 +374,8 @@
           "value": "c"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "id": "question-2023296-2",
@@ -428,7 +429,8 @@
           "value": "c"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
