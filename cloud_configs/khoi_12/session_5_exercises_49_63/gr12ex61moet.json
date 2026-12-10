@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 12",
+    "raw_class_name": "Khối 12",
+    "class_key": "khoi_12",
+    "grade_num": "12",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR12EX61MOET",
+    "quiz_key": "gr12ex61moet",
+    "cmid": "752925",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex61moet.json",
+    "score": "10.00",
+    "score_pct": 0,
+    "question_count": 2,
+    "updated_at": "2026-12-10 20:14:06"
+  },
+  "answers": [
+    {
+      "id": "question-2023363-1",
+      "questionId": "question-2023363-1",
+      "questionNumber": 1,
+      "question": "PART 4 — READING COMPREHENSION Passage 1 — Questions 23–30 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 23. Which of the following best expresses the main idea of the passage?A. How urban growth changed Westhaven's surroundings, services and living pressuresB. Why Westhaven's residents decided to return to their former villageC. How Westhaven replaced its local shops with distant shopping centresD. Why transport improvements prevented further building throughout the Westhaven district Write A, B, C or D: [Blank 1] Question 24. The word \"affordable\" in paragraph 4 is closest in meaning to ______.A. privately ownedB. recently builtC. centrally locatedD. reasonably priced Write A, B, C or D: [Blank 24] Question 25. The phrase \"These routes\" in paragraph 3 refers to ______.A. the roads leading towards the former railway stationB. the rail lines connecting Westhaven with nearby townsC. the bus services connecting Westhaven with other districtsD. the paths running between the new housing blocks Write A, B, C or D: [Blank 3] Question 26. According to paragraph 4, which feature was included in the new housing?A. Fewer homes available to workers than before the district expandedB. Free accommodation for workers who could not afford their rentC. Flats reserved for people visiting from outside the local districtD. Smaller flats intended for local workers who had lower incomes Write A, B, C or D: [Blank 4] Question 27. Which of the following is NOT true according to the passage?A. Every household gained a home that it could comfortably afford.B. Some shops appeared at street level below the new flats.C. Passengers could reach hospitals without changing buses in the centre.D. Some older residents appreciated having essential services nearer their homes. Write A, B, C or D: [Blank 5] Question 28. Which of the following best paraphrases the bold sentence in paragraph 4?A. Residents found that shopping nearby had become cheaper than before.B. Having nearby shops meant that residents stopped travelling outside Westhaven.C. All new shops offered products that had previously been unavailable.D. Easier access to shops did not guarantee affordable prices there. Write A, B, C or D: [Blank 6] Question 29. What is the main purpose of paragraph 3?A. To show why the former railway station needed additional platformsB. To explain why bus passengers stopped travelling to other districtsC. To compare the prices charged by several hospitals in WesthavenD. To describe how transport links and nearby services became more convenient Write A, B, C or D: [Blank 7] Question 30. What can be inferred about judging urban development only by the number of facilities?A. This approach establishes whether every resident can afford local services.B. This approach reveals how much individual households spend on housing.C. This approach may miss important differences in residents' living circumstances.D. This approach explains why residents originally chose their present homes. Write A, B, C or D: [Blank 8]",
+      "questionKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. which of the following best expresses the main idea of the passage?a. how urban growth changed westhaven's surroundings, services and living pressuresb. why westhaven's residents decided to return to their former villagec. how westhaven replaced its local shops with distant shopping centresd. why transport improvements prevented further building throughout the westhaven district write a, b, c or d: [blank 1] question 24. the word \"affordable\" in paragraph 4 is closest in meaning to ______.a. privately ownedb. recently builtc. centrally locatedd. reasonably priced write a, b, c or d: [blank 24] question 25. the phrase \"these routes\" in paragraph 3 refers to ______.a. the roads leading towards the former railway stationb. the rail lines connecting westhaven with nearby townsc. the bus services connecting westhaven with other districtsd. the paths running between the new housing blocks write a, b, c or d: [blank 3] question 26. according to paragraph 4, which feature was included in the new housing?a. fewer homes available to workers than before the district expandedb. free accommodation for workers who could not afford their rentc. flats reserved for people visiting from outside the local districtd. smaller flats intended for local workers who had lower incomes write a, b, c or d: [blank 4] question 27. which of the following is not true according to the passage?a. every household gained a home that it could comfortably afford.b. some shops appeared at street level below the new flats.c. passengers could reach hospitals without changing buses in the centre.d. some older residents appreciated having essential services nearer their homes. write a, b, c or d: [blank 5] question 28. which of the following best paraphrases the bold sentence in paragraph 4?a. residents found that shopping nearby had become cheaper than before.b. having nearby shops meant that residents stopped travelling outside westhaven.c. all new shops offered products that had previously been unavailable.d. easier access to shops did not guarantee affordable prices there. write a, b, c or d: [blank 6] question 29. what is the main purpose of paragraph 3?a. to show why the former railway station needed additional platformsb. to explain why bus passengers stopped travelling to other districtsc. to compare the prices charged by several hospitals in westhavend. to describe how transport links and nearby services became more convenient write a, b, c or d: [blank 7] question 30. what can be inferred about judging urban development only by the number of facilities?a. this approach establishes whether every resident can afford local services.b. this approach reveals how much individual households spend on housing.c. this approach may miss important differences in residents' living circumstances.d. this approach explains why residents originally chose their present homes. write a, b, c or d: [blank 8]",
+      "legacyQKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23. which of the following best expresses the main idea of the passage?a. how urban growth changed westhaven's surroundings, services and living pressuresb. why westhaven's residents decided to return to their former villagec. how westhaven replaced its local shops with distant shopping centresd. why transport improvements prevented further building throughout the westhaven district write a, b, c or d: {#1} question 24. the word \"affordable\" in paragraph 4 is closest in meaning to ______.a. privately ownedb. recently builtc. centrally locatedd. reasonably priced write a, b, c or d: {#2} question 25. the phrase \"these routes\" in paragraph 3 refers to ______.a. the roads leading towards the former railway stationb. the rail lines connecting westhaven with nearby townsc. the bus services connecting westhaven with other districtsd. the paths running between the new housing blocks write a, b, c or d: {#3} question 26. according to paragraph 4, which feature was included in the new housing?a. fewer homes available to workers than before the district expandedb. free accommodation for workers who could not afford their rentc. flats reserved for people visiting from outside the local districtd. smaller flats intended for local workers who had lower incomes write a, b, c or d: {#4} question 27. which of the following is not true according to the passage?a. every household gained a home that it could comfortably afford.b. some shops appeared at street level below the new flats.c. passengers could reach hospitals without changing buses in the centre.d. some older residents appreciated having essential services nearer their homes. write a, b, c or d: {#5} question 28. which of the following best paraphrases the bold sentence in paragraph 4?a. residents found that shopping nearby had become cheaper than before.b. having nearby shops meant that residents stopped travelling outside westhaven.c. all new shops offered products that had previously been unavailable.d. easier access to shops did not guarantee affordable prices there. write a, b, c or d: {#6} question 29. what is the main purpose of paragraph 3?a. to show why the former railway station needed additional platformsb. to explain why bus passengers stopped travelling to other districtsc. to compare the prices charged by several hospitals in westhavend. to describe how transport links and nearby services became more convenient write a, b, c or d: {#7} question 30. what can be inferred about judging urban development only by the number of facilities?a. this approach establishes whether every resident can afford local services.b. this approach reveals how much individual households spend on housing.c. this approach may miss important differences in residents' living circumstances.d. this approach explains why residents originally chose their present homes. write a, b, c or d: {#8}",
+      "letter": "",
+      "answer": "a",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a"
+        },
+        {
+          "index": 1,
+          "value": "d"
+        },
+        {
+          "index": 2,
+          "value": "c"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "a"
+        },
+        {
+          "index": 5,
+          "value": "d"
+        },
+        {
+          "index": 6,
+          "value": "d"
+        },
+        {
+          "index": 7,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2023363-2",
+      "questionId": "question-2023363-2",
+      "questionNumber": 2,
+      "question": "PART 4 — READING COMPREHENSION Passage 2 — Questions 31–40 Mark the letter A, B, C, or D to indicate the correct answer to each question. Question 31. What is the main purpose of the passage?A. To show that hotel work is unsuitable for students with limited experience.B. To explain why applicants should clarify the practical meaning of job descriptions.C. To compare the benefits of working alone with those of managing a team.D. To argue that employers should remove training from advertisements for student jobs. Write A, B, C or D: [Blank 1] Question 32. What did Priya's training actually involve?A. She would train other newcomers after observing one breakfast service.B. She would learn independently without help from the existing staff.C. She would receive training only after completing three shifts alone.D. She would receive guidance during her first three working shifts. Write A, B, C or D: [Blank 2] Question 33. What should Priya do before leaving her assigned area to help elsewhere?A. Tell a colleague before leaving her assigned area.B. Wait until a guest asks her to move.C. Choose another station whenever its tasks seem easier.D. Stop serving guests until every station is ready. Write A, B, C or D: [Blank 3] Question 34. The word \"initiative\" in paragraph 5 is closest in meaning to ______.A. avoiding difficult duties whenever another worker is availableB. completing every task without communicating with other workersC. taking appropriate action without waiting for every instructionD. changing the workplace rules without consulting a supervisor Write A, B, C or D: [Blank 4] Question 35. The phrase \"This arrangement\" in paragraph 4 refers to ______.A. the provision of training during three introductory shiftsB. the selection of experienced workers for every stationC. the preparation of breakfast before the first guestsD. the combination of assigned areas and communicated assistance Write A, B, C or D: [Blank 5] Question 36. Which option best paraphrases the information about short shifts?A. A four-hour shift can still require considerable effort during a busy service.B. A four-hour shift usually allows assistants to remain seated throughout the service.C. A four-hour shift becomes demanding only when assistants receive no initial training.D. A four-hour shift requires less effort because guests always arrive at different times. Write A, B, C or D: [Blank 6] Question 37. Based on the hotel's approach described in the passage, which applicant would be least suited to the job?A. An applicant who accepts guidance while learning new procedures.B. An applicant who can stay active during busy breakfast periods.C. An applicant who is willing to coordinate tasks with colleagues.D. An applicant who refuses to consult colleagues about unfamiliar requests. Write A, B, C or D: [Blank 7] Question 38. Where does the following sentence best fit in paragraph 5?The colleague brought a new box of cups within a minute.A. [I]B. [II]C. [III]D. [IV] Write A, B, C or D: [Blank 8] Question 39. Which detail, if added to the advertisement, would most directly correct Priya's initial assumption about training?A. An experienced employee guides newcomers during their first three shifts.B. Breakfast assistants work from six until ten in the morning.C. Each breakfast assistant is responsible for an assigned service area.D. Guest numbers are highest during the last two working hours. Write A, B, C or D: [Blank 9] Question 40. Which option best summarises the passage?A. Student jobs become manageable when employers shorten shifts, remove individual duties and allow trainees to choose the tasks they already understand.B. Job descriptions need practical clarification: training, short shifts and teamwork still involve responsibilities, while supported action can make demanding work rewarding.C. Applicants should favour jobs with training because such roles allow beginners to work independently without checking details or asking colleagues for assistance.D. Employers should describe all student jobs as challenging because the main benefit of employment is learning to complete unfamiliar duties without support. Write A, B, C or D: [Blank 10]",
+      "questionKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. what is the main purpose of the passage?a. to show that hotel work is unsuitable for students with limited experience.b. to explain why applicants should clarify the practical meaning of job descriptions.c. to compare the benefits of working alone with those of managing a team.d. to argue that employers should remove training from advertisements for student jobs. write a, b, c or d: [blank 1] question 32. what did priya's training actually involve?a. she would train other newcomers after observing one breakfast service.b. she would learn independently without help from the existing staff.c. she would receive training only after completing three shifts alone.d. she would receive guidance during her first three working shifts. write a, b, c or d: [blank 2] question 33. what should priya do before leaving her assigned area to help elsewhere?a. tell a colleague before leaving her assigned area.b. wait until a guest asks her to move.c. choose another station whenever its tasks seem easier.d. stop serving guests until every station is ready. write a, b, c or d: [blank 3] question 34. the word \"initiative\" in paragraph 5 is closest in meaning to ______.a. avoiding difficult duties whenever another worker is availableb. completing every task without communicating with other workersc. taking appropriate action without waiting for every instructiond. changing the workplace rules without consulting a supervisor write a, b, c or d: [blank 4] question 35. the phrase \"this arrangement\" in paragraph 4 refers to ______.a. the provision of training during three introductory shiftsb. the selection of experienced workers for every stationc. the preparation of breakfast before the first guestsd. the combination of assigned areas and communicated assistance write a, b, c or d: [blank 5] question 36. which option best paraphrases the information about short shifts?a. a four-hour shift can still require considerable effort during a busy service.b. a four-hour shift usually allows assistants to remain seated throughout the service.c. a four-hour shift becomes demanding only when assistants receive no initial training.d. a four-hour shift requires less effort because guests always arrive at different times. write a, b, c or d: [blank 6] question 37. based on the hotel's approach described in the passage, which applicant would be least suited to the job?a. an applicant who accepts guidance while learning new procedures.b. an applicant who can stay active during busy breakfast periods.c. an applicant who is willing to coordinate tasks with colleagues.d. an applicant who refuses to consult colleagues about unfamiliar requests. write a, b, c or d: [blank 7] question 38. where does the following sentence best fit in paragraph 5?the colleague brought a new box of cups within a minute.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: [blank 8] question 39. which detail, if added to the advertisement, would most directly correct priya's initial assumption about training?a. an experienced employee guides newcomers during their first three shifts.b. breakfast assistants work from six until ten in the morning.c. each breakfast assistant is responsible for an assigned service area.d. guest numbers are highest during the last two working hours. write a, b, c or d: [blank 9] question 40. which option best summarises the passage?a. student jobs become manageable when employers shorten shifts, remove individual duties and allow trainees to choose the tasks they already understand.b. job descriptions need practical clarification: training, short shifts and teamwork still involve responsibilities, while supported action can make demanding work rewarding.c. applicants should favour jobs with training because such roles allow beginners to work independently without checking details or asking colleagues for assistance.d. employers should describe all student jobs as challenging because the main benefit of employment is learning to complete unfamiliar duties without support. write a, b, c or d: [blank 10]",
+      "legacyQKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31. what is the main purpose of the passage?a. to show that hotel work is unsuitable for students with limited experience.b. to explain why applicants should clarify the practical meaning of job descriptions.c. to compare the benefits of working alone with those of managing a team.d. to argue that employers should remove training from advertisements for student jobs. write a, b, c or d: {#1} question 32. what did priya's training actually involve?a. she would train other newcomers after observing one breakfast service.b. she would learn independently without help from the existing staff.c. she would receive training only after completing three shifts alone.d. she would receive guidance during her first three working shifts. write a, b, c or d: {#2} question 33. what should priya do before leaving her assigned area to help elsewhere?a. tell a colleague before leaving her assigned area.b. wait until a guest asks her to move.c. choose another station whenever its tasks seem easier.d. stop serving guests until every station is ready. write a, b, c or d: {#3} question 34. the word \"initiative\" in paragraph 5 is closest in meaning to ______.a. avoiding difficult duties whenever another worker is availableb. completing every task without communicating with other workersc. taking appropriate action without waiting for every instructiond. changing the workplace rules without consulting a supervisor write a, b, c or d: {#4} question 35. the phrase \"this arrangement\" in paragraph 4 refers to ______.a. the provision of training during three introductory shiftsb. the selection of experienced workers for every stationc. the preparation of breakfast before the first guestsd. the combination of assigned areas and communicated assistance write a, b, c or d: {#5} question 36. which option best paraphrases the information about short shifts?a. a four-hour shift can still require considerable effort during a busy service.b. a four-hour shift usually allows assistants to remain seated throughout the service.c. a four-hour shift becomes demanding only when assistants receive no initial training.d. a four-hour shift requires less effort because guests always arrive at different times. write a, b, c or d: {#6} question 37. based on the hotel's approach described in the passage, which applicant would be least suited to the job?a. an applicant who accepts guidance while learning new procedures.b. an applicant who can stay active during busy breakfast periods.c. an applicant who is willing to coordinate tasks with colleagues.d. an applicant who refuses to consult colleagues about unfamiliar requests. write a, b, c or d: {#7} question 38. where does the following sentence best fit in paragraph 5?the colleague brought a new box of cups within a minute.a. [i]b. [ii]c. [iii]d. [iv] write a, b, c or d: {#8} question 39. which detail, if added to the advertisement, would most directly correct priya's initial assumption about training?a. an experienced employee guides newcomers during their first three shifts.b. breakfast assistants work from six until ten in the morning.c. each breakfast assistant is responsible for an assigned service area.d. guest numbers are highest during the last two working hours. write a, b, c or d: {#9} question 40. which option best summarises the passage?a. student jobs become manageable when employers shorten shifts, remove individual duties and allow trainees to choose the tasks they already understand.b. job descriptions need practical clarification: training, short shifts and teamwork still involve responsibilities, while supported action can make demanding work rewarding.c. applicants should favour jobs with training because such roles allow beginners to work independently without checking details or asking colleagues for assistance.d. employers should describe all student jobs as challenging because the main benefit of employment is learning to complete unfamiliar duties without support. write a, b, c or d: {#10}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        },
+        {
+          "index": 1,
+          "value": "d"
+        },
+        {
+          "index": 2,
+          "value": "a"
+        },
+        {
+          "index": 3,
+          "value": "c"
+        },
+        {
+          "index": 4,
+          "value": "d"
+        },
+        {
+          "index": 5,
+          "value": "a"
+        },
+        {
+          "index": 6,
+          "value": "d"
+        },
+        {
+          "index": 7,
+          "value": "c"
+        },
+        {
+          "index": 8,
+          "value": "a"
+        },
+        {
+          "index": 9,
+          "value": "b"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
