@@ -1,21 +1,21 @@
 {
   "metadata": {
     "account_name": "Student_Mobile",
-    "class_name": "Khối 12",
-    "raw_class_name": "Khối 12",
+    "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 5 - EXERCISES 49-63",
     "unit_key": "session_5_exercises_49_63",
     "quiz_title": "GR12EX57MOET",
     "quiz_key": "gr12ex57moet",
-    "cmid": "752921",
-    "course_id": "11364",
+    "cmid": "752961",
+    "course_id": "4775",
     "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex57moet.json",
     "score": "100.00 trên 100.00",
     "score_pct": 100,
     "question_count": 6,
-    "updated_at": "2026-12-10 20:10:57"
+    "updated_at": "2026-12-10 20:18:14"
   },
   "answers": [
     {
@@ -279,7 +279,8 @@
           "value": "b"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
       "id": "question-2000619-2",
@@ -333,7 +334,8 @@
           "value": "d"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
