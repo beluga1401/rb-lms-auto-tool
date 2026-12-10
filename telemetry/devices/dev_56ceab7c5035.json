@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Nguyễn Lam Thùy",
   "last_login_user": "ins.lgk.lc-037129",
-  "updated_at": "2026-12-10 20:24:43",
+  "updated_at": "2026-12-10 20:24:45",
   "total_records": 13,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "752965",
       "attempt_id": "1923405",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1923405&cmid=752965",
-      "recorded_at": "2026-12-10 20:24:43"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "1 phút 6 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1923405&cmid=752965",
+      "recorded_at": "2026-12-10 20:24:45"
     },
     {
       "record_key": "ins.lgk.lc-037129|gr12ex60moet|att_1923385",
