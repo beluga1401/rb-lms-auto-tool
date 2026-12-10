@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 20:18:14",
+  "updated_at": "2026-12-10 20:23:10",
   "total_configs": 131,
   "configs": [
     {
@@ -2278,24 +2278,6 @@
       "grade_num": "12",
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "unit_key": "session_5_exercises_49_63",
-      "quiz_title": "GR12EX60MOET",
-      "quiz_key": "gr12ex60moet",
-      "cmid": "752924",
-      "course_id": "11364",
-      "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex60moet.json",
-      "score": "100.0%",
-      "score_pct": 100,
-      "question_count": 11,
-      "updated_at": "2026-12-10 20:13:46"
-    },
-    {
-      "account_name": "Student_Mobile",
-      "class_name": "Khối 12",
-      "raw_class_name": "Khối 12",
-      "class_key": "khoi_12",
-      "grade_num": "12",
-      "unit_name": "SESSION 5 - EXERCISES 49-63",
-      "unit_key": "session_5_exercises_49_63",
       "quiz_title": "GR12EX61MOET",
       "quiz_key": "gr12ex61moet",
       "cmid": "752925",
@@ -2359,6 +2341,24 @@
       "score_pct": 100,
       "question_count": 6,
       "updated_at": "2026-12-10 20:18:14"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
+      "class_key": "khoi_12",
+      "grade_num": "12",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR12EX60MOET",
+      "quiz_key": "gr12ex60moet",
+      "cmid": "752964",
+      "course_id": "4775",
+      "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex60moet.json",
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "question_count": 13,
+      "updated_at": "2026-12-10 20:23:10"
     }
   ]
 }
