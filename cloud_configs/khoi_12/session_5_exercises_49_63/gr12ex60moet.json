@@ -15,7 +15,7 @@
     "score": "100.0%",
     "score_pct": 100,
     "question_count": 11,
-    "updated_at": "2026-12-07 20:12:43"
+    "updated_at": "2026-12-10 20:13:46"
   },
   "answers": [
     {
@@ -280,7 +280,8 @@
           "stem": "Answer 6 Câu hỏi 1",
           "cleanStem": "answer 6 câu hỏi 1"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
       "id": "question-2023404-2",
@@ -336,7 +337,8 @@
           "stem": "Answer 6 Câu hỏi 2",
           "cleanStem": "answer 6 câu hỏi 2"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
       "id": "question-2023404-3",
@@ -370,7 +372,8 @@
           "value": "C"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
