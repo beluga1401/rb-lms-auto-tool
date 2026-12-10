@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex58moet.json",
     "score": "100.0%",
     "score_pct": 100,
-    "question_count": 11,
-    "updated_at": "2026-12-07 20:09:06"
+    "question_count": 13,
+    "updated_at": "2026-12-10 20:11:24"
   },
   "answers": [
     {
@@ -280,7 +280,8 @@
           "stem": "Answer 6 Câu hỏi 1",
           "cleanStem": "answer 6 câu hỏi 1"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
       "id": "question-2018614-2",
@@ -336,7 +337,8 @@
           "stem": "Answer 6 Câu hỏi 2",
           "cleanStem": "answer 6 câu hỏi 2"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
       "id": "question-2018614-3",
@@ -370,7 +372,120 @@
           "value": "C"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "id": "question-2024469-1",
+      "questionId": "question-2024469-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. GREENER VISITS TO THE SPORTS CENTRE Please help us use water and electricity responsibly. After using an exercise room, remember to (1) [Blank 1] the lights if nobody remains inside. Visitors who want a bottle designed for repeated use should bring a (2) [Blank 2] water bottle. Drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. We refill a large drinking-water jug each morning, (3) [Blank 3] . Please take only the water you need and leave the area clean for the next person. Our volunteers are preparing signs to raise (4) [Blank 4] awareness. The signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. To prepare (5) [Blank 5] next month's Green Day, the centre will also display leaflets about resource-saving habits. Report leaking taps to reception (6) [Blank 6] they can be repaired. A small problem should not become a daily waste of clean water.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.look upB.carry outC.turn onD.turn offÔ (2):A.contaminatedB.single-useC.recyclableD.reusableÔ (3):A.which shows how much water each visitor drinksB.which means visitors must leave their bottles at receptionC.which provides water only for the centre's volunteersD.which reduces the need for single-use bottlesÔ (4):A.physicalB.seasonalC.environmentalD.personalÔ (5):A.onB.aboutC.atD.forÔ (6):A.unlessB.even thoughC.so thatD.as if",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. greener visits to the sports centre please help us use water and electricity responsibly. after using an exercise room, remember to (1) [blank 1] the lights if nobody remains inside. visitors who want a bottle designed for repeated use should bring a (2) [blank 2] water bottle. drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. we refill a large drinking-water jug each morning, (3) [blank 3] . please take only the water you need and leave the area clean for the next person. our volunteers are preparing signs to raise (4) [blank 4] awareness. the signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. to prepare (5) [blank 5] next month's green day, the centre will also display leaflets about resource-saving habits. report leaking taps to reception (6) [blank 6] they can be repaired. a small problem should not become a daily waste of clean water.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.look upb.carry outc.turn ond.turn offô (2):a.contaminatedb.single-usec.recyclabled.reusableô (3):a.which shows how much water each visitor drinksb.which means visitors must leave their bottles at receptionc.which provides water only for the centre's volunteersd.which reduces the need for single-use bottlesô (4):a.physicalb.seasonalc.environmentald.personalô (5):a.onb.aboutc.atd.forô (6):a.unlessb.even thoughc.so thatd.as if",
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. greener visits to the sports centre please help us use water and electricity responsibly. after using an exercise room, remember to (1) {#1} the lights if nobody remains inside. visitors who want a bottle designed for repeated use should bring a (2) {#2} water bottle. drinking water is available free of charge beside reception, so there is no need to buy bottled water during every visit. we refill a large drinking-water jug each morning, (3) {#3}. please take only the water you need and leave the area clean for the next person. our volunteers are preparing signs to raise (4) {#4} awareness. the signs will explain simple actions, including switching off unnecessary lights and reporting water leaks. to prepare (5) {#5} next month's green day, the centre will also display leaflets about resource-saving habits. report leaking taps to reception (6) {#6} they can be repaired. a small problem should not become a daily waste of clean water.",
+      "letter": "",
+      "answer": "turn off",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "turn off",
+          "exact_text": "turn off",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "reusable",
+          "exact_text": "reusable",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "which reduces the need for single-use bottles",
+          "exact_text": "which reduces the need for single-use bottles",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "environmental",
+          "exact_text": "environmental",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "so that",
+          "exact_text": "so that",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2024469-2",
+      "questionId": "question-2024469-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. HOUSING ADVICE FOR NEW RESIDENTS The Lakeside council has opened a housing advice desk for people moving into the district. Advisers can help families find (7) [Blank 7] homes and compare rent with other living costs. Since the district expanded, two apartment buildings (8) [Blank 8] beside the railway station. A reliable bus (9) [Blank 9] connects the station with the hospital and the industrial area. The farther a home is from someone's workplace, (10) [Blank 10] the daily journey may take. Before signing a rental agreement, check travel times during periods of heavy traffic. Road (11) [Blank 11] can make a short journey surprisingly slow. The desk provides useful information. (12) [Blank 12] , it cannot promise that a suitable flat will be available immediately. Please bring details of your budget and preferred location.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.affordabilityB.affordC.affordableD.affordablyÔ (8):A.are buildingB.had builtC.have been builtD.builtÔ (9):A.servedB.serviceC.serveD.servingÔ (10):A.as longB.the longerC.longestD.long and longÔ (11):A.connectionB.destinationC.directionD.congestionÔ (12):A.ThereforeB.HoweverC.For exampleD.Similarly",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (7) [blank 7] homes and compare rent with other living costs. since the district expanded, two apartment buildings (8) [blank 8] beside the railway station. a reliable bus (9) [blank 9] connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (10) [blank 10] the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (11) [blank 11] can make a short journey surprisingly slow. the desk provides useful information. (12) [blank 12] , it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.affordabilityb.affordc.affordabled.affordablyô (8):a.are buildingb.had builtc.have been builtd.builtô (9):a.servedb.servicec.served.servingô (10):a.as longb.the longerc.longestd.long and longô (11):a.connectionb.destinationc.directiond.congestionô (12):a.thereforeb.howeverc.for exampled.similarly",
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (7) {#1} homes and compare rent with other living costs. since the district expanded, two apartment buildings (8) {#2} beside the railway station. a reliable bus (9) {#3} connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (10) {#4} the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (11) {#5} can make a short journey surprisingly slow. the desk provides useful information. (12) {#6}, it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.",
+      "letter": "",
+      "answer": "affordable",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "affordable",
+          "exact_text": "affordable",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "have been built",
+          "exact_text": "have been built",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "service",
+          "exact_text": "service",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "the longer",
+          "exact_text": "the longer",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "congestion",
+          "exact_text": "congestion",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
     }
   ]
 }
