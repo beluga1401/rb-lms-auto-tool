@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Bùi Thiên Ân",
   "last_login_user": "",
-  "updated_at": "2026-12-11 18:59:20",
+  "updated_at": "2026-12-11 18:59:22",
   "total_records": 17,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "750076",
       "attempt_id": "1926373",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1926373&cmid=750076",
-      "recorded_at": "2026-12-11 18:59:20"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "1 phút 7 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1926373&cmid=750076",
+      "recorded_at": "2026-12-11 18:59:22"
     },
     {
       "record_key": "bùi thiên ân|gr12ex54moet|att_1926365",
