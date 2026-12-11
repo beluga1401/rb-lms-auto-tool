@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex60moet.json",
     "score": "100.00 trên 100.00",
     "score_pct": 100,
-    "question_count": 13,
-    "updated_at": "2026-12-10 20:23:10"
+    "question_count": 15,
+    "updated_at": "2026-12-11 19:05:39"
   },
   "answers": [
     {
@@ -438,6 +438,120 @@
       "questionNumber": 2,
       "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. SATURDAY LIBRARY ASSISTANTS WANTED Riverside Library (7) [Blank 7] two students to help on Saturdays from 9 a.m. to 1 p.m. Assistants will arrange returned books, help visitors find materials and prepare activity tables. Applicants should have good communication skills and qualifications relevant (8) [Blank 8] customer service. However, a formal library qualification is not necessary. Many assistants describe this as a (9) [Blank 9] job because they can see how their help benefits local readers. (10) [Blank 10] previous work experience is helpful, it is not required. New assistants receive guidance from experienced staff. To apply (11) [Blank 11] a position, email a short application letter explaining your interest and Saturday availability. Successful applicants attend two training sessions. (12) [Blank 12] take place before their first working shift and introduce the library's procedures.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.employmentB.employsC.employingD.employeeÔ (8):A.byB.toC.withD.onÔ (9):A.rewardedB.rewardsC.rewardingD.rewardÔ (10):A.Because ofB.DespiteC.In spite ofD.AlthoughÔ (11):A.withB.onC.forD.atÔ (12):A.These sessionsB.These customersC.These dutiesD.These vacancies",
       "questionKey": "part 1 — language in functional texts questions 7–12 read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. saturday library assistants wanted riverside library (7) [blank 7] two students to help on saturdays from 9 a.m. to 1 p.m. assistants will arrange returned books, help visitors find materials and prepare activity tables. applicants should have good communication skills and qualifications relevant (8) [blank 8] customer service. however, a formal library qualification is not necessary. many assistants describe this as a (9) [blank 9] job because they can see how their help benefits local readers. (10) [blank 10] previous work experience is helpful, it is not required. new assistants receive guidance from experienced staff. to apply (11) [blank 11] a position, email a short application letter explaining your interest and saturday availability. successful applicants attend two training sessions. (12) [blank 12] take place before their first working shift and introduce the library's procedures.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.employmentb.employsc.employingd.employeeô (8):a.byb.toc.withd.onô (9):a.rewardedb.rewardsc.rewardingd.rewardô (10):a.because ofb.despitec.in spite ofd.althoughô (11):a.withb.onc.ford.atô (12):a.these sessionsb.these customersc.these dutiesd.these vacancies",
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. saturday library assistants wanted riverside library (7) {#1} two students to help on saturdays from 9 a.m. to 1 p.m. assistants will arrange returned books, help visitors find materials and prepare activity tables. applicants should have good communication skills and qualifications relevant (8) {#2} customer service. however, a formal library qualification is not necessary. many assistants describe this as a (9) {#3} job because they can see how their help benefits local readers. (10) {#4} previous work experience is helpful, it is not required. new assistants receive guidance from experienced staff. to apply (11) {#5} a position, email a short application letter explaining your interest and saturday availability. successful applicants attend two training sessions. (12) {#6} take place before their first working shift and introduce the library's procedures.",
+      "letter": "",
+      "answer": "employs",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "employs",
+          "exact_text": "employs",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "to",
+          "exact_text": "to",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "rewarding",
+          "exact_text": "rewarding",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "Although",
+          "exact_text": "Although",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "for",
+          "exact_text": "for",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "These sessions",
+          "exact_text": "These sessions",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2042856-1",
+      "questionId": "question-2042856-1",
+      "questionNumber": 1,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. NEIGHBOURHOOD DEVELOPMENT UPDATE The Eastbank information office has published an updated guide to local services. It explains where new facilities are located and includes details of (1) [Blank 1] housing for households with limited incomes. The guide also describes recent changes. Since 2019, the authorities (2) [Blank 2] several roads, and new bus stops now serve the eastern streets. Local (3) [Blank 3] can collect a free copy at the information office. The more people move here, (4) [Blank 4] the demand for transport becomes. Extra buses therefore operate during (5) [Blank 5] hour. (6) [Blank 6] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. Please check the travel information before setting out.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.affordB.affordablyC.affordabilityD.affordableÔ (2):A.are expandingB.expandC.had expandedD.have expandedÔ (3):A.residenceB.residentsC.residingD.residentialÔ (4):A.as highB.the higherC.the highestD.higher and higherÔ (5):A.speedB.rushC.busyD.crowdedÔ (6):A.For exampleB.SimilarlyC.HoweverD.Therefore",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (1) [blank 1] housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (2) [blank 2] several roads, and new bus stops now serve the eastern streets. local (3) [blank 3] can collect a free copy at the information office. the more people move here, (4) [blank 4] the demand for transport becomes. extra buses therefore operate during (5) [blank 5] hour. (6) [blank 6] , the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.affordb.affordablyc.affordabilityd.affordableô (2):a.are expandingb.expandc.had expandedd.have expandedô (3):a.residenceb.residentsc.residingd.residentialô (4):a.as highb.the higherc.the highestd.higher and higherô (5):a.speedb.rushc.busyd.crowdedô (6):a.for exampleb.similarlyc.howeverd.therefore",
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following announcement and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. neighbourhood development update the eastbank information office has published an updated guide to local services. it explains where new facilities are located and includes details of (1) {#1} housing for households with limited incomes. the guide also describes recent changes. since 2019, the authorities (2) {#2} several roads, and new bus stops now serve the eastern streets. local (3) {#3} can collect a free copy at the information office. the more people move here, (4) {#4} the demand for transport becomes. extra buses therefore operate during (5) {#5} hour. (6) {#6}, the guide warns that some journeys still take longer because building work temporarily closes part of the main road. please check the travel information before setting out.",
+      "letter": "",
+      "answer": "affordable",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "affordable",
+          "exact_text": "affordable",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "have expanded",
+          "exact_text": "have expanded",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "residents",
+          "exact_text": "residents",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "the higher",
+          "exact_text": "the higher",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "rush",
+          "exact_text": "rush",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2042856-2",
+      "questionId": "question-2042856-2",
+      "questionNumber": 2,
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. SATURDAY LIBRARY ASSISTANTS WANTED Riverside Library (7) [Blank 7] two students to help on Saturdays from 9 a.m. to 1 p.m. Assistants will arrange returned books, help visitors find materials and prepare activity tables. Applicants should have good communication skills and qualifications relevant (8) [Blank 8] customer service. However, a formal library qualification is not necessary. Many assistants describe this as a (9) [Blank 9] job because they can see how their help benefits local readers. (10) [Blank 10] previous work experience is helpful, it is not required. New assistants receive guidance from experienced staff. To apply (11) [Blank 11] a position, email a short application letter explaining your interest and Saturday availability. Successful applicants attend two training sessions. (12) [Blank 12] take place before their first working shift and introduce the library's procedures.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.employsB.employeeC.employmentD.employingÔ (8):A.onB.withC.byD.toÔ (9):A.rewardedB.rewardingC.rewardD.rewardsÔ (10):A.AlthoughB.In spite ofC.Because ofD.DespiteÔ (11):A.onB.withC.forD.atÔ (12):A.These customersB.These dutiesC.These sessionsD.These vacancies",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. saturday library assistants wanted riverside library (7) [blank 7] two students to help on saturdays from 9 a.m. to 1 p.m. assistants will arrange returned books, help visitors find materials and prepare activity tables. applicants should have good communication skills and qualifications relevant (8) [blank 8] customer service. however, a formal library qualification is not necessary. many assistants describe this as a (9) [blank 9] job because they can see how their help benefits local readers. (10) [blank 10] previous work experience is helpful, it is not required. new assistants receive guidance from experienced staff. to apply (11) [blank 11] a position, email a short application letter explaining your interest and saturday availability. successful applicants attend two training sessions. (12) [blank 12] take place before their first working shift and introduce the library's procedures.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.employsb.employeec.employmentd.employingô (8):a.onb.withc.byd.toô (9):a.rewardedb.rewardingc.rewardd.rewardsô (10):a.althoughb.in spite ofc.because ofd.despiteô (11):a.onb.withc.ford.atô (12):a.these customersb.these dutiesc.these sessionsd.these vacancies",
       "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following vacancy notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. saturday library assistants wanted riverside library (7) {#1} two students to help on saturdays from 9 a.m. to 1 p.m. assistants will arrange returned books, help visitors find materials and prepare activity tables. applicants should have good communication skills and qualifications relevant (8) {#2} customer service. however, a formal library qualification is not necessary. many assistants describe this as a (9) {#3} job because they can see how their help benefits local readers. (10) {#4} previous work experience is helpful, it is not required. new assistants receive guidance from experienced staff. to apply (11) {#5} a position, email a short application letter explaining your interest and saturday availability. successful applicants attend two training sessions. (12) {#6} take place before their first working shift and introduce the library's procedures.",
       "letter": "",
       "answer": "employs",
