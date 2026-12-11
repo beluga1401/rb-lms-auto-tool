@@ -1,29 +1,29 @@
 {
   "metadata": {
     "account_name": "Student_Mobile",
-    "class_name": "Khối 12",
-    "raw_class_name": "Khối 12",
+    "class_name": "Khối 12 (LGK LC-Lớp 12XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 12XH (2026-2027)",
     "class_key": "khoi_12",
     "grade_num": "12",
     "unit_name": "SESSION 5 - EXERCISES 49-63",
     "unit_key": "session_5_exercises_49_63",
     "quiz_title": "GR12EX62MOET",
     "quiz_key": "gr12ex62moet",
-    "cmid": "752926",
-    "course_id": "11364",
+    "cmid": "752966",
+    "course_id": "4775",
     "repo_path": "cloud_configs\/khoi_12\/session_5_exercises_49_63\/gr12ex62moet.json",
-    "score": "1.00",
-    "score_pct": 0,
+    "score": "100.00 trên 100.00",
+    "score_pct": 100,
     "question_count": 8,
-    "updated_at": "2026-12-10 20:14:44"
+    "updated_at": "2026-12-11 19:08:07"
   },
   "answers": [
     {
-      "id": "question-2029259-1",
-      "questionId": "question-2029259-1",
+      "id": "question-2042869-1",
+      "questionId": "question-2042869-1",
       "questionNumber": 1,
-      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. HOUSING ADVICE FOR NEW RESIDENTS The Lakeside council has opened a housing advice desk for people moving into the district. Advisers can help families find (1) [Blank 1] homes and compare rent with other living costs. Since the district expanded, two apartment buildings (2) [Blank 2] beside the railway station. A reliable bus (3) [Blank 3] connects the station with the hospital and the industrial area. The farther a home is from someone's workplace, (4) [Blank 4] the daily journey may take. Before signing a rental agreement, check travel times during periods of heavy traffic. Road (5) [Blank 5] can make a short journey surprisingly slow. The desk provides useful information. (6) [Blank 6] , it cannot promise that a suitable flat will be available immediately. Please bring details of your budget and preferred location.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.affordabilityB.affordC.affordableD.affordablyÔ (2):A.have been builtB.had builtC.builtD.are buildingÔ (3):A.serveB.servingC.serviceD.servedÔ (4):A.as longB.long and longC.the longerD.longestÔ (5):A.congestionB.destinationC.directionD.connectionÔ (6):A.ThereforeB.For exampleC.HoweverD.Similarly",
-      "questionKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (1) [blank 1] homes and compare rent with other living costs. since the district expanded, two apartment buildings (2) [blank 2] beside the railway station. a reliable bus (3) [blank 3] connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (4) [blank 4] the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (5) [blank 5] can make a short journey surprisingly slow. the desk provides useful information. (6) [blank 6] , it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.affordabilityb.affordc.affordabled.affordablyô (2):a.have been builtb.had builtc.builtd.are buildingô (3):a.serveb.servingc.serviced.servedô (4):a.as longb.long and longc.the longerd.longestô (5):a.congestionb.destinationc.directiond.connectionô (6):a.thereforeb.for examplec.howeverd.similarly",
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. HOUSING ADVICE FOR NEW RESIDENTS The Lakeside council has opened a housing advice desk for people moving into the district. Advisers can help families find (1) [Blank 1] homes and compare rent with other living costs. Since the district expanded, two apartment buildings (2) [Blank 2] beside the railway station. A reliable bus (3) [Blank 3] connects the station with the hospital and the industrial area. The farther a home is from someone's workplace, (4) [Blank 4] the daily journey may take. Before signing a rental agreement, check travel times during periods of heavy traffic. Road (5) [Blank 5] can make a short journey surprisingly slow. The desk provides useful information. (6) [Blank 6] , it cannot promise that a suitable flat will be available immediately. Please bring details of your budget and preferred location.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.affordablyB.affordabilityC.affordableD.affordÔ (2):A.have been builtB.had builtC.builtD.are buildingÔ (3):A.serviceB.servingC.servedD.serveÔ (4):A.long and longB.as longC.the longerD.longestÔ (5):A.connectionB.directionC.congestionD.destinationÔ (6):A.For exampleB.ThereforeC.SimilarlyD.However",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (1) [blank 1] homes and compare rent with other living costs. since the district expanded, two apartment buildings (2) [blank 2] beside the railway station. a reliable bus (3) [blank 3] connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (4) [blank 4] the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (5) [blank 5] can make a short journey surprisingly slow. the desk provides useful information. (6) [blank 6] , it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.affordablyb.affordabilityc.affordabled.affordô (2):a.have been builtb.had builtc.builtd.are buildingô (3):a.serviceb.servingc.servedd.serveô (4):a.long and longb.as longc.the longerd.longestô (5):a.connectionb.directionc.congestiond.destinationô (6):a.for exampleb.thereforec.similarlyd.however",
       "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following notice and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. housing advice for new residents the lakeside council has opened a housing advice desk for people moving into the district. advisers can help families find (1) {#1} homes and compare rent with other living costs. since the district expanded, two apartment buildings (2) {#2} beside the railway station. a reliable bus (3) {#3} connects the station with the hospital and the industrial area. the farther a home is from someone's workplace, (4) {#4} the daily journey may take. before signing a rental agreement, check travel times during periods of heavy traffic. road (5) {#5} can make a short journey surprisingly slow. the desk provides useful information. (6) {#6}, it cannot promise that a suitable flat will be available immediately. please bring details of your budget and preferred location.",
       "letter": "",
       "answer": "affordable",
@@ -72,14 +72,15 @@
           "stem": "Answer 6 Câu hỏi 1",
           "cleanStem": "answer 6 câu hỏi 1"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-2",
-      "questionId": "question-2029259-2",
+      "id": "question-2042869-2",
+      "questionId": "question-2042869-2",
       "questionNumber": 2,
-      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. ONLINE SHOP ASSISTANTS WANTED Bright Art Supplies is recruiting three part-time assistants for an eight-week project. Applicants with experience of checking orders or arranging products should explain how that experience is (7) [Blank 7] to the advertised duties. Send your application (8) [Blank 8] email by 12 September. Successful applicants will be (9) [Blank 9] to check order details, prepare packages and record completed orders. Accuracy matters (10) [Blank 10] an incorrect product code can result in the wrong item being sent to a customer. Each completed order is entered on a record showing its number, contents and delivery address. (11) [Blank 11] help staff check what has been prepared before packages leave the shop. Assistants receive an hourly wage. They may also receive a bonus based (12) [Blank 12] the accuracy of their completed orders. The manager explains the targets before the project begins.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.availableB.reliableC.flexibleD.relevantÔ (8):A.atB.byC.onD.withÔ (9):A.employeeB.employerC.employedD.employmentÔ (10):A.despiteB.because ofC.becauseD.duringÔ (11):A.These applicantsB.These trainersC.These shiftsD.These recordsÔ (12):A.withB.onC.forD.at",
-      "questionKey": "part 1 — language in functional texts questions 7–12 read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. online shop assistants wanted bright art supplies is recruiting three part-time assistants for an eight-week project. applicants with experience of checking orders or arranging products should explain how that experience is (7) [blank 7] to the advertised duties. send your application (8) [blank 8] email by 12 september. successful applicants will be (9) [blank 9] to check order details, prepare packages and record completed orders. accuracy matters (10) [blank 10] an incorrect product code can result in the wrong item being sent to a customer. each completed order is entered on a record showing its number, contents and delivery address. (11) [blank 11] help staff check what has been prepared before packages leave the shop. assistants receive an hourly wage. they may also receive a bonus based (12) [blank 12] the accuracy of their completed orders. the manager explains the targets before the project begins.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.availableb.reliablec.flexibled.relevantô (8):a.atb.byc.ond.withô (9):a.employeeb.employerc.employedd.employmentô (10):a.despiteb.because ofc.becaused.duringô (11):a.these applicantsb.these trainersc.these shiftsd.these recordsô (12):a.withb.onc.ford.at",
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. ONLINE SHOP ASSISTANTS WANTED Bright Art Supplies is recruiting three part-time assistants for an eight-week project. Applicants with experience of checking orders or arranging products should explain how that experience is (7) [Blank 7] to the advertised duties. Send your application (8) [Blank 8] email by 12 September. Successful applicants will be (9) [Blank 9] to check order details, prepare packages and record completed orders. Accuracy matters (10) [Blank 10] an incorrect product code can result in the wrong item being sent to a customer. Each completed order is entered on a record showing its number, contents and delivery address. (11) [Blank 11] help staff check what has been prepared before packages leave the shop. Assistants receive an hourly wage. They may also receive a bonus based (12) [Blank 12] the accuracy of their completed orders. The manager explains the targets before the project begins.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.availableB.reliableC.flexibleD.relevantÔ (8):A.withB.atC.byD.onÔ (9):A.employeeB.employedC.employmentD.employerÔ (10):A.becauseB.duringC.despiteD.because ofÔ (11):A.These recordsB.These shiftsC.These trainersD.These applicantsÔ (12):A.withB.atC.onD.for",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. online shop assistants wanted bright art supplies is recruiting three part-time assistants for an eight-week project. applicants with experience of checking orders or arranging products should explain how that experience is (7) [blank 7] to the advertised duties. send your application (8) [blank 8] email by 12 september. successful applicants will be (9) [blank 9] to check order details, prepare packages and record completed orders. accuracy matters (10) [blank 10] an incorrect product code can result in the wrong item being sent to a customer. each completed order is entered on a record showing its number, contents and delivery address. (11) [blank 11] help staff check what has been prepared before packages leave the shop. assistants receive an hourly wage. they may also receive a bonus based (12) [blank 12] the accuracy of their completed orders. the manager explains the targets before the project begins.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.availableb.reliablec.flexibled.relevantô (8):a.withb.atc.byd.onô (9):a.employeeb.employedc.employmentd.employerô (10):a.becauseb.duringc.despited.because ofô (11):a.these recordsb.these shiftsc.these trainersd.these applicantsô (12):a.withb.atc.ond.for",
       "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following recruitment notice and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. online shop assistants wanted bright art supplies is recruiting three part-time assistants for an eight-week project. applicants with experience of checking orders or arranging products should explain how that experience is (7) {#1} to the advertised duties. send your application (8) {#2} email by 12 september. successful applicants will be (9) {#3} to check order details, prepare packages and record completed orders. accuracy matters (10) {#4} an incorrect product code can result in the wrong item being sent to a customer. each completed order is entered on a record showing its number, contents and delivery address. (11) {#5} help staff check what has been prepared before packages leave the shop. assistants receive an hourly wage. they may also receive a bonus based (12) {#6} the accuracy of their completed orders. the manager explains the targets before the project begins.",
       "letter": "",
       "answer": "relevant",
@@ -128,11 +129,12 @@
           "stem": "Answer 6 Câu hỏi 2",
           "cleanStem": "answer 6 câu hỏi 2"
         }
-      ]
+      ],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-3",
-      "questionId": "question-2029259-3",
+      "id": "question-2042869-3",
+      "questionId": "question-2042869-3",
       "questionNumber": 3,
       "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and mark the letter A, B, C, or D to indicate the option that best fits each numbered blank from 13 to 17. A part-time job can help students gain useful experience, but they need to check its conditions carefully. Before applying, compare the advertised hours with your school timetable. You need to report any timetable change that affects your agreed working hours. (13) ______, tell the manager before your next shift. Training is another important consideration. During an introductory session, the manager explains the main tasks, (14) ______. This helps you understand what to do instead of relying on guesses. Working arrangements should also be clear. To prevent misunderstandings, ask the manager to write down the agreed hours (15) ______. Keep this information somewhere you can easily find it. Suppose a shop needs an assistant every Tuesday from 4 p.m., but your Tuesday classes finish at 4.30 p.m. The advertisement states that the starting time cannot be changed. Although the duties sound interesting, (16) ______. Once you know that a job's conditions are compatible with your timetable, consider its duties, training and benefits. (17) ______. Enthusiasm matters, but it should be supported by a realistic understanding of the vacancy. Question 13.A. If a change affects your agreed working hoursB. Unless a change affects your agreed working hoursC. So that a change affects your agreed working hoursD. Even though a change never affects your agreed working hours Write A, B, C or D: [Blank 1] Question 14.A. and you practising them before working aloneB. and practising them before working aloneC. and to practise them before working aloneD. and you should practise them before working alone Write A, B, C or D: [Blank 2] Question 15.A. unless both of you need to check them laterB. although nobody will ever need a recordC. because neither of you wants to record themD. so that both of you have a clear record Write A, B, C or D: [Blank 3] Question 16.A. your interest means the manager must change the starting timeB. your classes allow you to begin work at the advertised timeC. the schedule prevents you from meeting this job's requirementsD. the training removes the need to attend the complete shift Write A, B, C or D: [Blank 4] Question 17.A. The highest-paying vacancy is therefore suitable for every student.B. A familiar job title therefore removes the need to read its conditions.C. An enthusiastic applicant should therefore accept any available schedule.D. A suitable choice therefore depends on both the work and its conditions. Write A, B, C or D: [Blank 5]",
       "questionKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. a part-time job can help students gain useful experience, but they need to check its conditions carefully. before applying, compare the advertised hours with your school timetable. you need to report any timetable change that affects your agreed working hours. (13) ______, tell the manager before your next shift. training is another important consideration. during an introductory session, the manager explains the main tasks, (14) ______. this helps you understand what to do instead of relying on guesses. working arrangements should also be clear. to prevent misunderstandings, ask the manager to write down the agreed hours (15) ______. keep this information somewhere you can easily find it. suppose a shop needs an assistant every tuesday from 4 p.m., but your tuesday classes finish at 4.30 p.m. the advertisement states that the starting time cannot be changed. although the duties sound interesting, (16) ______. once you know that a job's conditions are compatible with your timetable, consider its duties, training and benefits. (17) ______. enthusiasm matters, but it should be supported by a realistic understanding of the vacancy. question 13.a. if a change affects your agreed working hoursb. unless a change affects your agreed working hoursc. so that a change affects your agreed working hoursd. even though a change never affects your agreed working hours write a, b, c or d: [blank 1] question 14.a. and you practising them before working aloneb. and practising them before working alonec. and to practise them before working aloned. and you should practise them before working alone write a, b, c or d: [blank 2] question 15.a. unless both of you need to check them laterb. although nobody will ever need a recordc. because neither of you wants to record themd. so that both of you have a clear record write a, b, c or d: [blank 3] question 16.a. your interest means the manager must change the starting timeb. your classes allow you to begin work at the advertised timec. the schedule prevents you from meeting this job's requirementsd. the training removes the need to attend the complete shift write a, b, c or d: [blank 4] question 17.a. the highest-paying vacancy is therefore suitable for every student.b. a familiar job title therefore removes the need to read its conditions.c. an enthusiastic applicant should therefore accept any available schedule.d. a suitable choice therefore depends on both the work and its conditions. write a, b, c or d: [blank 5]",
@@ -162,30 +164,13 @@
           "value": "d"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-7",
-      "questionId": "question-2029259-7",
+      "id": "question-2042869-8",
+      "questionId": "question-2042869-8",
       "questionNumber": 4,
-      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question a. Lan: That should help people whose working hours prevent them from attending daytime classes.b. Minh: Yes. It now offers evening courses for workers who want to apply for more skilled jobs.c. Lan: Have you heard about the changes at the training centre near the new industrial area?A. a – c – bB. c – b – aC. b – c – aD. c – a – b Write A, B, C, or D - {#1}",
-      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. lan: that should help people whose working hours prevent them from attending daytime classes.b. minh: yes. it now offers evening courses for workers who want to apply for more skilled jobs.c. lan: have you heard about the changes at the training centre near the new industrial area?a. a – c – bb. c – b – ac. b – c – ad. c – a – b write a, b, c, or d - {#1}",
-      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. lan: that should help people whose working hours prevent them from attending daytime classes.b. minh: yes. it now offers evening courses for workers who want to apply for more skilled jobs.c. lan: have you heard about the changes at the training centre near the new industrial area?a. a – c – bb. c – b – ac. b – c – ad. c – a – b write a, b, c, or d - {#1}",
-      "letter": "",
-      "answer": "b",
-      "options": [],
-      "inputs": [
-        {
-          "index": 0,
-          "value": "b"
-        }
-      ],
-      "selects": []
-    },
-    {
-      "id": "question-2029259-8",
-      "questionId": "question-2029259-8",
-      "questionNumber": 5,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question Dear Sir or Madam,a. Both skills would help me support your summer activities, and I am available throughout the advertised period.b. For this position, I have attached the CV requested in your advertisement.c. That activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. I am writing to apply for the summer activity assistant position at your community play centre.e. Along with my school details, it describes my experience of preparing game tables and helping children at a school event.Thank you for considering my application.Yours faithfully,An NguyenA. d – e – b – c – aB. b – d – e – a – cC. d – b – e – c – aD. d – b – c – e – a Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question dear sir or madam,a. both skills would help me support your summer activities, and i am available throughout the advertised period.b. for this position, i have attached the cv requested in your advertisement.c. that activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. i am writing to apply for the summer activity assistant position at your community play centre.e. along with my school details, it describes my experience of preparing game tables and helping children at a school event.thank you for considering my application.yours faithfully,an nguyena. d – e – b – c – ab. b – d – e – a – cc. d – b – e – c – ad. d – b – c – e – a write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question dear sir or madam,a. both skills would help me support your summer activities, and i am available throughout the advertised period.b. for this position, i have attached the cv requested in your advertisement.c. that activity helped me develop two useful skills: organising materials accurately and explaining instructions clearly.d. i am writing to apply for the summer activity assistant position at your community play centre.e. along with my school details, it describes my experience of preparing game tables and helping children at a school event.thank you for considering my application.yours faithfully,an nguyena. d – e – b – c – ab. b – d – e – a – cc. d – b – e – c – ad. d – b – c – e – a write a, b, c, or d - {#1}",
@@ -198,12 +183,13 @@
           "value": "c"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-4",
-      "questionId": "question-2029259-4",
-      "questionNumber": 6,
+      "id": "question-2042869-4",
+      "questionId": "question-2042869-4",
+      "questionNumber": 5,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question a. These two difficulties should therefore be addressed before the next housing phase begins.b. Our project group visited a recently developed urban area to examine how residents use its facilities.c. However, those facilities were difficult to reach from the outer streets, where pavements ended and bus stops were far apart.d. We found a school and a health centre near the main square, both serving the new apartment buildings.A. b – c – d – aB. b – d – c – aC. d – b – a – cD. b – d – a – c Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. these two difficulties should therefore be addressed before the next housing phase begins.b. our project group visited a recently developed urban area to examine how residents use its facilities.c. however, those facilities were difficult to reach from the outer streets, where pavements ended and bus stops were far apart.d. we found a school and a health centre near the main square, both serving the new apartment buildings.a. b – c – d – ab. b – d – c – ac. d – b – a – cd. b – d – a – c write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. these two difficulties should therefore be addressed before the next housing phase begins.b. our project group visited a recently developed urban area to examine how residents use its facilities.c. however, those facilities were difficult to reach from the outer streets, where pavements ended and bus stops were far apart.d. we found a school and a health centre near the main square, both serving the new apartment buildings.a. b – c – d – ab. b – d – c – ac. d – b – a – cd. b – d – a – c write a, b, c, or d - {#1}",
@@ -216,11 +202,31 @@
           "value": "b"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-5",
-      "questionId": "question-2029259-5",
+      "id": "question-2042869-7",
+      "questionId": "question-2042869-7",
+      "questionNumber": 6,
+      "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question a. Lan: That should help people whose working hours prevent them from attending daytime classes.b. Minh: Yes. It now offers evening courses for workers who want to apply for more skilled jobs.c. Lan: Have you heard about the changes at the training centre near the new industrial area?A. a – c – bB. c – b – aC. b – c – aD. c – a – b Write A, B, C, or D - {#1}",
+      "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. lan: that should help people whose working hours prevent them from attending daytime classes.b. minh: yes. it now offers evening courses for workers who want to apply for more skilled jobs.c. lan: have you heard about the changes at the training centre near the new industrial area?a. a – c – bb. c – b – ac. b – c – ad. c – a – b write a, b, c, or d - {#1}",
+      "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. lan: that should help people whose working hours prevent them from attending daytime classes.b. minh: yes. it now offers evening courses for workers who want to apply for more skilled jobs.c. lan: have you heard about the changes at the training centre near the new industrial area?a. a – c – bb. c – b – ac. b – c – ad. c – a – b write a, b, c, or d - {#1}",
+      "letter": "",
+      "answer": "b",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "id": "question-2042869-5",
+      "questionId": "question-2042869-5",
       "questionNumber": 7,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question a. During the next ten years, the share then increased from 65 to 68 per cent.b. The graph shows the urban population share in Glenford between 2005 and 2025.c. This final percentage was only three points above the 2015 figure, confirming the slower growth.d. From 2005 to 2015, the share climbed from 55 to 65 per cent.e. Overall, the share rose throughout the period, but growth slowed in the later decade. The two ten-year changes described below explain this slowdown.A. e – b – a – c – dB. b – e – a – d – cC. b – e – d – a – cD. b – d – e – a – c Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. during the next ten years, the share then increased from 65 to 68 per cent.b. the graph shows the urban population share in glenford between 2005 and 2025.c. this final percentage was only three points above the 2015 figure, confirming the slower growth.d. from 2005 to 2015, the share climbed from 55 to 65 per cent.e. overall, the share rose throughout the period, but growth slowed in the later decade. the two ten-year changes described below explain this slowdown.a. e – b – a – c – db. b – e – a – d – cc. b – e – d – a – cd. b – d – e – a – c write a, b, c, or d - {#1}",
@@ -234,11 +240,12 @@
           "value": "c"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     },
     {
-      "id": "question-2029259-6",
-      "questionId": "question-2029259-6",
+      "id": "question-2042869-6",
+      "questionId": "question-2042869-6",
       "questionNumber": 8,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C or D to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. Question a. Resident: The one opposite the bus stop; it keeps flashing, so waiting passengers cannot see clearly.b. Officer: I'm sorry about that. I'll send the repair team to check that lamp this afternoon.c. Resident: Excuse me, I'd like to complain about a faulty street lamp near my building.d. Resident: Thank you. Repairing it should make the evening journey home easier for us.e. Officer: Which lamp do you mean?A. c – a – e – b – dB. e – c – a – d – bC. c – e – b – a – dD. c – e – a – b – d Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c or d to indicate the best arrangement of the sentences or utterances to make a coherent exchange or text. question a. resident: the one opposite the bus stop; it keeps flashing, so waiting passengers cannot see clearly.b. officer: i'm sorry about that. i'll send the repair team to check that lamp this afternoon.c. resident: excuse me, i'd like to complain about a faulty street lamp near my building.d. resident: thank you. repairing it should make the evening journey home easier for us.e. officer: which lamp do you mean?a. c – a – e – b – db. e – c – a – d – bc. c – e – b – a – dd. c – e – a – b – d write a, b, c, or d - {#1}",
@@ -252,7 +259,8 @@
           "value": "d"
         }
       ],
-      "selects": []
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
