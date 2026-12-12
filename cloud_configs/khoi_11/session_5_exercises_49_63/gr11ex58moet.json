@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "account_name": "Nguyễn Minh Kha",
+    "account_name": "Văn Thiên Kim",
     "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
     "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
     "class_key": "khoi_11",
@@ -12,10 +12,10 @@
     "cmid": "752938",
     "course_id": "4775",
     "repo_path": "cloud_configs/khoi_11/session_5_exercises_49_63/gr11ex58moet.json",
-    "score": "100.00 trên 100.00",
+    "score": "22.00/22.00",
     "score_pct": 100.0,
-    "question_count": 109,
-    "updated_at": "2026-12-12 23:48:14"
+    "question_count": 133,
+    "updated_at": "2026-12-12 23:54:58"
   },
   "answers": [
     {
@@ -170,9 +170,9 @@
       "verified_100": true
     },
     {
-      "id": "question-2047595-6",
-      "questionId": "question-2047595-6",
-      "questionNumber": 7,
+      "id": "question-2047598-6",
+      "questionId": "question-2047598-6",
+      "questionNumber": 6,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. Question a. Thu: That reason makes sense. How would residents enter the room after dark?b. Nam: Our group has put a shared bicycle room on the ground floor of each apartment block.c. Thu: Why did you choose the ground floor?d. Nam: So residents can take bicycles directly to the street without using the lifts.e. Nam: They could use the same digital key that opens the main building entrance.f. Thu: Good. That digital key would keep the room available to residents without needing staff there all evening.A. b – a – e – c – d – fB. c – b – d – a – f – eC. b – c – d – a – e – fD. b – c – a – e – d – f Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. thu: that reason makes sense. how would residents enter the room after dark?b. nam: our group has put a shared bicycle room on the ground floor of each apartment block.c. thu: why did you choose the ground floor?d. nam: so residents can take bicycles directly to the street without using the lifts.e. nam: they could use the same digital key that opens the main building entrance.f. thu: good. that digital key would keep the room available to residents without needing staff there all evening.a. b – a – e – c – d – fb. c – b – d – a – f – ec. b – c – d – a – e – fd. b – c – a – e – d – f write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. thu: that reason makes sense. how would residents enter the room after dark?b. nam: our group has put a shared bicycle room on the ground floor of each apartment block.c. thu: why did you choose the ground floor?d. nam: so residents can take bicycles directly to the street without using the lifts.e. nam: they could use the same digital key that opens the main building entrance.f. thu: good. that digital key would keep the room available to residents without needing staff there all evening.a. b – a – e – c – d – fb. c – b – d – a – f – ec. b – c – d – a – e – fd. b – c – a – e – d – f write a, b, c, or d - {#1}",
@@ -182,6 +182,7 @@
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 6,
           "value": "c"
         }
       ],
@@ -190,9 +191,9 @@
       "rightAnswer": ""
     },
     {
-      "id": "question-2047595-8",
-      "questionId": "question-2047595-8",
-      "questionNumber": 8,
+      "id": "question-2047598-8",
+      "questionId": "question-2047598-8",
+      "questionNumber": 5,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. Question a. The planning team will use the questions to prepare a short response before the second meeting.b. Residents are invited to examine two proposed designs for the new public square this weekend.c. Beside the display, residents can leave questions on comment cards or submit them through the district website.d. At the following meeting, the team will explain which suggestions can be included and why.e. Both designs will be displayed in the community hall from 9 a.m. to 5 p.m.A. b – c – e – a – dB. e – b – c – a – dC. b – e – a – c – dD. b – e – c – a – d Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. the planning team will use the questions to prepare a short response before the second meeting.b. residents are invited to examine two proposed designs for the new public square this weekend.c. beside the display, residents can leave questions on comment cards or submit them through the district website.d. at the following meeting, the team will explain which suggestions can be included and why.e. both designs will be displayed in the community hall from 9 a.m. to 5 p.m.a. b – c – e – a – db. e – b – c – a – dc. b – e – a – c – dd. b – e – c – a – d write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. the planning team will use the questions to prepare a short response before the second meeting.b. residents are invited to examine two proposed designs for the new public square this weekend.c. beside the display, residents can leave questions on comment cards or submit them through the district website.d. at the following meeting, the team will explain which suggestions can be included and why.e. both designs will be displayed in the community hall from 9 a.m. to 5 p.m.a. b – c – e – a – db. e – b – c – a – dc. b – e – a – c – dd. b – e – c – a – d write a, b, c, or d - {#1}",
@@ -202,6 +203,7 @@
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 5,
           "value": "d"
         }
       ],
@@ -210,9 +212,9 @@
       "rightAnswer": ""
     },
     {
-      "id": "question-2047595-4",
-      "questionId": "question-2047595-4",
-      "questionNumber": 5,
+      "id": "question-2047598-4",
+      "questionId": "question-2047598-4",
+      "questionNumber": 8,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. Question a. When that level becomes unusually low, a warning is sent to maintenance staff.b. To provide this service, each bench stores energy collected by a solar panel during daylight.c. A new riverside rest area will use solar-powered benches that allow visitors to charge small devices.d. This use also lowers the battery level, so the bench monitors how much power remains.e. The stored energy can then power the charging points after sunset.A. c – b – e – d – aB. c – e – b – d – aC. b – c – e – a – dD. c – b – d – e – a Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. when that level becomes unusually low, a warning is sent to maintenance staff.b. to provide this service, each bench stores energy collected by a solar panel during daylight.c. a new riverside rest area will use solar-powered benches that allow visitors to charge small devices.d. this use also lowers the battery level, so the bench monitors how much power remains.e. the stored energy can then power the charging points after sunset.a. c – b – e – d – ab. c – e – b – d – ac. b – c – e – a – dd. c – b – d – e – a write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. when that level becomes unusually low, a warning is sent to maintenance staff.b. to provide this service, each bench stores energy collected by a solar panel during daylight.c. a new riverside rest area will use solar-powered benches that allow visitors to charge small devices.d. this use also lowers the battery level, so the bench monitors how much power remains.e. the stored energy can then power the charging points after sunset.a. c – b – e – d – ab. c – e – b – d – ac. b – c – e – a – dd. c – b – d – e – a write a, b, c, or d - {#1}",
@@ -222,6 +224,7 @@
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 8,
           "value": "a"
         }
       ],
@@ -230,9 +233,9 @@
       "rightAnswer": ""
     },
     {
-      "id": "question-2047595-5",
-      "questionId": "question-2047595-5",
-      "questionNumber": 4,
+      "id": "question-2047598-5",
+      "questionId": "question-2047598-5",
+      "questionNumber": 7,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. Question a. To address this problem, planners could place landing points on selected rooftops rather than on busy pavements.b. With these rooftop landing points, drones could deliver urgent items without adding another van to the street.c. Delivery drones could make some city services faster, but their use also creates planning problems.d. This advantage may be especially useful in districts where road traffic is already heavy.e. A major concern is that drones need safe places to land away from crowded pedestrian areas.A. c – b – d – e – aB. e – c – a – b – dC. c – e – b – d – aD. c – e – a – b – d Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. to address this problem, planners could place landing points on selected rooftops rather than on busy pavements.b. with these rooftop landing points, drones could deliver urgent items without adding another van to the street.c. delivery drones could make some city services faster, but their use also creates planning problems.d. this advantage may be especially useful in districts where road traffic is already heavy.e. a major concern is that drones need safe places to land away from crowded pedestrian areas.a. c – b – d – e – ab. e – c – a – b – dc. c – e – b – d – ad. c – e – a – b – d write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. to address this problem, planners could place landing points on selected rooftops rather than on busy pavements.b. with these rooftop landing points, drones could deliver urgent items without adding another van to the street.c. delivery drones could make some city services faster, but their use also creates planning problems.d. this advantage may be especially useful in districts where road traffic is already heavy.e. a major concern is that drones need safe places to land away from crowded pedestrian areas.a. c – b – d – e – ab. e – c – a – b – dc. c – e – b – d – ad. c – e – a – b – d write a, b, c, or d - {#1}",
@@ -242,6 +245,7 @@
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 7,
           "value": "d"
         }
       ],
@@ -250,9 +254,9 @@
       "rightAnswer": ""
     },
     {
-      "id": "question-2047595-7",
-      "questionId": "question-2047595-7",
-      "questionNumber": 6,
+      "id": "question-2047598-7",
+      "questionId": "question-2047598-7",
+      "questionNumber": 4,
       "question": "PART 3 — TEXT AND DIALOGUE ORGANISATION Mark the letter A, B, C, or D to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. Question a. For these reasons, we hope the Youth Union will approve the idea.b. To welcome them, our Student Council would like to propose a Friendship Workshop.c. The event would include a team game, a cultural sharing activity, and a short group discussion.d. These activities would help local and visiting students communicate and get to know one another.e. A group of students from ASEAN partner schools will visit our school next month.A. e – b – c – d – aB. b – e – c – d – aC. e – b – d – c – aD. e – c – b – d – a Write A, B, C, or D - {#1}",
       "questionKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. for these reasons, we hope the youth union will approve the idea.b. to welcome them, our student council would like to propose a friendship workshop.c. the event would include a team game, a cultural sharing activity, and a short group discussion.d. these activities would help local and visiting students communicate and get to know one another.e. a group of students from asean partner schools will visit our school next month.a. e – b – c – d – ab. b – e – c – d – ac. e – b – d – c – ad. e – c – b – d – a write a, b, c, or d - {#1}",
       "legacyQKey": "part 3 — text and dialogue organisation mark the letter a, b, c, or d to indicate the best arrangement of the sentences or utterances to make a cohesive and coherent exchange or text. question a. for these reasons, we hope the youth union will approve the idea.b. to welcome them, our student council would like to propose a friendship workshop.c. the event would include a team game, a cultural sharing activity, and a short group discussion.d. these activities would help local and visiting students communicate and get to know one another.e. a group of students from asean partner schools will visit our school next month.a. e – b – c – d – ab. b – e – c – d – ac. e – b – d – c – ad. e – c – b – d – a write a, b, c, or d - {#1}",
@@ -262,6 +266,7 @@
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 4,
           "value": "a"
         }
       ],
@@ -390,8 +395,8 @@
       "dragdrops": []
     },
     {
-      "id": "question-2029565-3",
-      "questionId": "question-2029565-3",
+      "id": "question-2047595-3",
+      "questionId": "question-2047595-3",
       "questionNumber": 3,
       "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and mark the letter A, B, C, or D to indicate the option that best fits each numbered blank from 13 to 17. REGIONAL YOUTH ACTION PROGRAMME Next month, students from four partner schools will join a three-day Regional Youth Action Programme. Its purpose is to help young people learn how small community projects are planned and carried out. (13) ______. Before the programme starts, participants will receive short descriptions of two local community needs. Each student will also think about one skill or experience they can contribute. (14) ______. On the first day, mixed teams will meet local organisers and discuss possible activities. Each team session will involve (15) ______ a simple plan that can be completed during the visit. The following day, teams will carry out one short activity and then review what worked well and what could be improved. (16) ______. By the end of the programme, students should understand that effective community work depends not only on having good ideas but also on (17) ______ with others and responding to local needs. Question 13.A. Students will therefore spend all three days listening to talks at school.B. For this reason, the programme combines short training sessions with direct community work.C. The organisers have decided that participants should work separately during the visit.D. As a result, no preparation will be needed before students begin the programme. Write A, B, C or D: {#1} Question 14.A. The organisers will use these notes to remove all team activities.B. Students will not discuss these ideas again during the programme.C. This preparation will give the teams useful starting points when they first meet.D. The programme therefore expects everyone to arrive with identical experience. Write A, B, C or D: {#2} Question 15.A. prepareB. preparingC. preparedD. to preparing Write A, B, C or D: {#3} Question 16.A. This review will help students connect their practical experience with what they learned in training.B. The review will ensure that every team receives exactly the same result.C. After the activity, students will no longer need to discuss what happened.D. The organisers will use the review only to choose a winning team. Write A, B, C or D: {#4} Question 17.A. cooperatedB. cooperateC. cooperatingD. to cooperate Write A, B, C or D: {#5}",
       "questionKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. regional youth action programme next month, students from four partner schools will join a three-day regional youth action programme. its purpose is to help young people learn how small community projects are planned and carried out. (13) ______. before the programme starts, participants will receive short descriptions of two local community needs. each student will also think about one skill or experience they can contribute. (14) ______. on the first day, mixed teams will meet local organisers and discuss possible activities. each team session will involve (15) ______ a simple plan that can be completed during the visit. the following day, teams will carry out one short activity and then review what worked well and what could be improved. (16) ______. by the end of the programme, students should understand that effective community work depends not only on having good ideas but also on (17) ______ with others and responding to local needs. question 13.a. students will therefore spend all three days listening to talks at school.b. for this reason, the programme combines short training sessions with direct community work.c. the organisers have decided that participants should work separately during the visit.d. as a result, no preparation will be needed before students begin the programme. write a, b, c or d: question 14.a. the organisers will use these notes to remove all team activities.b. students will not discuss these ideas again during the programme.c. this preparation will give the teams useful starting points when they first meet.d. the programme therefore expects everyone to arrive with identical experience. write a, b, c or d: question 15.a. prepareb. preparingc. preparedd. to preparing write a, b, c or d: question 16.a. this review will help students connect their practical experience with what they learned in training.b. the review will ensure that every team receives exactly the same result.c. after the activity, students will no longer need to discuss what happened.d. the organisers will use the review only to choose a winning team. write a, b, c or d: question 17.a. cooperatedb. cooperatec. cooperatingd. to cooperate write a, b, c or d:",
@@ -625,28 +630,31 @@
     },
     {
       "answer": "b",
-      "id": "question-2047595-3",
+      "id": "question-2047598-3",
       "inputs": [
         {
           "index": 0,
+          "questionNumber": 3,
           "value": "b"
         },
         {
           "index": 1,
+          "questionNumber": 3,
           "value": "c"
         },
         {
           "index": 2,
-          "questionNumber": 14,
+          "questionNumber": 3,
           "value": "b"
         },
         {
           "index": 3,
+          "questionNumber": 3,
           "value": "a"
         },
         {
           "index": 4,
-          "questionNumber": 17,
+          "questionNumber": 3,
           "value": "c"
         }
       ],
@@ -654,7 +662,7 @@
       "letter": "",
       "options": [],
       "question": "PART 2 — PASSAGE COMPLETION Questions 13–17 Read the following passage and mark the letter A, B, C, or D to indicate the option that best fits each numbered blank from 13 to 17. REGIONAL YOUTH ACTION PROGRAMME Next month, students from four partner schools will join a three-day Regional Youth Action Programme. Its purpose is to help young people learn how small community projects are planned and carried out. (13) ______. Before the programme starts, participants will receive short descriptions of two local community needs. Each student will also think about one skill or experience they can contribute. (14) ______. On the first day, mixed teams will meet local organisers and discuss possible activities. Each team session will involve (15) ______ a simple plan that can be completed during the visit. The following day, teams will carry out one short activity and then review what worked well and what could be improved. (16) ______. By the end of the programme, students should understand that effective community work depends not only on having good ideas but also on (17) ______ with others and responding to local needs. Question 13.A. Students will therefore spend all three days listening to talks at school.B. For this reason, the programme combines short training sessions with direct community work.C. The organisers have decided that participants should work separately during the visit.D. As a result, no preparation will be needed before students begin the programme. Write A, B, C or D: {#1} Question 14.A. The organisers will use these notes to remove all team activities.B. Students will not discuss these ideas again during the programme.C. This preparation will give the teams useful starting points when they first meet.D. The programme therefore expects everyone to arrive with identical experience. Write A, B, C or D: {#2} Question 15.A. prepareB. preparingC. preparedD. to preparing Write A, B, C or D: {#3} Question 16.A. This review will help students connect their practical experience with what they learned in training.B. The review will ensure that every team receives exactly the same result.C. After the activity, students will no longer need to discuss what happened.D. The organisers will use the review only to choose a winning team. Write A, B, C or D: {#4} Question 17.A. cooperatedB. cooperateC. cooperatingD. to cooperate Write A, B, C or D: {#5}",
-      "questionId": "question-2047595-3",
+      "questionId": "question-2047598-3",
       "questionKey": "part 2 — passage completion questions 13–17 read the following passage and mark the letter a, b, c, or d to indicate the option that best fits each numbered blank from 13 to 17. regional youth action programme next month, students from four partner schools will join a three-day regional youth action programme. its purpose is to help young people learn how small community projects are planned and carried out. (13) ______. before the programme starts, participants will receive short descriptions of two local community needs. each student will also think about one skill or experience they can contribute. (14) ______. on the first day, mixed teams will meet local organisers and discuss possible activities. each team session will involve (15) ______ a simple plan that can be completed during the visit. the following day, teams will carry out one short activity and then review what worked well and what could be improved. (16) ______. by the end of the programme, students should understand that effective community work depends not only on having good ideas but also on (17) ______ with others and responding to local needs. question 13.a. students will therefore spend all three days listening to talks at school.b. for this reason, the programme combines short training sessions with direct community work.c. the organisers have decided that participants should work separately during the visit.d. as a result, no preparation will be needed before students begin the programme. write a, b, c or d: {#1} question 14.a. the organisers will use these notes to remove all team activities.b. students will not discuss these ideas again during the programme.c. this preparation will give the teams useful starting points when they first meet.d. the programme therefore expects everyone to arrive with identical experience. write a, b, c or d: {#2} question 15.a. prepareb. preparingc. preparedd. to preparing write a, b, c or d: {#3} question 16.a. this review will help students connect their practical experience with what they learned in training.b. the review will ensure that every team receives exactly the same result.c. after the activity, students will no longer need to discuss what happened.d. the organisers will use the review only to choose a winning team. write a, b, c or d: {#4} question 17.a. cooperatedb. cooperatec. cooperatingd. to cooperate write a, b, c or d: {#5}",
       "questionNumber": 3,
       "selects": [],
@@ -980,6 +988,180 @@
         {
           "index": 5,
           "value": "B. Overall"
+        }
+      ],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "D. are thinking",
+      "id": "question-2047595-1",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. a smart delivery point for a busy district a new apartment district is introducing shared parcel lockers beside its community centre. residents will be able to collect deliveries at convenient times instead of waiting at home. at present, the planners (1) {#1} of adding a second locker point after residents asked for more space. the service sounds (2) {#2} to people who are often away from home during the day. the first lockers will serve four nearby (3) {#3}. they will become part of the district's modern (4) {#4} rather than operate as a separate shop. when a parcel arrives, the resident receives a personal code. (5) {#5}, the resident can open only the correct locker. by grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) {#6}.",
+      "letter": "",
+      "options": [
+        "D. are thinking"
+      ],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. A SMART DELIVERY POINT FOR A BUSY DISTRICT A new apartment district is introducing shared parcel lockers beside its community centre. Residents will be able to collect deliveries at convenient times instead of waiting at home. At present, the planners (1) [Blank 1] of adding a second locker point after residents asked for more space. The service sounds (2) [Blank 2] to people who are often away from home during the day. The first lockers will serve four nearby (3) [Blank 3] . They will become part of the district's modern (4) [Blank 4] rather than operate as a separate shop. When a parcel arrives, the resident receives a personal code. (5) [Blank 5] , the resident can open only the correct locker. By grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) [Blank 6] .📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.thinkB.are thoughtC.thoughtD.are thinkingÔ (2):A.practiceB.practicalityC.practicalD.practicallyÔ (3):A.traffic jamsB.high-rise buildingsC.roof gardensD.private vehiclesÔ (4):A.infrastructureB.dwellerC.centreD.transportÔ (5):A.Before the deliveryB.Without the messageC.Instead of a lockerD.Using this codeÔ (6):A.efficiencyB.efficienciesC.efficientlyD.efficient",
+      "questionId": "question-2047595-1",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. a smart delivery point for a busy district a new apartment district is introducing shared parcel lockers beside its community centre. residents will be able to collect deliveries at convenient times instead of waiting at home. at present, the planners (1) of adding a second locker point after residents asked for more space. the service sounds (2) to people who are often away from home during the day. the first lockers will serve four nearby (3) . they will become part of the district's modern (4) rather than operate as a separate shop. when a parcel arrives, the resident receives a personal code. (5) , the resident can open only the correct locker. by grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) .📋bảng lựa chọn các ô trống (cloze options):ô (1):a.thinkb.are thoughtc.thoughtd.are thinkingô (2):a.practiceb.practicalityc.practicald.practicallyô (3):a.traffic jamsb.high-rise buildingsc.roof gardensd.private vehiclesô (4):a.infrastructureb.dwellerc.centred.transportô (5):a.before the deliveryb.without the messagec.instead of a lockerd.using this codeô (6):a.efficiencyb.efficienciesc.efficientlyd.efficient",
+      "questionNumber": 1,
+      "selects": [
+        {
+          "index": 0,
+          "value": "D. are thinking"
+        },
+        {
+          "index": 1,
+          "value": "C. practical"
+        },
+        {
+          "index": 2,
+          "value": "B. high-rise buildings"
+        },
+        {
+          "index": 3,
+          "value": "A. infrastructure"
+        },
+        {
+          "index": 4,
+          "value": "D. Using this code"
+        },
+        {
+          "index": 5,
+          "value": "C. efficiently"
+        }
+      ],
+      "rightAnswer": "",
+      "dragdrops": []
+    },
+    {
+      "answer": "D. Preparing",
+      "id": "question-2047595-2",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. regional youth media forum (7) {#1} a short news item in an international team is one of the activities at this year's forum. teams will choose one of several (8) {#2} affecting young people, such as access to education or youth employment. participants will then practise (9) {#3} their ideas in english before taking part in a recorded discussion. each group will choose two student (10) {#4} to speak during the discussion, while the other members help prepare examples and questions. the final discussion will be (11) {#5} on the forum website so students at partner schools can watch it. (12) {#6}, the project gives young people experience in reporting, teamwork, and communicating across cultures.",
+      "letter": "",
+      "options": [
+        "D. Preparing"
+      ],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. REGIONAL YOUTH MEDIA FORUM (7) [Blank 7] a short news item in an international team is one of the activities at this year's forum. Teams will choose one of several (8) [Blank 8] affecting young people, such as access to education or youth employment. Participants will then practise (9) [Blank 9] their ideas in English before taking part in a recorded discussion. Each group will choose two student (10) [Blank 10] to speak during the discussion, while the other members help prepare examples and questions. The final discussion will be (11) [Blank 11] on the forum website so students at partner schools can watch it. (12) [Blank 12] , the project gives young people experience in reporting, teamwork, and communicating across cultures.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.To preparingB.PrepareC.PreparedD.PreparingÔ (8):A.leadership skillsB.cultural exchangesC.contributionsD.current issuesÔ (9):A.to presentingB.presentC.presentedD.presentingÔ (10):A.relationsB.qualificationsC.representativesD.contributionsÔ (11):A.qualifiedB.live-streamedC.representedD.eye-openingÔ (12):A.For instanceB.OverallC.OtherwiseD.However",
+      "questionId": "question-2047595-2",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. regional youth media forum (7) a short news item in an international team is one of the activities at this year's forum. teams will choose one of several (8) affecting young people, such as access to education or youth employment. participants will then practise (9) their ideas in english before taking part in a recorded discussion. each group will choose two student (10) to speak during the discussion, while the other members help prepare examples and questions. the final discussion will be (11) on the forum website so students at partner schools can watch it. (12) , the project gives young people experience in reporting, teamwork, and communicating across cultures.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.to preparingb.preparec.preparedd.preparingô (8):a.leadership skillsb.cultural exchangesc.contributionsd.current issuesô (9):a.to presentingb.presentc.presentedd.presentingô (10):a.relationsb.qualificationsc.representativesd.contributionsô (11):a.qualifiedb.live-streamedc.representedd.eye-openingô (12):a.for instanceb.overallc.otherwised.however",
+      "questionNumber": 2,
+      "selects": [
+        {
+          "index": 0,
+          "value": "D. Preparing"
+        },
+        {
+          "index": 1,
+          "value": "D. current issues"
+        },
+        {
+          "index": 2,
+          "value": "D. presenting"
+        },
+        {
+          "index": 3,
+          "value": "C. representatives"
+        },
+        {
+          "index": 4,
+          "value": "B. live-streamed"
+        },
+        {
+          "index": 5,
+          "value": "B. Overall"
+        }
+      ],
+      "rightAnswer": "",
+      "dragdrops": []
+    },
+    {
+      "answer": "D. are thinking",
+      "id": "question-2047598-1",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 1–6 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. a smart delivery point for a busy district a new apartment district is introducing shared parcel lockers beside its community centre. residents will be able to collect deliveries at convenient times instead of waiting at home. at present, the planners (1) {#1} of adding a second locker point after residents asked for more space. the service sounds (2) {#2} to people who are often away from home during the day. the first lockers will serve four nearby (3) {#3}. they will become part of the district's modern (4) {#4} rather than operate as a separate shop. when a parcel arrives, the resident receives a personal code. (5) {#5}, the resident can open only the correct locker. by grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) {#6}.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 1–6 Read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. A SMART DELIVERY POINT FOR A BUSY DISTRICT A new apartment district is introducing shared parcel lockers beside its community centre. Residents will be able to collect deliveries at convenient times instead of waiting at home. At present, the planners (1) [Blank 1] of adding a second locker point after residents asked for more space. The service sounds (2) [Blank 2] to people who are often away from home during the day. The first lockers will serve four nearby (3) [Blank 3] . They will become part of the district's modern (4) [Blank 4] rather than operate as a separate shop. When a parcel arrives, the resident receives a personal code. (5) [Blank 5] , the resident can open only the correct locker. By grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) [Blank 6] .📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.are thoughtB.thinkC.thoughtD.are thinkingÔ (2):A.practiceB.practicalC.practicalityD.practicallyÔ (3):A.high-rise buildingsB.roof gardensC.traffic jamsD.private vehiclesÔ (4):A.dwellerB.transportC.infrastructureD.centreÔ (5):A.Without the messageB.Using this codeC.Before the deliveryD.Instead of a lockerÔ (6):A.efficientlyB.efficiencyC.efficienciesD.efficient",
+      "questionId": "question-2047598-1",
+      "questionKey": "part 1 — language in functional texts questions 1–6 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. a smart delivery point for a busy district a new apartment district is introducing shared parcel lockers beside its community centre. residents will be able to collect deliveries at convenient times instead of waiting at home. at present, the planners (1) [blank 1] of adding a second locker point after residents asked for more space. the service sounds (2) [blank 2] to people who are often away from home during the day. the first lockers will serve four nearby (3) [blank 3] . they will become part of the district's modern (4) [blank 4] rather than operate as a separate shop. when a parcel arrives, the resident receives a personal code. (5) [blank 5] , the resident can open only the correct locker. by grouping deliveries at one shared point, delivery vans may make fewer separate stops and operate more (6) [blank 6] .📋bảng lựa chọn các ô trống (cloze options):ô (1):a.are thoughtb.thinkc.thoughtd.are thinkingô (2):a.practiceb.practicalc.practicalityd.practicallyô (3):a.high-rise buildingsb.roof gardensc.traffic jamsd.private vehiclesô (4):a.dwellerb.transportc.infrastructured.centreô (5):a.without the messageb.using this codec.before the deliveryd.instead of a lockerô (6):a.efficientlyb.efficiencyc.efficienciesd.efficient",
+      "questionNumber": 1,
+      "selects": [
+        {
+          "index": 0,
+          "questionNumber": 1,
+          "value": "D. are thinking"
+        },
+        {
+          "index": 1,
+          "questionNumber": 1,
+          "value": "B. practical"
+        },
+        {
+          "index": 2,
+          "questionNumber": 1,
+          "value": "A. high-rise buildings"
+        },
+        {
+          "index": 3,
+          "questionNumber": 1,
+          "value": "C. infrastructure"
+        },
+        {
+          "index": 4,
+          "questionNumber": 1,
+          "value": "B. Using this code"
+        },
+        {
+          "index": 5,
+          "questionNumber": 1,
+          "value": "A. efficiently"
+        }
+      ],
+      "rightAnswer": ""
+    },
+    {
+      "answer": "B. Preparing",
+      "id": "question-2047598-2",
+      "inputs": [],
+      "legacyQKey": "part 1 — language in functional texts questions 7–12 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. regional youth media forum (7) {#1} a short news item in an international team is one of the activities at this year's forum. teams will choose one of several (8) {#2} affecting young people, such as access to education or youth employment. participants will then practise (9) {#3} their ideas in english before taking part in a recorded discussion. each group will choose two student (10) {#4} to speak during the discussion, while the other members help prepare examples and questions. the final discussion will be (11) {#5} on the forum website so students at partner schools can watch it. (12) {#6}, the project gives young people experience in reporting, teamwork, and communicating across cultures.",
+      "letter": "",
+      "options": [],
+      "question": "PART 1 — LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12 Read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. REGIONAL YOUTH MEDIA FORUM (7) [Blank 7] a short news item in an international team is one of the activities at this year's forum. Teams will choose one of several (8) [Blank 8] affecting young people, such as access to education or youth employment. Participants will then practise (9) [Blank 9] their ideas in English before taking part in a recorded discussion. Each group will choose two student (10) [Blank 10] to speak during the discussion, while the other members help prepare examples and questions. The final discussion will be (11) [Blank 11] on the forum website so students at partner schools can watch it. (12) [Blank 12] , the project gives young people experience in reporting, teamwork, and communicating across cultures.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.To preparingB.PreparingC.PreparedD.PrepareÔ (8):A.contributionsB.cultural exchangesC.leadership skillsD.current issuesÔ (9):A.presentedB.to presentingC.presentD.presentingÔ (10):A.relationsB.qualificationsC.representativesD.contributionsÔ (11):A.eye-openingB.representedC.live-streamedD.qualifiedÔ (12):A.OtherwiseB.HoweverC.For instanceD.Overall",
+      "questionId": "question-2047598-2",
+      "questionKey": "part 1 — language in functional texts questions 7–12 read the following information text and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. regional youth media forum (7) [blank 7] a short news item in an international team is one of the activities at this year's forum. teams will choose one of several (8) [blank 8] affecting young people, such as access to education or youth employment. participants will then practise (9) [blank 9] their ideas in english before taking part in a recorded discussion. each group will choose two student (10) [blank 10] to speak during the discussion, while the other members help prepare examples and questions. the final discussion will be (11) [blank 11] on the forum website so students at partner schools can watch it. (12) [blank 12] , the project gives young people experience in reporting, teamwork, and communicating across cultures.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.to preparingb.preparingc.preparedd.prepareô (8):a.contributionsb.cultural exchangesc.leadership skillsd.current issuesô (9):a.presentedb.to presentingc.presentd.presentingô (10):a.relationsb.qualificationsc.representativesd.contributionsô (11):a.eye-openingb.representedc.live-streamedd.qualifiedô (12):a.otherwiseb.howeverc.for instanced.overall",
+      "questionNumber": 2,
+      "selects": [
+        {
+          "index": 0,
+          "questionNumber": 2,
+          "value": "B. Preparing"
+        },
+        {
+          "index": 1,
+          "questionNumber": 2,
+          "value": "D. current issues"
+        },
+        {
+          "index": 2,
+          "questionNumber": 2,
+          "value": "D. presenting"
+        },
+        {
+          "index": 3,
+          "questionNumber": 2,
+          "value": "C. representatives"
+        },
+        {
+          "index": 4,
+          "questionNumber": 2,
+          "value": "C. live-streamed"
+        },
+        {
+          "index": 5,
+          "questionNumber": 2,
+          "value": "D. Overall"
         }
       ],
       "rightAnswer": ""
