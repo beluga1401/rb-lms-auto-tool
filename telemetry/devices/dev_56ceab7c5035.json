@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Nguyễn Lê Đức Trung",
   "last_login_user": "ins-hv000623",
-  "updated_at": "2026-12-13 21:23:41",
+  "updated_at": "2026-12-13 21:23:43",
   "total_records": 33,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 6 - ÔN THI HK1",
       "cmid": "757241",
       "attempt_id": "1921629",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1921629&cmid=757241",
-      "recorded_at": "2026-12-13 21:23:41"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "3 Các ngày 12 giờ",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1921629&cmid=757241",
+      "recorded_at": "2026-12-13 21:23:43"
     },
     {
       "record_key": "ins-hv000623|gr11ex63moet|att_1934998",
