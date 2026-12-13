@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Nguyễn Lê Đức Trung",
   "last_login_user": "ins-hv000623",
-  "updated_at": "2026-12-13 21:20:41",
+  "updated_at": "2026-12-13 21:20:43",
   "total_records": 31,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "752942",
       "attempt_id": "1934987",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1934987&cmid=752942",
-      "recorded_at": "2026-12-13 21:20:41"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "1 phút 9 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1934987&cmid=752942",
+      "recorded_at": "2026-12-13 21:20:43"
     },
     {
       "record_key": "ins-hv000623|gr11ex61moet|att_1934976",
