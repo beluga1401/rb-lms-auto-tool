@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "account_name": "Nguyễn Minh Kha",
+    "account_name": "Student_Mobile",
     "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
     "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
     "class_key": "khoi_11",
@@ -11,11 +11,11 @@
     "quiz_key": "gr11ex57moet",
     "cmid": "752937",
     "course_id": "4775",
-    "repo_path": "cloud_configs/khoi_11/session_5_exercises_49_63/gr11ex57moet.json",
+    "repo_path": "cloud_configs\/khoi_11\/session_5_exercises_49_63\/gr11ex57moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
-    "question_count": 54,
-    "updated_at": "2026-12-12 23:50:32"
+    "score_pct": 100,
+    "question_count": 6,
+    "updated_at": "2026-12-13 21:25:50"
   },
   "answers": [
     {
@@ -275,7 +275,8 @@
       "questionKey": "part 4 — reading comprehension passage 1 — questions 23–30 mark the letter a, b, c, or d to indicate the correct answer to each question. question 23.what is the passage mainly about?a. why cities should replace all waste workers with automatic collection systemsb. how festivals make public litter bins difficult to manage efficientlyc. how sensor data can improve waste collection while human judgement remains necessaryd. why public bins should be emptied at exactly the same time each daywrite a, b, c or d: {#1} question 24.the word \"targeted\" in paragraph 4 is closest in meaning to ______.a. directed toward places that need attentionb. reduced to the smallest possible numberc. controlled entirely by digital equipmentd. delayed until the following working daywrite a, b, c or d: {#2} question 25.the phrase \"this limitation\" in paragraph 2 refers to ______.a. collection trucks still following fixed routes on some daysb. food-stall bins often filling faster during busy weekendsc. staff being able to adjust collection routes when patterns changed. the system measuring bin fullness without identifying individual userswrite a, b, c or d: {#3} question 26.according to paragraph 1, what does a sensor send to the central map?a. names of people who use each public binb. a simple signal showing how full the bin isc. daily instructions telling drivers which roads to avoidd. information about the type of rubbish inside the binwrite a, b, c or d: {#4} question 27.which of the following is not true according to the passage?a. the system records personal details about people using the bins.b. staff can change routes when some bins fill faster than others.c. residents can still report a bin that needs attention.d. workers may empty a bin even if sensor data suggests otherwise.write a, b, c or d: {#5} question 28.which of the following best paraphrases the final sentence of the passage?a. smart services work best when technology completely replaces human judgement.b. city workers should make decisions without using information from sensors.c. reliable sensor data makes regular human checks unnecessary in busy places.d. effective smart services combine useful information with human judgement.write a, b, c or d: {#6} question 29.what is the main purpose of paragraph 3?a. to argue that sensors should be removed from all public binsb. to explain system limitations and why human checks are still neededc. to compare waste-collection costs in different neighbourhoodsd. to describe how residents are taught to repair broken sensorswrite a, b, c or d: {#7} question 30.what can be inferred about the planners' approach to the smart waste system?a. planners want every waste bin emptied whenever a sensor sends data.b. the system is mainly intended to collect detailed information about residents.c. planners value efficiency but also limit unnecessary collection of personal information.d. human workers are expected to disappear once the sensor network expands.write a, b, c or d: {#8}",
       "questionNumber": 1,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "B",
@@ -330,7 +331,8 @@
       "questionKey": "part 4 — reading comprehension passage 2 — questions 31–40 mark the letter a, b, c, or d to indicate the correct answer to each question. question 31.the word \"boundaries\" in paragraph 4 is closest in meaning to ______.a. rules that participants must memorise before entering a programmeb. limits that define what a mentor's role should includec. physical areas that mentors are not allowed to enterd. differences between experienced and first-time participantswrite a, b, c or d: {#1} question 32.why are mentors trained to step back during group planning?a. to make sure mentors speak before everyone else in each meetingb. to help mentors become the official leaders of their groupsc. to reduce the number of practical questions asked by newcomersd. to keep participants responsible for making their own group decisionswrite a, b, c or d: {#2} question 33.the phrase \"this approach\" in paragraph 2 refers to ______.a. supporting groups with questions while leaving decisions to participantsb. giving mentors responsibility for evaluating each participantc. allowing mentors to provide the first solution to every problemd. asking first-time participants to work without any guidancewrite a, b, c or d: {#3} question 34.which of the following best paraphrases the central idea of the final paragraph?a. new participants should depend on mentors throughout the programme.b. returning participants should make decisions whenever groups disagree.c. mentoring should build confidence without replacing participants' responsibility.d. mentoring succeeds only when every group follows the same plan.write a, b, c or d: {#4} question 35.what can be inferred about a mentor who provides solutions for the group too often?a. the group will automatically become more confident and independent.b. the mentor is following the programme's preferred support role.c. the mentor should formally assess the new participants.d. the group may take less responsibility for its decisions.write a, b, c or d: {#5} question 36.where in paragraph 3 does the following sentence best fit?at that point, organisers have two main ways to respond.a. [i]b. [ii]c. [iii]d. [iv]write a, b, c or d: {#6} question 37.what is the main purpose of paragraph 3?a. to describe how mentors are selected for regional programmesb. to explain why first-time participants need more leadership trainingc. to explain how mentors pass recurring concerns to organisersd. to compare mentoring systems used by several different programmeswrite a, b, c or d: {#7} question 38.which of the following is not supported by the passage?a. mentors may answer practical questions from first-time participants.b. mentors are expected to assess the performance of individual participants.c. mentors can encourage groups by asking questions instead of giving solutions.d. organisers may use repeated questions to improve instructions for everyone.write a, b, c or d: {#8} question 39.which of the following best summarises the passage?a. peer mentoring can support newcomers when roles and responsibilities stay clear.b. peer mentors should lead youth groups because they have more experience.c. regional programmes work best when returning participants evaluate new students.d. new participants need mentors to make most important decisions for them.write a, b, c or d: {#9} question 40.which of the following is the best title for the passage?a. why every youth group needs an experienced leaderb. peer mentors: supporting participation without taking overc. training first-time participants to become programme organisersd. how returning participants should evaluate newcomerswrite a, b, c or d: {#10}",
       "questionNumber": 2,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     }
   ]
 }
