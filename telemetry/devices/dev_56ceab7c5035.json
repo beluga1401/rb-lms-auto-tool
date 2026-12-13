@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Nguyễn Văn Phi Tiến",
   "last_login_user": "ins-hv000668",
-  "updated_at": "2026-12-13 21:28:50",
+  "updated_at": "2026-12-13 21:28:52",
   "total_records": 36,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "752939",
       "attempt_id": "1935068",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1935068&cmid=752939",
-      "recorded_at": "2026-12-13 21:28:50"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "1 phút 11 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1935068&cmid=752939",
+      "recorded_at": "2026-12-13 21:28:52"
     },
     {
       "record_key": "ins-hv000668|gr11ex58moet|att_1935055",
