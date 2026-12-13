@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 21:15:53",
+  "updated_at": "2026-12-13 21:21:58",
   "total_configs": 135,
   "configs": [
     {
@@ -2402,24 +2402,6 @@
       "raw_class_name": "Khối 11",
       "class_key": "khoi_11",
       "grade_num": "11",
-      "unit_name": "SESSION 5 - EXERCISES 49-63",
-      "unit_key": "session_5_exercises_49_63",
-      "quiz_title": "GR11EX63MOET",
-      "quiz_key": "gr11ex63moet",
-      "cmid": "752951",
-      "course_id": "11364",
-      "repo_path": "cloud_configs\/khoi_11\/session_5_exercises_49_63\/gr11ex63moet.json",
-      "score": "10.00",
-      "score_pct": 0,
-      "question_count": 2,
-      "updated_at": "2026-12-13 21:15:13"
-    },
-    {
-      "account_name": "Student_Mobile",
-      "class_name": "Khối 11",
-      "raw_class_name": "Khối 11",
-      "class_key": "khoi_11",
-      "grade_num": "11",
       "unit_name": "SESSION 6 - ÔN THI HK1",
       "unit_key": "session_6_on_thi_hk1",
       "quiz_title": "GR11EX64MOET",
@@ -2431,6 +2413,24 @@
       "score_pct": 0,
       "question_count": 4,
       "updated_at": "2026-12-13 21:15:53"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
+      "class_key": "khoi_11",
+      "grade_num": "11",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR11EX63MOET",
+      "quiz_key": "gr11ex63moet",
+      "cmid": "752943",
+      "course_id": "4775",
+      "repo_path": "cloud_configs\/khoi_11\/session_5_exercises_49_63\/gr11ex63moet.json",
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "question_count": 2,
+      "updated_at": "2026-12-13 21:21:58"
     }
   ]
 }
