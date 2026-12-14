@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR10EX55MOET",
+    "quiz_key": "gr10ex55moet",
+    "cmid": "750009",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex55moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 2,
+    "updated_at": "2026-12-14 20:23:45"
+  },
+  "answers": [
+    {
+      "id": "question-2021762-1",
+      "questionId": "question-2021762-1",
+      "questionNumber": 11,
+      "question": "PART 4. READING COMPREHENSIONPassage 1 — Questions 23–30Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each question. Question 23. The word \"reliable\" in paragraph 2 is closest in meaning to ______.A. immediateB. dependableC. automaticD. detailedWrite A, B, C, or D - [Blank 23] Question 24. The word \"them\" in paragraph 2 refers to ______.A. reception staffB. school activitiesC. similar questionsD. borrowed equipmentWrite A, B, C, or D - [Blank 24] Question 25. When does a staff member regularly check the arrangements and update HelpHub?A. Only after the reception desk closes.B. Whenever each student types a question.C. At the end of each school week.D. At nine o'clock on each school day.Write A, B, C, or D - [Blank 3] Question 26. Which statement is NOT supported by the passage?A. Students can access HelpHub without using their own phones.B. HelpHub automatically discovers changes that staff have not entered.C. Staff check students' suggestions before adding the information.D. HelpHub sends questions beyond its information list to reception.Write A, B, C, or D - [Blank 4] Question 27. Which sentence best expresses the meaning of the school's message about unexpected replies?A. Unusual replies should be checked with a person.B. Only replies about room changes need human checking.C. Unexpected replies should be checked against an earlier chatbot answer.D. Staff should check a reply only after several students report it.Write A, B, C, or D - [Blank 5] Question 28. What is the main purpose of paragraph 3?A. To describe how students access the chatbotB. To explain why an answer can become out of dateC. To explain how the chatbot handles questions outside its listD. To describe how staff check students' suggestionsWrite A, B, C, or D - [Blank 6] Question 29. A student sees a new notice saying that equipment collection ends at noon, but HelpHub says two o'clock. The student plans to arrive at one. Which action best applies the school's approach?A. Assume the chatbot is correct because its reply is automatic.B. Check with reception staff before relying on the reply.C. Arrive at one because HelpHub gives the later closing time.D. Repeat the question until the chatbot changes the collection time.Write A, B, C, or D - [Blank 7] Question 30. Which is the best title for the passage?A. How Students Keep School Meeting Rooms in Good ConditionB. Why a School Chatbot Can Replace Every Human DecisionC. A School Chatbot: Useful Information with Human SupportD. A School Chatbot Designed Mainly to Collect Student SuggestionsWrite A, B, C, or D - [Blank 8]",
+      "questionKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 23. the word \"reliable\" in paragraph 2 is closest in meaning to ______.a. immediateb. dependablec. automaticd. detailedwrite a, b, c, or d - [blank 23] question 24. the word \"them\" in paragraph 2 refers to ______.a. reception staffb. school activitiesc. similar questionsd. borrowed equipmentwrite a, b, c, or d - [blank 24] question 25. when does a staff member regularly check the arrangements and update helphub?a. only after the reception desk closes.b. whenever each student types a question.c. at the end of each school week.d. at nine o'clock on each school day.write a, b, c, or d - [blank 3] question 26. which statement is not supported by the passage?a. students can access helphub without using their own phones.b. helphub automatically discovers changes that staff have not entered.c. staff check students' suggestions before adding the information.d. helphub sends questions beyond its information list to reception.write a, b, c, or d - [blank 4] question 27. which sentence best expresses the meaning of the school's message about unexpected replies?a. unusual replies should be checked with a person.b. only replies about room changes need human checking.c. unexpected replies should be checked against an earlier chatbot answer.d. staff should check a reply only after several students report it.write a, b, c, or d - [blank 5] question 28. what is the main purpose of paragraph 3?a. to describe how students access the chatbotb. to explain why an answer can become out of datec. to explain how the chatbot handles questions outside its listd. to describe how staff check students' suggestionswrite a, b, c, or d - [blank 6] question 29. a student sees a new notice saying that equipment collection ends at noon, but helphub says two o'clock. the student plans to arrive at one. which action best applies the school's approach?a. assume the chatbot is correct because its reply is automatic.b. check with reception staff before relying on the reply.c. arrive at one because helphub gives the later closing time.d. repeat the question until the chatbot changes the collection time.write a, b, c, or d - [blank 7] question 30. which is the best title for the passage?a. how students keep school meeting rooms in good conditionb. why a school chatbot can replace every human decisionc. a school chatbot: useful information with human supportd. a school chatbot designed mainly to collect student suggestionswrite a, b, c, or d - [blank 8]",
+      "legacyQKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 23. the word \"reliable\" in paragraph 2 is closest in meaning to ______.a. immediateb. dependablec. automaticd. detailedwrite a, b, c, or d - {#1} question 24. the word \"them\" in paragraph 2 refers to ______.a. reception staffb. school activitiesc. similar questionsd. borrowed equipmentwrite a, b, c, or d - {#2} question 25. when does a staff member regularly check the arrangements and update helphub?a. only after the reception desk closes.b. whenever each student types a question.c. at the end of each school week.d. at nine o'clock on each school day.write a, b, c, or d - {#3} question 26. which statement is not supported by the passage?a. students can access helphub without using their own phones.b. helphub automatically discovers changes that staff have not entered.c. staff check students' suggestions before adding the information.d. helphub sends questions beyond its information list to reception.write a, b, c, or d - {#4} question 27. which sentence best expresses the meaning of the school's message about unexpected replies?a. unusual replies should be checked with a person.b. only replies about room changes need human checking.c. unexpected replies should be checked against an earlier chatbot answer.d. staff should check a reply only after several students report it.write a, b, c, or d - {#5} question 28. what is the main purpose of paragraph 3?a. to describe how students access the chatbotb. to explain why an answer can become out of datec. to explain how the chatbot handles questions outside its listd. to describe how staff check students' suggestionswrite a, b, c, or d - {#6} question 29. a student sees a new notice saying that equipment collection ends at noon, but helphub says two o'clock. the student plans to arrive at one. which action best applies the school's approach?a. assume the chatbot is correct because its reply is automatic.b. check with reception staff before relying on the reply.c. arrive at one because helphub gives the later closing time.d. repeat the question until the chatbot changes the collection time.write a, b, c, or d - {#7} question 30. which is the best title for the passage?a. how students keep school meeting rooms in good conditionb. why a school chatbot can replace every human decisionc. a school chatbot: useful information with human supportd. a school chatbot designed mainly to collect student suggestionswrite a, b, c, or d - {#8}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "d",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 6,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 7,
+          "value": "c",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021762-2",
+      "questionId": "question-2021762-2",
+      "questionNumber": 22,
+      "question": "PART 4. READING COMPREHENSIONPassage 2 — Questions 31–40Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each question. Question 31. The word \"smoothly\" in paragraph 3 is closest in meaning to ______.A. with fewer programsB. with less storageC. with fewer difficultiesD. with lower pricesWrite A, B, C, or D - [Blank 1] Question 32. The phrase \"that group's problem\" in paragraph 2 refers to ______.A. the third group's difficulty finding old filesB. the yearbook group's lack of storage spaceC. the presentation group's slow program switchingD. the school's limited budget for hardware upgradesWrite A, B, C, or D - [Blank 2] Question 33. How much RAM did the computer have after the RAM upgrade?A. 512 GBB. 8 GBC. 256 GBD. 16 GBWrite A, B, C, or D - [Blank 33] Question 34. A group has moved its large files to a separate drive, so its computer now has plenty of storage space. Switching between three open programs is still slow. Which next step best follows the club's findings?A. Keep using one program because storage has increased.B. Increase storage again because it controls open programs.C. Consider more RAM to support the programs running together.D. Rename folders because labels improve program-switching performance.Write A, B, C, or D - [Blank 4] Question 35. Which statement is NOT supported by the passage?A. Every difficulty required both RAM and storage upgrades.B. Clear folder names helped one group find existing files.C. The storage upgrade did not improve the three-program performance.D. The RAM upgrade left the amount of storage unchanged.Write A, B, C, or D - [Blank 5] Question 36. Where does the following sentence best fit?The members wondered whether this extra storage could also improve performance with open programs.A. [I]B. [II]C. [III]D. [IV]Write A, B, C, or D - [Blank 6] Question 37. What is the main purpose of the final paragraph?A. To explain how students' difficulties were first observedB. To explain recommendations and the need to check their resultsC. To describe how the two upgrades performed during testingD. To explain how folder names solved one group's problemWrite A, B, C, or D - [Blank 7] Question 38. A new group wants to save a large collection of photos and use three programs together. Its computer already runs those programs smoothly, but cannot save the whole collection. The school can fund one change. Which choice best follows the findings?A. Increase storage to make room for the whole collection.B. Increase RAM because the collection contains many photographs.C. Rename folders because this creates room for more photographs.D. Replace the programs because they cannot run smoothly together.Write A, B, C, or D - [Blank 8] Question 39. Which sentence best summarises the passage?A. The club bought identical upgrades because all students had reported similar difficulties.B. The club identified different problems and matched each with an appropriate response.C. The club increased storage on every computer to make open programs run faster.D. The club replaced the computers before checking whether simpler changes could help.Write A, B, C, or D - [Blank 9] Question 40. Another group receives a RAM upgrade, but its recorded tests show that the original difficulty remains. Which next step best follows the club's approach?A. Repeat the earlier RAM upgrade before reviewing the recorded tasks.B. Switch to a storage upgrade because the RAM upgrade did not help.C. Judge success by the new RAM amount rather than the recorded results.D. Recheck the task and its cause before paying for another upgrade.Write A, B, C, or D - [Blank 10]",
+      "questionKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 31. the word \"smoothly\" in paragraph 3 is closest in meaning to ______.a. with fewer programsb. with less storagec. with fewer difficultiesd. with lower priceswrite a, b, c, or d - [blank 1] question 32. the phrase \"that group's problem\" in paragraph 2 refers to ______.a. the third group's difficulty finding old filesb. the yearbook group's lack of storage spacec. the presentation group's slow program switchingd. the school's limited budget for hardware upgradeswrite a, b, c, or d - [blank 2] question 33. how much ram did the computer have after the ram upgrade?a. 512 gbb. 8 gbc. 256 gbd. 16 gbwrite a, b, c, or d - [blank 33] question 34. a group has moved its large files to a separate drive, so its computer now has plenty of storage space. switching between three open programs is still slow. which next step best follows the club's findings?a. keep using one program because storage has increased.b. increase storage again because it controls open programs.c. consider more ram to support the programs running together.d. rename folders because labels improve program-switching performance.write a, b, c, or d - [blank 4] question 35. which statement is not supported by the passage?a. every difficulty required both ram and storage upgrades.b. clear folder names helped one group find existing files.c. the storage upgrade did not improve the three-program performance.d. the ram upgrade left the amount of storage unchanged.write a, b, c, or d - [blank 5] question 36. where does the following sentence best fit?the members wondered whether this extra storage could also improve performance with open programs.a. [i]b. [ii]c. [iii]d. [iv]write a, b, c, or d - [blank 6] question 37. what is the main purpose of the final paragraph?a. to explain how students' difficulties were first observedb. to explain recommendations and the need to check their resultsc. to describe how the two upgrades performed during testingd. to explain how folder names solved one group's problemwrite a, b, c, or d - [blank 7] question 38. a new group wants to save a large collection of photos and use three programs together. its computer already runs those programs smoothly, but cannot save the whole collection. the school can fund one change. which choice best follows the findings?a. increase storage to make room for the whole collection.b. increase ram because the collection contains many photographs.c. rename folders because this creates room for more photographs.d. replace the programs because they cannot run smoothly together.write a, b, c, or d - [blank 8] question 39. which sentence best summarises the passage?a. the club bought identical upgrades because all students had reported similar difficulties.b. the club identified different problems and matched each with an appropriate response.c. the club increased storage on every computer to make open programs run faster.d. the club replaced the computers before checking whether simpler changes could help.write a, b, c, or d - [blank 9] question 40. another group receives a ram upgrade, but its recorded tests show that the original difficulty remains. which next step best follows the club's approach?a. repeat the earlier ram upgrade before reviewing the recorded tasks.b. switch to a storage upgrade because the ram upgrade did not help.c. judge success by the new ram amount rather than the recorded results.d. recheck the task and its cause before paying for another upgrade.write a, b, c, or d - [blank 10]",
+      "legacyQKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 31. the word \"smoothly\" in paragraph 3 is closest in meaning to ______.a. with fewer programsb. with less storagec. with fewer difficultiesd. with lower priceswrite a, b, c, or d - {#1} question 32. the phrase \"that group's problem\" in paragraph 2 refers to ______.a. the third group's difficulty finding old filesb. the yearbook group's lack of storage spacec. the presentation group's slow program switchingd. the school's limited budget for hardware upgradeswrite a, b, c, or d - {#2} question 33. how much ram did the computer have after the ram upgrade?a. 512 gbb. 8 gbc. 256 gbd. 16 gbwrite a, b, c, or d - {#3} question 34. a group has moved its large files to a separate drive, so its computer now has plenty of storage space. switching between three open programs is still slow. which next step best follows the club's findings?a. keep using one program because storage has increased.b. increase storage again because it controls open programs.c. consider more ram to support the programs running together.d. rename folders because labels improve program-switching performance.write a, b, c, or d - {#4} question 35. which statement is not supported by the passage?a. every difficulty required both ram and storage upgrades.b. clear folder names helped one group find existing files.c. the storage upgrade did not improve the three-program performance.d. the ram upgrade left the amount of storage unchanged.write a, b, c, or d - {#5} question 36. where does the following sentence best fit?the members wondered whether this extra storage could also improve performance with open programs.a. [i]b. [ii]c. [iii]d. [iv]write a, b, c, or d - {#6} question 37. what is the main purpose of the final paragraph?a. to explain how students' difficulties were first observedb. to explain recommendations and the need to check their resultsc. to describe how the two upgrades performed during testingd. to explain how folder names solved one group's problemwrite a, b, c, or d - {#7} question 38. a new group wants to save a large collection of photos and use three programs together. its computer already runs those programs smoothly, but cannot save the whole collection. the school can fund one change. which choice best follows the findings?a. increase storage to make room for the whole collection.b. increase ram because the collection contains many photographs.c. rename folders because this creates room for more photographs.d. replace the programs because they cannot run smoothly together.write a, b, c, or d - {#8} question 39. which sentence best summarises the passage?a. the club bought identical upgrades because all students had reported similar difficulties.b. the club identified different problems and matched each with an appropriate response.c. the club increased storage on every computer to make open programs run faster.d. the club replaced the computers before checking whether simpler changes could help.write a, b, c, or d - {#9} question 40. another group receives a ram upgrade, but its recorded tests show that the original difficulty remains. which next step best follows the club's approach?a. repeat the earlier ram upgrade before reviewing the recorded tasks.b. switch to a storage upgrade because the ram upgrade did not help.c. judge success by the new ram amount rather than the recorded results.d. recheck the task and its cause before paying for another upgrade.write a, b, c, or d - {#10}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "d",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 6,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 7,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 8,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 9,
+          "value": "d",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
