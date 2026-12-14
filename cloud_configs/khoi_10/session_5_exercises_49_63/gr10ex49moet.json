@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR10EX49MOET",
+    "quiz_key": "gr10ex49moet",
+    "cmid": "746643",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex49moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 13,
+    "updated_at": "2026-12-14 20:23:15"
+  },
+  "answers": [
+    {
+      "id": "question-2021717-1",
+      "questionId": "question-2021717-1",
+      "questionNumber": 11,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Mai ________ money for a laptop since June, and she is still adding to her savings.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.mai ________ money for a laptop since june, and she is still adding to her savings.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.mai ________ money for a laptop since june, and she is still adding to her savings.",
+      "letter": "D",
+      "letters": [
+        "D"
+      ],
+      "answer": "has saved",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "has saved"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-2",
+      "questionId": "question-2021717-2",
+      "questionNumber": 22,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The students have just ________ an experiment and are discussing its results.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the students have just ________ an experiment and are discussing its results.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the students have just ________ an experiment and are discussing its results.",
+      "letter": "C",
+      "letters": [
+        "C"
+      ],
+      "answer": "completed",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "completed"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-3",
+      "questionId": "question-2021717-3",
+      "questionNumber": 33,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Our group has worked on the device ________ two weeks and is still preparing the presentation.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.our group has worked on the device ________ two weeks and is still preparing the presentation.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.our group has worked on the device ________ two weeks and is still preparing the presentation.",
+      "letter": "C",
+      "letters": [
+        "C"
+      ],
+      "answer": "for",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "for"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-4",
+      "questionId": "question-2021717-4",
+      "questionNumber": 44,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.My laptop ________ working, so I cannot open the educational app now.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.my laptop ________ working, so i cannot open the educational app now.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.my laptop ________ working, so i cannot open the educational app now.",
+      "letter": "C",
+      "letters": [
+        "C"
+      ],
+      "answer": "has stopped",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "has stopped"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-5",
+      "questionId": "question-2021717-5",
+      "questionNumber": 55,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Students should avoid ________ RAM with storage space.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.students should avoid ________ ram with storage space.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.students should avoid ________ ram with storage space.",
+      "letter": "A",
+      "letters": [
+        "A"
+      ],
+      "answer": "confusing",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "confusing"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-6",
+      "questionId": "question-2021717-6",
+      "questionNumber": 66,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Students enjoy ________ about inventions that have changed daily life.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.students enjoy ________ about inventions that have changed daily life.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.students enjoy ________ about inventions that have changed daily life.",
+      "letter": "D",
+      "letters": [
+        "D"
+      ],
+      "answer": "talking",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "talking"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-7",
+      "questionId": "question-2021717-7",
+      "questionNumber": 77,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Before writing their report, students finished ________ the device in the laboratory.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.before writing their report, students finished ________ the device in the laboratory.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.before writing their report, students finished ________ the device in the laboratory.",
+      "letter": "A",
+      "letters": [
+        "A"
+      ],
+      "answer": "testing",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "testing"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-8",
+      "questionId": "question-2021717-8",
+      "questionNumber": 88,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The group wants ________ the room size before planning its demonstration.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the group wants ________ the room size before planning its demonstration.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the group wants ________ the room size before planning its demonstration.",
+      "letter": "C",
+      "letters": [
+        "C"
+      ],
+      "answer": "to measure",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "to measure"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-9",
+      "questionId": "question-2021717-9",
+      "questionNumber": 99,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Lan decided ________ the hardware information before choosing a laptop.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.lan decided ________ the hardware information before choosing a laptop.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.lan decided ________ the hardware information before choosing a laptop.",
+      "letter": "A",
+      "letters": [
+        "A"
+      ],
+      "answer": "to compare",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "to compare"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-10",
+      "questionId": "question-2021717-10",
+      "questionNumber": 1010,
+      "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The educational app allows students ________ English through short exercises.",
+      "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the educational app allows students ________ english through short exercises.",
+      "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the educational app allows students ________ english through short exercises.",
+      "letter": "C",
+      "letters": [
+        "C"
+      ],
+      "answer": "to practise",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [
+        "to practise"
+      ],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-11",
+      "questionId": "question-2021717-11",
+      "questionNumber": 1111,
+      "question": "Choose the best option A, B, C or D for each gap. Question 1A. batteryB. processorC. programD. screenWrite A, B, C or D: [Blank 1] Question 2A. learnB. learnedC. learnsD. learning Write A, B, C or D: [Blank 1] Question 3A. HoweverB. ThereforeC. SimilarlyD. Otherwise Write A, B, C or D: [Blank 2]",
+      "questionKey": "choose the best option a, b, c or d for each gap. question 1a. batteryb. processorc. programd. screenwrite a, b, c or d: [blank 1] question 2a. learnb. learnedc. learnsd. learning write a, b, c or d: [blank 1] question 3a. howeverb. thereforec. similarlyd. otherwise write a, b, c or d: [blank 2]",
+      "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. batteryb. processorc. programd. screenwrite a, b, c or d: {#1} question 2a. learnb. learnedc. learnsd. learning write a, b, c or d: {#2} question 3a. howeverb. thereforec. similarlyd. otherwise write a, b, c or d: {#3}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "d",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "a",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-12",
+      "questionId": "question-2021717-12",
+      "questionNumber": 1212,
+      "question": "Choose the best option A, B, C or D for each gap. Question 1A. ItB. TheyC. HeD. This Write A, B, C or D: [Blank 1] Question 2A. atB. fromC. forD. to Write A, B, C or D: [Blank 1] Question 3A. bookedB. bookC. bookingD. booksWrite A, B, C or D: [Blank 2]",
+      "questionKey": "choose the best option a, b, c or d for each gap. question 1a. itb. theyc. hed. this write a, b, c or d: [blank 1] question 2a. atb. fromc. ford. to write a, b, c or d: [blank 1] question 3a. bookedb. bookc. bookingd. bookswrite a, b, c or d: [blank 2]",
+      "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. itb. theyc. hed. this write a, b, c or d: {#1} question 2a. atb. fromc. ford. to write a, b, c or d: {#2} question 3a. bookedb. bookc. bookingd. bookswrite a, b, c or d: {#3}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "d",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "c",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021717-13",
+      "questionId": "question-2021717-13",
+      "questionNumber": 1313,
+      "question": "Choose the best option A, B, C or D for each gap. Question 1A. have preparedB. has preparedC. have prepareD. have preparing Write A, B, C or D: [Blank 1] Question 2A. processorB. timerC. batteryD. button Write A, B, C or D: [Blank 1] Question 3A. operating instructionsB. technical measurementsC. tested resultsD. basic information Write A, B, C or D: [Blank 3] Question 4A. prepareB. to prepareC. preparingD. prepared Write A, B, C or D: [Blank 3]",
+      "questionKey": "choose the best option a, b, c or d for each gap. question 1a. have preparedb. has preparedc. have prepared. have preparing write a, b, c or d: [blank 1] question 2a. processorb. timerc. batteryd. button write a, b, c or d: [blank 1] question 3a. operating instructionsb. technical measurementsc. tested resultsd. basic information write a, b, c or d: [blank 3] question 4a. prepareb. to preparec. preparingd. prepared write a, b, c or d: [blank 3]",
+      "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. have preparedb. has preparedc. have prepared. have preparing write a, b, c or d: {#1} question 2a. processorb. timerc. batteryd. button write a, b, c or d: {#2} question 3a. operating instructionsb. technical measurementsc. tested resultsd. basic information write a, b, c or d: {#3} question 4a. prepareb. to preparec. preparingd. prepared write a, b, c or d: {#4}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "d",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "c",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
