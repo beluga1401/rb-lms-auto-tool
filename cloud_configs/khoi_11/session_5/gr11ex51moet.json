@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "account_name": "Nguyễn Minh Kha",
+    "account_name": "Student_Mobile",
     "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
     "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
     "class_key": "khoi_11",
     "grade_num": "11",
-    "unit_name": "SESSION 5",
-    "unit_key": "session_5",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
     "quiz_title": "GR11EX51MOET",
     "quiz_key": "gr11ex51moet",
     "cmid": "746650",
-    "course_id": "4775",
-    "repo_path": "cloud_configs/khoi_11/session_5/gr11ex51moet.json",
+    "course_id": "9690",
+    "repo_path": "cloud_configs\/khoi_11\/session_5\/gr11ex51moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
-    "question_count": 60,
-    "updated_at": "2026-11-28 00:17:28"
+    "score_pct": 100,
+    "question_count": 43,
+    "updated_at": "2026-12-14 11:25:12"
   },
   "answers": [
     {
@@ -39,7 +39,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. to answer this question, the group first explained that burning wood or coal can produce soot particles.b. this warming effect was then illustrated in a diagram that the group added to its classroom display.c. the teacher asked the group to explain how black carbon contributes to global warming.d. some of these particles contain black carbon, which absorbs sunlight and releases energy as heat. a. c – d – a – bb. c – a – d – bc. a – c – d – bd. c – a – b – dwrite a, b, c or d: {#1}",
       "letter": "B",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-2",
@@ -62,7 +63,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. with the message agreed, they drafted an opening section explaining how burning crop waste produces soot.b. wanting to raise awareness of black carbon, the students planned a leaflet for the school green fair.c. after the opening section was ready, they added practical suggestions for avoiding the burning of crop waste.d. finally, they checked the sections and added a clear call to action before preparing the leaflet for the fair.e. first, they agreed that the leaflet's main message would be to stop burning crop waste. a. b – a – e – c – db. e – b – a – c – dc. b – e – c – a – dd. b – e – a – c – dwrite a, b, c or d: {#1}",
       "letter": "D",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-5",
@@ -85,7 +87,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. reflecting on the reduction in short car journeys she had recorded after those two weeks, she recognised that walking could help reduce her carbon footprint, although she had not calculated an exact reduction.b. in response to this finding, she began walking to those shops instead of driving.c. this review showed that she often drove to shops within easy walking distance of her home.d. after trying the new habit for two weeks, she noted that she was making fewer short car journeys.e. linh wanted to reduce her carbon footprint, so she started by reviewing her daily travel. a. e – b – c – d – ab. e – c – b – d – ac. c – e – b – d – ad. e – c – b – a – dwrite a, b, c or d: {#1}",
       "letter": "B",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-4",
@@ -108,7 +111,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. when summarising this change, the group wrote that two interviewees reported replacing short car journeys with walking.b. for a practice report, the teacher provided the group with illustrative survey notes.c. this wording kept the finding limited to the two interviewees and avoided claiming a precisely measured reduction in greenhouse gas emissions.d. these notes described two interviewees who used to drive to nearby shops but now walked there. a. b – a – d – cb. d – b – a – cc. b – d – a – cd. b – d – c – awrite a, b, c or d: {#1}",
       "letter": "C",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-3",
@@ -131,7 +135,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. after making the suggested changes, the group used the revised questions to interview classmates.b. using these areas as a guide, they wrote four survey questions.c. with the interviews complete, they organised the responses in a summary table.d. before conducting their survey, the group agreed to cover previous activities, environmental impact, current actions and reported results.e. once the questions were ready, the teacher reviewed them and suggested a few changes. a. d – b – e – a – cb. d – e – b – a – cc. d – b – a – e – cd. b – d – e – a – cwrite a, b, c or d: {#1}",
       "letter": "A",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-7",
@@ -154,7 +159,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. lan: add a warning about the pollution and suggest using cleaner energy.b. lan: i must warn you that burning solid fuels indoors can cause household air pollution.c. minh: agreed. i'll include both the warning and the cleaner-energy suggestion.d. minh: oh, really? i didn't know that. thanks. how should our leaflet address this risk? a. b – a – d – cb. b – d – a – cc. d – b – a – cd. b – d – c – awrite a, b, c or d: {#1}",
       "letter": "B",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-8",
@@ -177,7 +183,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. student: i've replaced the general claim with that statement. can we still call it a measured reduction in greenhouse gas emissions?b. student: thanks for pointing that out. our slide says that everyone in the community uses less coal now. should we change it?c. teacher: no. it reports a change in coal use, rather than a measured change in greenhouse gas emissions.d. teacher: before you present, i must warn you: two interviewees' answers do not represent the whole community.e. teacher: yes. say that two interviewees reported using less coal. a. d – b – e – a – cb. d – e – b – a – cc. b – d – e – a – cd. d – b – a – e – cwrite a, b, c or d: {#1}",
       "letter": "A",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-9",
@@ -200,7 +207,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. mai: watch out for the broken glass next to that pile of solid waste.b. mai: let's tell the teacher and ask for someone trained to handle it safely.c. nam: thanks for warning me. i'll keep back. what should we do now?d. nam: okay. i'll tell the teacher and ask for help. a. a – b – c – db. c – a – b – dc. a – c – b – dd. a – c – d – bwrite a, b, c or d: {#1}",
       "letter": "C",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-6",
@@ -223,7 +231,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. mai: thanks for warning me. i'll move away from the smoke now.b. mai: yes, let's tell her together.c. nam: watch out! you're standing too close to the smoke from that burning crop waste.d. nam: now that you've moved away from the smoke, let's tell the teacher about the burning. a. c – d – a – bb. a – c – d – bc. c – a – b – dd. c – a – d – bwrite a, b, c or d: {#1}",
       "letter": "D",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-10",
@@ -246,7 +255,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. minh: thanks for warning me. i'll leave it alone. how can we find out when it's safe to move?b. minh: all right. i'll ask the teacher to check it first. where should we stand while we're waiting?c. lan: ask the teacher to check that it has cooled down before anyone moves it.d. lan: stay back from the container until the teacher tells us it's safe.e. lan: i wouldn't touch that metal container if i were you. it may still be hot after the demonstration. a. e – c – a – b – db. a – e – c – b – dc. e – a – b – c – dd. e – a – c – b – dwrite a, b, c or d: {#1}",
       "letter": "D",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1999370-11",
@@ -305,7 +315,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d for each blank. 1. a. environment b. environmentally c. environmental d. environmentalistwrite a, b, c or d: {#1} 2. a. knowing b. known c. knows d. knowwrite a, b, c or d: {#2} 3. a. up b. on c. into d. offwrite a, b, c or d: {#3} 4.a. these questionsb. these recommendationsc. these measurementsd. these responseswrite a, b, c or d: {#4} 5. a. provided b. providing c. provide d. provideswrite a, b, c or d: {#5} 6. a. similarly b. therefore c. however d. for examplewrite a, b, c or d: {#6} 7. a. soot b. fuel c. balance d. footprintwrite a, b, c or d: {#7} 8. a. fossil b. renewable c. nuclear d. non-renewablewrite a, b, c or d: {#8} 9. a. to b. of c. for d. fromwrite a, b, c or d: {#9} 10. a. reduce b. raise c. trap d. meltwrite a, b, c or d: {#10}",
       "letter": "C",
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "c",
@@ -324,7 +335,8 @@
       "questionKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. when summarising this change, the group wrote that two interviewees reported replacing short car journeys with walking.b. for a practice report, the teacher provided the group with illustrative survey notes.c. this wording kept the finding limited to the two interviewees and avoided claiming a precisely measured reduction in greenhouse gas emissions.d. these notes described two interviewees who used to drive to nearby shops but now walked there. a. b – a – d – cb. d – b – a – cc. b – d – a – cd. b – d – c – awrite a, b, c or d: {#1}",
       "questionNumber": 5,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -343,7 +355,8 @@
       "questionKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. reflecting on the reduction in short car journeys she had recorded after those two weeks, she recognised that walking could help reduce her carbon footprint, although she had not calculated an exact reduction.b. in response to this finding, she began walking to those shops instead of driving.c. this review showed that she often drove to shops within easy walking distance of her home.d. after trying the new habit for two weeks, she noted that she was making fewer short car journeys.e. linh wanted to reduce her carbon footprint, so she started by reviewing her daily travel. a. e – b – c – d – ab. e – c – b – d – ac. c – e – b – d – ad. e – c – b – a – dwrite a, b, c or d: {#1}",
       "questionNumber": 3,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -362,7 +375,8 @@
       "questionKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. to answer this question, the group first explained that burning wood or coal can produce soot particles.b. this warming effect was then illustrated in a diagram that the group added to its classroom display.c. the teacher asked the group to explain how black carbon contributes to global warming.d. some of these particles contain black carbon, which absorbs sunlight and releases energy as heat. a. c – d – a – bb. c – a – d – bc. a – c – d – bd. c – a – b – dwrite a, b, c or d: {#1}",
       "questionNumber": 4,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "d",
@@ -381,7 +395,8 @@
       "questionKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. with the message agreed, they drafted an opening section explaining how burning crop waste produces soot.b. wanting to raise awareness of black carbon, the students planned a leaflet for the school green fair.c. after the opening section was ready, they added practical suggestions for avoiding the burning of crop waste.d. finally, they checked the sections and added a clear call to action before preparing the leaflet for the fair.e. first, they agreed that the leaflet's main message would be to stop burning crop waste. a. b – a – e – c – db. e – b – a – c – dc. b – e – c – a – dd. b – e – a – c – dwrite a, b, c or d: {#1}",
       "questionNumber": 1,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "a",
@@ -400,7 +415,8 @@
       "questionKey": "choose a, b, c or d that arranges the sentences into a coherent paragraph. questiona. after making the suggested changes, the group used the revised questions to interview classmates.b. using these areas as a guide, they wrote four survey questions.c. with the interviews complete, they organised the responses in a summary table.d. before conducting their survey, the group agreed to cover previous activities, environmental impact, current actions and reported results.e. once the questions were ready, the teacher reviewed them and suggested a few changes. a. d – b – e – a – cb. d – e – b – a – cc. d – b – a – e – cd. b – d – e – a – cwrite a, b, c or d: {#1}",
       "questionNumber": 2,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "d",
@@ -419,7 +435,8 @@
       "questionKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. mai: thanks for warning me. i'll move away from the smoke now.b. mai: yes, let's tell her together.c. nam: watch out! you're standing too close to the smoke from that burning crop waste.d. nam: now that you've moved away from the smoke, let's tell the teacher about the burning. a. c – d – a – bb. a – c – d – bc. c – a – b – dd. c – a – d – bwrite a, b, c or d: {#1}",
       "questionNumber": 8,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "d",
@@ -438,7 +455,8 @@
       "questionKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. minh: thanks for warning me. i'll leave it alone. how can we find out when it's safe to move?b. minh: all right. i'll ask the teacher to check it first. where should we stand while we're waiting?c. lan: ask the teacher to check that it has cooled down before anyone moves it.d. lan: stay back from the container until the teacher tells us it's safe.e. lan: i wouldn't touch that metal container if i were you. it may still be hot after the demonstration. a. e – c – a – b – db. a – e – c – b – dc. e – a – b – c – dd. e – a – c – b – dwrite a, b, c or d: {#1}",
       "questionNumber": 10,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "a",
@@ -457,7 +475,8 @@
       "questionKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. student: i've replaced the general claim with that statement. can we still call it a measured reduction in greenhouse gas emissions?b. student: thanks for pointing that out. our slide says that everyone in the community uses less coal now. should we change it?c. teacher: no. it reports a change in coal use, rather than a measured change in greenhouse gas emissions.d. teacher: before you present, i must warn you: two interviewees' answers do not represent the whole community.e. teacher: yes. say that two interviewees reported using less coal. a. d – b – e – a – cb. d – e – b – a – cc. b – d – e – a – cd. d – b – a – e – cwrite a, b, c or d: {#1}",
       "questionNumber": 6,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -476,7 +495,8 @@
       "questionKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. lan: add a warning about the pollution and suggest using cleaner energy.b. lan: i must warn you that burning solid fuels indoors can cause household air pollution.c. minh: agreed. i'll include both the warning and the cleaner-energy suggestion.d. minh: oh, really? i didn't know that. thanks. how should our leaflet address this risk? a. b – a – d – cb. b – d – a – cc. d – b – a – cd. b – d – c – awrite a, b, c or d: {#1}",
       "questionNumber": 7,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "c",
@@ -495,7 +515,8 @@
       "questionKey": "choose a, b, c or d that arranges the utterances into a coherent exchange. questiona. mai: watch out for the broken glass next to that pile of solid waste.b. mai: let's tell the teacher and ask for someone trained to handle it safely.c. nam: thanks for warning me. i'll keep back. what should we do now?d. nam: okay. i'll tell the teacher and ask for help. a. a – b – c – db. c – a – b – dc. a – c – b – dd. a – c – d – bwrite a, b, c or d: {#1}",
       "questionNumber": 9,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "answer": "c",
@@ -550,7 +571,8 @@
       "questionKey": "choose a, b, c or d for each blank. 1. a. environment b. environmentally c. environmental d. environmentalistwrite a, b, c or d: {#1} 2. a. knowing b. known c. knows d. knowwrite a, b, c or d: {#2} 3. a. up b. on c. into d. offwrite a, b, c or d: {#3} 4.a. these questionsb. these recommendationsc. these measurementsd. these responseswrite a, b, c or d: {#4} 5. a. provided b. providing c. provide d. provideswrite a, b, c or d: {#5} 6. a. similarly b. therefore c. however d. for examplewrite a, b, c or d: {#6} 7. a. soot b. fuel c. balance d. footprintwrite a, b, c or d: {#7} 8. a. fossil b. renewable c. nuclear d. non-renewablewrite a, b, c or d: {#8} 9. a. to b. of c. for d. fromwrite a, b, c or d: {#9} 10. a. reduce b. raise c. trap d. meltwrite a, b, c or d: {#10}",
       "questionNumber": 11,
       "selects": [],
-      "rightAnswer": ""
+      "rightAnswer": "",
+      "verified_100": true
     },
     {
       "id": "question-1996901-6",
@@ -568,7 +590,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.the students drafted a leaflet, which recommends ways to reduce black carbon emissions. they will display it at the green fair.",
       "letter": "A",
-      "rightAnswer": "the leaflet"
+      "rightAnswer": "the leaflet",
+      "verified_100": true
     },
     {
       "id": "question-1996901-1",
@@ -586,7 +609,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.a classroom note identifies methane as a greenhouse gas released by some farming activities. it can retain heat in the atmosphere.",
       "letter": "C",
-      "rightAnswer": "methane"
+      "rightAnswer": "methane",
+      "verified_100": true
     },
     {
       "id": "question-1996901-5",
@@ -604,7 +628,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.greenhouse gases retain some of the heat that earth gives off. this process helps keep the planet warm.",
       "letter": "C",
-      "rightAnswer": "the retention of heat by greenhouse gases"
+      "rightAnswer": "the retention of heat by greenhouse gases",
+      "verified_100": true
     },
     {
       "id": "question-1996901-9",
@@ -622,7 +647,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.students compared respondents' previous activities with their current actions. this activity helped them describe changes in behaviour.",
       "letter": "C",
-      "rightAnswer": "comparing previous activities with current actions"
+      "rightAnswer": "comparing previous activities with current actions",
+      "verified_100": true
     },
     {
       "id": "question-1996901-8",
@@ -640,7 +666,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.the group decided to describe only the interviewees' answers and avoid claims about all local people. this decision made the report more accurate.",
       "letter": "B",
-      "rightAnswer": "limiting the report's claims to the collected answers"
+      "rightAnswer": "limiting the report's claims to the collected answers",
+      "verified_100": true
     },
     {
       "id": "question-1996901-7",
@@ -658,7 +685,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.in an imaginary practice survey, respondents reported two changes: stopping open waste burning and walking more often on short journeys. these findings were summarised on a slide.",
       "letter": "B",
-      "rightAnswer": "the two changes reported by the respondents"
+      "rightAnswer": "the two changes reported by the respondents",
+      "verified_100": true
     },
     {
       "id": "question-1996901-3",
@@ -676,7 +704,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.farmers check their animals during hot weather. the farmers provide them with shade and water.",
       "letter": "A",
-      "rightAnswer": "the animals"
+      "rightAnswer": "the animals",
+      "verified_100": true
     },
     {
       "id": "question-1996901-2",
@@ -694,7 +723,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.the survey respondents described their previous travel habits. they also explained what they do now.",
       "letter": "D",
-      "rightAnswer": "the survey respondents"
+      "rightAnswer": "the survey respondents",
+      "verified_100": true
     },
     {
       "id": "question-1996901-10",
@@ -712,7 +742,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.the group organised its report in four stages: previous activity, possible impact, current action and reported result. this approach made the presentation easier to follow.",
       "letter": "A",
-      "rightAnswer": "organising the report around all four stages"
+      "rightAnswer": "organising the report around all four stages",
+      "verified_100": true
     },
     {
       "id": "question-1996901-4",
@@ -730,7 +761,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that identifies what the bold expression refers to.burning fossil fuels releases carbon dioxide into the air. these emissions contribute to additional warming.",
       "letter": "B",
-      "rightAnswer": "the carbon dioxide released by fuel burning"
+      "rightAnswer": "the carbon dioxide released by fuel burning",
+      "verified_100": true
     },
     {
       "id": "question-1996901-14",
@@ -748,7 +780,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.provided with clear instructions, the respondents found the survey easier to complete.",
       "letter": "B",
-      "rightAnswer": "Receiving clear instructions made it easier for the respondents to complete the survey."
+      "rightAnswer": "Receiving clear instructions made it easier for the respondents to complete the survey.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-18",
@@ -766,7 +799,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.the green fair leaflet recommends protecting the forests to help limit global warming.",
       "letter": "D",
-      "rightAnswer": "The leaflet advises forest protection as a way to help keep global warming under control."
+      "rightAnswer": "The leaflet advises forest protection as a way to help keep global warming under control.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-11",
@@ -784,7 +818,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.burning fossil fuels releases carbon dioxide into the atmosphere.",
       "letter": "A",
-      "rightAnswer": "Carbon dioxide enters the atmosphere when fossil fuels are burnt."
+      "rightAnswer": "Carbon dioxide enters the atmosphere when fossil fuels are burnt.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-20",
@@ -802,7 +837,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.after they began reusing bags, two interviewees reported producing less solid waste.",
       "letter": "C",
-      "rightAnswer": "Two interviewees said they produced less solid waste after starting to reuse bags."
+      "rightAnswer": "Two interviewees said they produced less solid waste after starting to reuse bags.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-15",
@@ -820,7 +856,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.examining the survey chart, the group discussed changes in the respondents' daily activities.",
       "letter": "A",
-      "rightAnswer": "The group discussed changes in daily activities while examining the survey chart."
+      "rightAnswer": "The group discussed changes in daily activities while examining the survey chart.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-17",
@@ -838,7 +875,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.mai used to drive to nearby shops, but she now walks there to help reduce her carbon footprint.",
       "letter": "B",
-      "rightAnswer": "Mai has changed from driving to walking to nearby shops in an effort to reduce her carbon footprint."
+      "rightAnswer": "Mai has changed from driving to walking to nearby shops in an effort to reduce her carbon footprint.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-16",
@@ -856,7 +894,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.separated from other rubbish, organic waste can be used to make compost.",
       "letter": "D",
-      "rightAnswer": "Organic waste can be turned into compost if it is separated from other rubbish."
+      "rightAnswer": "Organic waste can be turned into compost if it is separated from other rubbish.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-19",
@@ -874,7 +913,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.according to the survey respondents, some households have cut down on the amount of coal they use.",
       "letter": "A",
-      "rightAnswer": "The respondents reported that some households now use less coal than before."
+      "rightAnswer": "The respondents reported that some households now use less coal than before.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-12",
@@ -892,7 +932,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.protecting the forests can help reduce greenhouse gas emissions.",
       "letter": "B",
-      "rightAnswer": "Forest protection can contribute to a reduction in greenhouse gas emissions."
+      "rightAnswer": "Forest protection can contribute to a reduction in greenhouse gas emissions.",
+      "verified_100": true
     },
     {
       "id": "question-1996901-13",
@@ -910,7 +951,63 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that is closest in meaning to the given sentence.knowing that daily activities affect their carbon footprint, the students added a question about transport to their survey.",
       "letter": "A",
-      "rightAnswer": "The students added a transport question because they knew daily activities affected their carbon footprint."
+      "rightAnswer": "The students added a transport question because they knew daily activities affected their carbon footprint.",
+      "verified_100": true
+    },
+    {
+      "id": "question-2052559-11",
+      "questionId": "question-2052559-11",
+      "questionNumber": 11,
+      "question": "Choose A, B, C or D for each blank. 1. A. environment B. environmentally C. environmental D. environmentalistWrite A, B, C or D: [Blank 1] 2. A. Knowing B. Known C. Knows D. KnowWrite A, B, C or D: [Blank 1] 3. A. up B. on C. into D. offWrite A, B, C or D: [Blank 1] 4.A. These questionsB. These recommendationsC. These measurementsD. These responsesWrite A, B, C or D: [Blank 1] 5. A. Provided B. Providing C. Provide D. ProvidesWrite A, B, C or D: [Blank 1] 6. A. Similarly B. Therefore C. However D. For exampleWrite A, B, C or D: [Blank 1] 7. A. soot B. fuel C. balance D. footprintWrite A, B, C or D: [Blank 1] 8. A. fossil B. renewable C. nuclear D. non-renewableWrite A, B, C or D: [Blank 1] 9. A. to B. of C. for D. fromWrite A, B, C or D: [Blank 1] 10. A. reduce B. raise C. trap D. meltWrite A, B, C or D: [Blank 1]",
+      "questionKey": "choose a, b, c or d for each blank. 1. a. environment b. environmentally c. environmental d. environmentalistwrite a, b, c or d: [blank 1] 2. a. knowing b. known c. knows d. knowwrite a, b, c or d: [blank 1] 3. a. up b. on c. into d. offwrite a, b, c or d: [blank 1] 4.a. these questionsb. these recommendationsc. these measurementsd. these responseswrite a, b, c or d: [blank 1] 5. a. provided b. providing c. provide d. provideswrite a, b, c or d: [blank 1] 6. a. similarly b. therefore c. however d. for examplewrite a, b, c or d: [blank 1] 7. a. soot b. fuel c. balance d. footprintwrite a, b, c or d: [blank 1] 8. a. fossil b. renewable c. nuclear d. non-renewablewrite a, b, c or d: [blank 1] 9. a. to b. of c. for d. fromwrite a, b, c or d: [blank 1] 10. a. reduce b. raise c. trap d. meltwrite a, b, c or d: [blank 1]",
+      "legacyQKey": "choose a, b, c or d for each blank. 1. a. environment b. environmentally c. environmental d. environmentalistwrite a, b, c or d: {#1} 2. a. knowing b. known c. knows d. knowwrite a, b, c or d: {#2} 3. a. up b. on c. into d. offwrite a, b, c or d: {#3} 4.a. these questionsb. these recommendationsc. these measurementsd. these responseswrite a, b, c or d: {#4} 5. a. provided b. providing c. provide d. provideswrite a, b, c or d: {#5} 6. a. similarly b. therefore c. however d. for examplewrite a, b, c or d: {#6} 7. a. soot b. fuel c. balance d. footprintwrite a, b, c or d: {#7} 8. a. fossil b. renewable c. nuclear d. non-renewablewrite a, b, c or d: {#8} 9. a. to b. of c. for d. fromwrite a, b, c or d: {#9} 10. a. reduce b. raise c. trap d. meltwrite a, b, c or d: {#10}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        },
+        {
+          "index": 1,
+          "value": "a"
+        },
+        {
+          "index": 2,
+          "value": "b"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        },
+        {
+          "index": 4,
+          "value": "a"
+        },
+        {
+          "index": 5,
+          "value": "c"
+        },
+        {
+          "index": 6,
+          "value": "d"
+        },
+        {
+          "index": 7,
+          "value": "b"
+        },
+        {
+          "index": 8,
+          "value": "c"
+        },
+        {
+          "index": 9,
+          "value": "a"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
     }
   ]
 }
