@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:06:44",
+  "updated_at": "2026-12-14 20:20:22",
   "total_configs": 138,
   "configs": [
     {
@@ -2483,8 +2483,8 @@
       "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex41moet.json",
       "score": "100.0%",
       "score_pct": 100,
-      "question_count": 5,
-      "updated_at": "2026-12-14 20:06:44"
+      "question_count": 8,
+      "updated_at": "2026-12-14 20:20:22"
     }
   ]
 }
