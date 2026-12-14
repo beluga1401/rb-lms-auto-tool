@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Vy Lê Ngọc Thảo",
   "last_login_user": "a000933",
-  "updated_at": "2026-12-14 20:21:39",
+  "updated_at": "2026-12-14 20:21:43",
   "total_records": 69,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 4_EXERCISES 34-48",
       "cmid": "743886",
       "attempt_id": "1937843",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1937843&cmid=743886",
-      "recorded_at": "2026-12-14 20:21:39"
+      "score": "90.91 trên 100.00",
+      "score_pct": 90.9,
+      "time_taken": "1 phút 16 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1937843&cmid=743886",
+      "recorded_at": "2026-12-14 20:21:43"
     },
     {
       "record_key": "a000933|gr10ex41moet|att_1826887",
