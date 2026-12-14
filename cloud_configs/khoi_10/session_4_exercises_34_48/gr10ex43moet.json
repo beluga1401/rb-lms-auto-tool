@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 4_EXERCISES 34-48",
+    "unit_key": "session_4_exercises_34_48",
+    "quiz_title": "GR10EX43MOET",
+    "quiz_key": "gr10ex43moet",
+    "cmid": "745370",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex43moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 6,
+    "updated_at": "2026-12-14 20:22:03"
+  },
+  "answers": [
+    {
+      "id": "question-1950748-1",
+      "questionId": "question-1950748-1",
+      "questionNumber": 11,
+      "question": "PART 1. SHORT-TEXT GAP FILLINGQuestions 1–6Read the following report and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. THANK YOU FOR YOUR HELP Last Saturday, twelve student (1) [Blank 1] helped at our community centre. They gave their time freely and worked with the centre's regular staff. The students received boxes of (2) [Blank 2] from local families. These contained books, blankets and other useful items for people in need. At nine o'clock, Mai's task was still unfinished. She was (3) [Blank 3] the books into different groups, and several boxes remained unopened. The team needed to be (4) [Blank 4] when recording the items. They checked each number twice to avoid mistakes. At ten o'clock, Mai was checking a donation record when the coordinator (5) [Blank 5] at the centre. The coordinator signed her name at the entrance and then thanked the students. By the end of the morning, everyone was tired but pleased. The students were (6) [Blank 6] about helping at the centre again the following month.",
+      "questionKey": "part 1. short-text gap fillingquestions 1–6read the following report and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. thank you for your help last saturday, twelve student (1) [blank 1] helped at our community centre. they gave their time freely and worked with the centre's regular staff. the students received boxes of (2) [blank 2] from local families. these contained books, blankets and other useful items for people in need. at nine o'clock, mai's task was still unfinished. she was (3) [blank 3] the books into different groups, and several boxes remained unopened. the team needed to be (4) [blank 4] when recording the items. they checked each number twice to avoid mistakes. at ten o'clock, mai was checking a donation record when the coordinator (5) [blank 5] at the centre. the coordinator signed her name at the entrance and then thanked the students. by the end of the morning, everyone was tired but pleased. the students were (6) [blank 6] about helping at the centre again the following month.",
+      "legacyQKey": "part 1. short-text gap fillingquestions 1–6read the following report and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. thank you for your help last saturday, twelve student (1) {#1} helped at our community centre. they gave their time freely and worked with the centre's regular staff. the students received boxes of (2) {#2} from local families. these contained books, blankets and other useful items for people in need. at nine o'clock, mai's task was still unfinished. she was (3) {#3} the books into different groups, and several boxes remained unopened. the team needed to be (4) {#4} when recording the items. they checked each number twice to avoid mistakes. at ten o'clock, mai was checking a donation record when the coordinator (5) {#5} at the centre. the coordinator signed her name at the entrance and then thanked the students. by the end of the morning, everyone was tired but pleased. the students were (6) {#6} about helping at the centre again the following month.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "volunteers",
+          "exact_text": "volunteers",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "donations",
+          "exact_text": "donations",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "sorting",
+          "exact_text": "sorting",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "careful",
+          "exact_text": "careful",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "arrived",
+          "exact_text": "arrived",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "excited",
+          "exact_text": "excited",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-1950748-2",
+      "questionId": "question-1950748-2",
+      "questionNumber": 22,
+      "question": "PART 1. SHORT-TEXT GAP FILLINGQuestions 7–12Read the following advertisement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. A FEW HOURS CAN MAKE A DIFFERENCE The Riverside Community Centre needs students to welcome visitors and help organise donated items. If you would like to (7) [Blank 7] for a volunteer position, please read the information below. We are looking for (8) [Blank 8] people who keep their promises and arrive when expected. You do not need previous experience. Our team leader is friendly and (9) [Blank 9] . She will answer your questions and show you how to complete each task. If you are (10) [Blank 10] in supporting local families, this could be a suitable opportunity. Volunteers work in small teams on Sunday afternoons. Please (11) [Blank 11] the application form with your contact details and the times when you are available. Send the completed form to the centre by Friday. Through community service, you can gain useful experience and develop a sense of (12) [Blank 12] by doing something that matters to others.",
+      "questionKey": "part 1. short-text gap fillingquestions 7–12read the following advertisement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. a few hours can make a difference the riverside community centre needs students to welcome visitors and help organise donated items. if you would like to (7) [blank 7] for a volunteer position, please read the information below. we are looking for (8) [blank 8] people who keep their promises and arrive when expected. you do not need previous experience. our team leader is friendly and (9) [blank 9] . she will answer your questions and show you how to complete each task. if you are (10) [blank 10] in supporting local families, this could be a suitable opportunity. volunteers work in small teams on sunday afternoons. please (11) [blank 11] the application form with your contact details and the times when you are available. send the completed form to the centre by friday. through community service, you can gain useful experience and develop a sense of (12) [blank 12] by doing something that matters to others.",
+      "legacyQKey": "part 1. short-text gap fillingquestions 7–12read the following advertisement and choose the best answer to indicate the option that best fits each numbered blank from 7 to 12. a few hours can make a difference the riverside community centre needs students to welcome visitors and help organise donated items. if you would like to (7) {#1} for a volunteer position, please read the information below. we are looking for (8) {#2} people who keep their promises and arrive when expected. you do not need previous experience. our team leader is friendly and (9) {#3}. she will answer your questions and show you how to complete each task. if you are (10) {#4} in supporting local families, this could be a suitable opportunity. volunteers work in small teams on sunday afternoons. please (11) {#5} the application form with your contact details and the times when you are available. send the completed form to the centre by friday. through community service, you can gain useful experience and develop a sense of (12) {#6} by doing something that matters to others.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "apply",
+          "exact_text": "apply",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "reliable",
+          "exact_text": "reliable",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "helpful",
+          "exact_text": "helpful",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "interested",
+          "exact_text": "interested",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "fill in",
+          "exact_text": "fill in",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "purpose",
+          "exact_text": "purpose",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-1950748-3",
+      "questionId": "question-1950748-3",
+      "questionNumber": 33,
+      "question": "PART 2. LETTER COMPLETIONRead the following application letter and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 13 to 17.Dear Sir or Madam,I am writing to apply for a volunteer position at your centre. Last Monday, I (13) ______ the notices on your community centre's noticeboard when I saw your advertisement for student information assistants.The position involves welcoming visitors and showing them where different activities take place. (14) ______. I enjoy talking with people and would like to help them feel comfortable at the centre.I am a Grade 10 student, and my school lessons take place from Monday to Friday. I also attend a course on Saturday mornings. However, all my Sunday afternoons are free. (15) ______.My school day finishes at four o'clock. The centre is only a short walk from my school, so (16) ______. If my application is successful, I can begin on the first Sunday of next month. Thank you for considering my application. (17) ______. Yours faithfully,Nguyen Minh AnhQuestion 13.A. am readingB. were readingC. will readD. was readingWrite A, B, C, or D – [Blank 13] Question 14.A. I want to compete with other students for the centre's highest scoreB. I am interested in this work because I care about people in the communityC. I would like to use the centre mainly to sell my own productsD. I am interested in the position because every volunteer receives a prizeWrite A, B, C, or D – [Blank 2] Question 15.A. I can therefore work at the centre during my Saturday morning courseB. I can therefore work at the centre while my weekday lessons take placeC. I can therefore help at the centre regularly on Sunday afternoonsD. I can therefore help at the centre on Saturday morningsWrite A, B, C, or D – [Blank 3] Question 16.A. I am available for an interview after half past four on a weekdayB. I can attend an interview at two o'clock on any school dayC. I will begin working without waiting to hear the application resultD. I can come for an interview at any time during my lessonsWrite A, B, C, or D – [Blank 4] Question 17.A. I am writing to describe the position that your centre has advertisedB. I look forward to hearing from youC. I have decided to cancel the application before you consider itD. I hope your volunteers can come and work at my school insteadWrite A, B, C, or D – [Blank 5]",
+      "questionKey": "part 2. letter completionread the following application letter and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17.dear sir or madam,i am writing to apply for a volunteer position at your centre. last monday, i (13) ______ the notices on your community centre's noticeboard when i saw your advertisement for student information assistants.the position involves welcoming visitors and showing them where different activities take place. (14) ______. i enjoy talking with people and would like to help them feel comfortable at the centre.i am a grade 10 student, and my school lessons take place from monday to friday. i also attend a course on saturday mornings. however, all my sunday afternoons are free. (15) ______.my school day finishes at four o'clock. the centre is only a short walk from my school, so (16) ______. if my application is successful, i can begin on the first sunday of next month. thank you for considering my application. (17) ______. yours faithfully,nguyen minh anhquestion 13.a. am readingb. were readingc. will readd. was readingwrite a, b, c, or d – [blank 13] question 14.a. i want to compete with other students for the centre's highest scoreb. i am interested in this work because i care about people in the communityc. i would like to use the centre mainly to sell my own productsd. i am interested in the position because every volunteer receives a prizewrite a, b, c, or d – [blank 2] question 15.a. i can therefore work at the centre during my saturday morning courseb. i can therefore work at the centre while my weekday lessons take placec. i can therefore help at the centre regularly on sunday afternoonsd. i can therefore help at the centre on saturday morningswrite a, b, c, or d – [blank 3] question 16.a. i am available for an interview after half past four on a weekdayb. i can attend an interview at two o'clock on any school dayc. i will begin working without waiting to hear the application resultd. i can come for an interview at any time during my lessonswrite a, b, c, or d – [blank 4] question 17.a. i am writing to describe the position that your centre has advertisedb. i look forward to hearing from youc. i have decided to cancel the application before you consider itd. i hope your volunteers can come and work at my school insteadwrite a, b, c, or d – [blank 5]",
+      "legacyQKey": "part 2. letter completionread the following application letter and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17.dear sir or madam,i am writing to apply for a volunteer position at your centre. last monday, i (13) ______ the notices on your community centre's noticeboard when i saw your advertisement for student information assistants.the position involves welcoming visitors and showing them where different activities take place. (14) ______. i enjoy talking with people and would like to help them feel comfortable at the centre.i am a grade 10 student, and my school lessons take place from monday to friday. i also attend a course on saturday mornings. however, all my sunday afternoons are free. (15) ______.my school day finishes at four o'clock. the centre is only a short walk from my school, so (16) ______. if my application is successful, i can begin on the first sunday of next month. thank you for considering my application. (17) ______. yours faithfully,nguyen minh anhquestion 13.a. am readingb. were readingc. will readd. was readingwrite a, b, c, or d – {#1}question 14.a. i want to compete with other students for the centre's highest scoreb. i am interested in this work because i care about people in the communityc. i would like to use the centre mainly to sell my own productsd. i am interested in the position because every volunteer receives a prizewrite a, b, c, or d – {#2}question 15.a. i can therefore work at the centre during my saturday morning courseb. i can therefore work at the centre while my weekday lessons take placec. i can therefore help at the centre regularly on sunday afternoonsd. i can therefore help at the centre on saturday morningswrite a, b, c, or d – {#3}question 16.a. i am available for an interview after half past four on a weekdayb. i can attend an interview at two o'clock on any school dayc. i will begin working without waiting to hear the application resultd. i can come for an interview at any time during my lessonswrite a, b, c, or d – {#4}question 17.a. i am writing to describe the position that your centre has advertisedb. i look forward to hearing from youc. i have decided to cancel the application before you consider itd. i hope your volunteers can come and work at my school insteadwrite a, b, c, or d – {#5}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "C",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "B",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1950748-4",
+      "questionId": "question-1950748-4",
+      "questionNumber": 44,
+      "question": "PART 3. TEXT AND CONVERSATION ORDERINGMark the letter A, B, C or D to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.Question 18.a. Hoa: At first, I was worried. There were many boxes, and I did not understand my task.b. Hoa: An experienced volunteer explained the labels and showed me where each box belonged.c. Nam: You look pleased today. How was your first shift at the centre?d. Nam: What helped you feel better about the task?e. Hoa: With that help, I finished the work and felt much more confident.A. c–d–a–b–eB. a–c–b–d–eC. c–a–b–e–dD. c–a–d–b–eWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 18.a. hoa: at first, i was worried. there were many boxes, and i did not understand my task.b. hoa: an experienced volunteer explained the labels and showed me where each box belonged.c. nam: you look pleased today. how was your first shift at the centre?d. nam: what helped you feel better about the task?e. hoa: with that help, i finished the work and felt much more confident.a. c–d–a–b–eb. a–c–b–d–ec. c–a–b–e–dd. c–a–d–b–ewrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 18.a. hoa: at first, i was worried. there were many boxes, and i did not understand my task.b. hoa: an experienced volunteer explained the labels and showed me where each box belonged.c. nam: you look pleased today. how was your first shift at the centre?d. nam: what helped you feel better about the task?e. hoa: with that help, i finished the work and felt much more confident.a. c–d–a–b–eb. a–c–b–d–ec. c–a–b–e–dd. c–a–d–b–ewrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1950748-5",
+      "questionId": "question-1950748-5",
+      "questionNumber": 55,
+      "question": "PART 3. TEXT AND CONVERSATION ORDERINGMark the letter A, B, C or D to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.Question 19.a. Assistant: Please complete our volunteer application form first.b. Assistant: Your contact information and the times when you can help.c. Student: I am free on Saturday afternoons. How can I apply to help here?d. Student: What information do I need to put on that form?A. c–d–a–bB. a–c–b–dC. c–a–d–bD. c–a–b–dWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 19.a. assistant: please complete our volunteer application form first.b. assistant: your contact information and the times when you can help.c. student: i am free on saturday afternoons. how can i apply to help here?d. student: what information do i need to put on that form?a. c–d–a–bb. a–c–b–dc. c–a–d–bd. c–a–b–dwrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 19.a. assistant: please complete our volunteer application form first.b. assistant: your contact information and the times when you can help.c. student: i am free on saturday afternoons. how can i apply to help here?d. student: what information do i need to put on that form?a. c–d–a–bb. a–c–b–dc. c–a–d–bd. c–a–b–dwrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1950748-8",
+      "questionId": "question-1950748-8",
+      "questionNumber": 88,
+      "question": "PART 3. TEXT AND CONVERSATION ORDERINGMark the letter A, B, C or D to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.Question 22.a. For these games, student volunteers prepare balls, picture cards and other equipment.b. Its main activity is a weekly afternoon of outdoor games.c. This shared play gives the children opportunities to make friends.d. The project we researched supports children's after-school activities at a community centre.e. Using those prepared items, the children can play together in small groups.A. d–b–a–e–cB. d–a–b–e–cC. b–d–e–a–cD. d–b–e–c–aWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 22.a. for these games, student volunteers prepare balls, picture cards and other equipment.b. its main activity is a weekly afternoon of outdoor games.c. this shared play gives the children opportunities to make friends.d. the project we researched supports children's after-school activities at a community centre.e. using those prepared items, the children can play together in small groups.a. d–b–a–e–cb. d–a–b–e–cc. b–d–e–a–cd. d–b–e–c–awrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and conversation orderingmark the letter a, b, c or d to indicate the correct arrangement of the sentences or utterances to make a meaningful conversation or text in each question.question 22.a. for these games, student volunteers prepare balls, picture cards and other equipment.b. its main activity is a weekly afternoon of outdoor games.c. this shared play gives the children opportunities to make friends.d. the project we researched supports children's after-school activities at a community centre.e. using those prepared items, the children can play together in small groups.a. d–b–a–e–cb. d–a–b–e–cc. b–d–e–a–cd. d–b–e–c–awrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
