@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Cao Nguyễn Hoàng Gia Khang",
   "last_login_user": "ins.lgk.lc-038815",
-  "updated_at": "2026-12-14 11:25:07",
+  "updated_at": "2026-12-14 11:25:10",
   "total_records": 52,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "746650",
       "attempt_id": "1936038",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1936038&cmid=746650",
-      "recorded_at": "2026-12-14 11:25:07"
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "time_taken": "45 giây",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1936038&cmid=746650",
+      "recorded_at": "2026-12-14 11:25:10"
     },
     {
       "record_key": "ins.lgk.lc-038815|gr11ex50moet|att_1936036",
