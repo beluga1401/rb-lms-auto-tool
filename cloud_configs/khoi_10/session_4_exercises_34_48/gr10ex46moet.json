@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 4_EXERCISES 34-48",
+    "unit_key": "session_4_exercises_34_48",
+    "quiz_title": "GR10EX46MOET",
+    "quiz_key": "gr10ex46moet",
+    "cmid": "745373",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex46moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 2,
+    "updated_at": "2026-12-14 20:22:20"
+  },
+  "answers": [
+    {
+      "id": "question-1970386-1",
+      "questionId": "question-1970386-1",
+      "questionNumber": 11,
+      "question": "PART 4. READING COMPREHENSIONPassage 1 — Questions 23–30Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each question.Question 23. What is the main purpose of the passage?A. To explain why children preferred games without any student volunteers.B. To describe how students trained to organise sports competitions independently.C. To compare the prizes offered at different local children's events.D. To show how volunteers adapted activities to help children participate.Write A, B, C, or D – [Blank 1] Question 24. What did the volunteers do when the doors opened?A. They asked every child to perform alone before joining others.B. They demonstrated each activity and invited children to try it.C. They gave prizes to children who completed the activities fastest.D. They asked parents to select activities before the event opened.Write A, B, C, or D – [Blank 2] Question 25. The word \"hesitant\" in paragraph 2 is closest in meaning to ______.A. pleased with an unexpected resultB. ready to act without any helpC. unsure about taking the next stepD. unable to understand a written instructionWrite A, B, C, or D – [Blank 3] Question 26. The word \"This\" in paragraph 3 refers to ______.A. the suggestion to watch before joiningB. the decision to cancel all afternoon activitiesC. the plan to give every child prizesD. the request to replace the adult staffWrite A, B, C, or D – [Blank 4] Question 27. Which of the following is NOT TRUE according to the passage?A. Some children watched before deciding whether to join an activity.B. Adult staff stayed nearby while students worked with the children.C. The volunteers changed their approach after observing the children's reactions.D. Every child had to join a large group immediately.Write A, B, C, or D – [Blank 5] Question 28. What can be inferred about Huy's initial plan?A. It required more equipment than the centre had available.B. It depended on children already knowing all the game rules.C. It offered less flexibility than some of the children needed.D. It prevented the adult staff from supporting the student volunteers.Write A, B, C, or D – [Blank 6] Question 29. Why does the writer describe the girl's progress in paragraph 3?A. To show why the centre needed to buy more equipment.B. To illustrate how a gradual approach helped a child participate.C. To explain why the volunteers cancelled the final group activity.D. To compare the child's performance with that of other children.Write A, B, C, or D – [Blank 7] Question 30. Based on his experience, what is Huy most likely to do at another activity day?A. He will prepare activities with different ways for children to join.B. He will ask every child to introduce themselves before any activity.C. He will replace small group activities with one large competitive game.D. He will give all instructions before observing how the children respond.Write A, B, C, or D – [Blank 8]",
+      "questionKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question.question 23. what is the main purpose of the passage?a. to explain why children preferred games without any student volunteers.b. to describe how students trained to organise sports competitions independently.c. to compare the prizes offered at different local children's events.d. to show how volunteers adapted activities to help children participate.write a, b, c, or d – [blank 1] question 24. what did the volunteers do when the doors opened?a. they asked every child to perform alone before joining others.b. they demonstrated each activity and invited children to try it.c. they gave prizes to children who completed the activities fastest.d. they asked parents to select activities before the event opened.write a, b, c, or d – [blank 2] question 25. the word \"hesitant\" in paragraph 2 is closest in meaning to ______.a. pleased with an unexpected resultb. ready to act without any helpc. unsure about taking the next stepd. unable to understand a written instructionwrite a, b, c, or d – [blank 3] question 26. the word \"this\" in paragraph 3 refers to ______.a. the suggestion to watch before joiningb. the decision to cancel all afternoon activitiesc. the plan to give every child prizesd. the request to replace the adult staffwrite a, b, c, or d – [blank 4] question 27. which of the following is not true according to the passage?a. some children watched before deciding whether to join an activity.b. adult staff stayed nearby while students worked with the children.c. the volunteers changed their approach after observing the children's reactions.d. every child had to join a large group immediately.write a, b, c, or d – [blank 5] question 28. what can be inferred about huy's initial plan?a. it required more equipment than the centre had available.b. it depended on children already knowing all the game rules.c. it offered less flexibility than some of the children needed.d. it prevented the adult staff from supporting the student volunteers.write a, b, c, or d – [blank 6] question 29. why does the writer describe the girl's progress in paragraph 3?a. to show why the centre needed to buy more equipment.b. to illustrate how a gradual approach helped a child participate.c. to explain why the volunteers cancelled the final group activity.d. to compare the child's performance with that of other children.write a, b, c, or d – [blank 7] question 30. based on his experience, what is huy most likely to do at another activity day?a. he will prepare activities with different ways for children to join.b. he will ask every child to introduce themselves before any activity.c. he will replace small group activities with one large competitive game.d. he will give all instructions before observing how the children respond.write a, b, c, or d – [blank 8]",
+      "legacyQKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question.question 23. what is the main purpose of the passage?a. to explain why children preferred games without any student volunteers.b. to describe how students trained to organise sports competitions independently.c. to compare the prizes offered at different local children's events.d. to show how volunteers adapted activities to help children participate.write a, b, c, or d – {#1}question 24. what did the volunteers do when the doors opened?a. they asked every child to perform alone before joining others.b. they demonstrated each activity and invited children to try it.c. they gave prizes to children who completed the activities fastest.d. they asked parents to select activities before the event opened.write a, b, c, or d – {#2}question 25. the word \"hesitant\" in paragraph 2 is closest in meaning to ______.a. pleased with an unexpected resultb. ready to act without any helpc. unsure about taking the next stepd. unable to understand a written instructionwrite a, b, c, or d – {#3}question 26. the word \"this\" in paragraph 3 refers to ______.a. the suggestion to watch before joiningb. the decision to cancel all afternoon activitiesc. the plan to give every child prizesd. the request to replace the adult staffwrite a, b, c, or d – {#4}question 27. which of the following is not true according to the passage?a. some children watched before deciding whether to join an activity.b. adult staff stayed nearby while students worked with the children.c. the volunteers changed their approach after observing the children's reactions.d. every child had to join a large group immediately.write a, b, c, or d – {#5}question 28. what can be inferred about huy's initial plan?a. it required more equipment than the centre had available.b. it depended on children already knowing all the game rules.c. it offered less flexibility than some of the children needed.d. it prevented the adult staff from supporting the student volunteers.write a, b, c, or d – {#6}question 29. why does the writer describe the girl's progress in paragraph 3?a. to show why the centre needed to buy more equipment.b. to illustrate how a gradual approach helped a child participate.c. to explain why the volunteers cancelled the final group activity.d. to compare the child's performance with that of other children.write a, b, c, or d – {#7}question 30. based on his experience, what is huy most likely to do at another activity day?a. he will prepare activities with different ways for children to join.b. he will ask every child to introduce themselves before any activity.c. he will replace small group activities with one large competitive game.d. he will give all instructions before observing how the children respond.write a, b, c, or d – {#8}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "C",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "C",
+          "isCorrect": true
+        },
+        {
+          "index": 6,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 7,
+          "value": "A",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1970386-2",
+      "questionId": "question-1970386-2",
+      "questionNumber": 22,
+      "question": "PART 4. READING COMPREHENSIONPassage 2 — Questions 31–40Read the following passage and mark the letter A, B, C or D to indicate the correct answer to each question.Question 31. What is the main idea of the passage?A. Successful support projects depend mainly on collecting large donation totals.B. Useful community support connects local needs with carefully planned contributions.C. Students should purchase new supplies before asking residents about their needs.D. Community projects work best when volunteers choose all the activities themselves.Write A, B, C, or D – [Blank 1] Question 32. What did the information from the village teachers lead the students to change?A. They moved the collection from their school to the village.B. They replaced donated materials with items bought entirely by teachers.C. They asked families to provide storybooks instead of everyday supplies.D. They replaced general requests with a list of needed supplies.Write A, B, C, or D – [Blank 2] Question 33. The word \"useful\" in paragraph 1 is closest in meaning to ______.A. of practical use or benefitB. of unusually high financial valueC. of interest to many visitorsD. of importance for public attentionWrite A, B, C, or D – [Blank 3] Question 34. The word \"It\" in paragraph 4 refers to ______.A. the photograph of all the donated itemsB. the list of supplies requested by teachersC. the visit to the village schoolD. the money collected to purchase extra itemsWrite A, B, C, or D – [Blank 4] Question 35. How did the students deal with the difference between the donated items and the school's needs?A. They delivered everything immediately to avoid taking extra planning time.B. They used some funds to buy items missing from the donations.C. They asked children to choose gifts according to their favourite colours.D. They divided every donation equally between the students in their class.Write A, B, C, or D – [Blank 5] Question 36. Which of the following is NOT TRUE according to the passage?A. Teachers described the supplies that would be useful for the children.B. The group counted donated items before spending part of its funds.C. Students prepared sets that contained both donated and newly bought items.D. The project accepted only items purchased by the student volunteers themselves.Write A, B, C, or D – [Blank 6] Question 37. Where in paragraph 3 does the following sentence best fit?This comparison revealed which requested items were still missing.A. [I]B. [III]C. [II]D. [IV]Write A, B, C, or D – [Blank 7] Question 38. Another student group discovers that a neighbourhood centre already has many books but needs volunteers for weekly children's activities. Which action best applies the lesson from the project?A. Discuss suitable roles with staff and offer regular help at agreed times.B. Collect additional books without checking whether the centre can use them all.C. Plan a large public display before asking which support is actually needed.D. Promise to manage every activity without considering the group's limited available time.Write A, B, C, or D – [Blank 8] Question 39. Which statement best expresses the meaning of the final sentence?A. Useful donations always cost less than those selected for public display.B. A large collection matters more than understanding how items are used.C. The success of support depends on giving everyone exactly equal amounts.D. The value of support depends on its usefulness to the recipients.Write A, B, C, or D – [Blank 9] Question 40. Which of the following best summarises the passage?A. The project measured success through donation totals and photographs of collected gifts.B. The project used local advice to organise useful support and future contact.C. The project supplied classroom materials but ended all contact after the delivery.D. The project planned future collections without asking local teachers about changing needs.Write A, B, C, or D – [Blank 10]",
+      "questionKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question.question 31. what is the main idea of the passage?a. successful support projects depend mainly on collecting large donation totals.b. useful community support connects local needs with carefully planned contributions.c. students should purchase new supplies before asking residents about their needs.d. community projects work best when volunteers choose all the activities themselves.write a, b, c, or d – [blank 1] question 32. what did the information from the village teachers lead the students to change?a. they moved the collection from their school to the village.b. they replaced donated materials with items bought entirely by teachers.c. they asked families to provide storybooks instead of everyday supplies.d. they replaced general requests with a list of needed supplies.write a, b, c, or d – [blank 2] question 33. the word \"useful\" in paragraph 1 is closest in meaning to ______.a. of practical use or benefitb. of unusually high financial valuec. of interest to many visitorsd. of importance for public attentionwrite a, b, c, or d – [blank 3] question 34. the word \"it\" in paragraph 4 refers to ______.a. the photograph of all the donated itemsb. the list of supplies requested by teachersc. the visit to the village schoold. the money collected to purchase extra itemswrite a, b, c, or d – [blank 4] question 35. how did the students deal with the difference between the donated items and the school's needs?a. they delivered everything immediately to avoid taking extra planning time.b. they used some funds to buy items missing from the donations.c. they asked children to choose gifts according to their favourite colours.d. they divided every donation equally between the students in their class.write a, b, c, or d – [blank 5] question 36. which of the following is not true according to the passage?a. teachers described the supplies that would be useful for the children.b. the group counted donated items before spending part of its funds.c. students prepared sets that contained both donated and newly bought items.d. the project accepted only items purchased by the student volunteers themselves.write a, b, c, or d – [blank 6] question 37. where in paragraph 3 does the following sentence best fit?this comparison revealed which requested items were still missing.a. [i]b. [iii]c. [ii]d. [iv]write a, b, c, or d – [blank 7] question 38. another student group discovers that a neighbourhood centre already has many books but needs volunteers for weekly children's activities. which action best applies the lesson from the project?a. discuss suitable roles with staff and offer regular help at agreed times.b. collect additional books without checking whether the centre can use them all.c. plan a large public display before asking which support is actually needed.d. promise to manage every activity without considering the group's limited available time.write a, b, c, or d – [blank 8] question 39. which statement best expresses the meaning of the final sentence?a. useful donations always cost less than those selected for public display.b. a large collection matters more than understanding how items are used.c. the success of support depends on giving everyone exactly equal amounts.d. the value of support depends on its usefulness to the recipients.write a, b, c, or d – [blank 9] question 40. which of the following best summarises the passage?a. the project measured success through donation totals and photographs of collected gifts.b. the project used local advice to organise useful support and future contact.c. the project supplied classroom materials but ended all contact after the delivery.d. the project planned future collections without asking local teachers about changing needs.write a, b, c, or d – [blank 10]",
+      "legacyQKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question.question 31. what is the main idea of the passage?a. successful support projects depend mainly on collecting large donation totals.b. useful community support connects local needs with carefully planned contributions.c. students should purchase new supplies before asking residents about their needs.d. community projects work best when volunteers choose all the activities themselves.write a, b, c, or d – {#1} question 32. what did the information from the village teachers lead the students to change?a. they moved the collection from their school to the village.b. they replaced donated materials with items bought entirely by teachers.c. they asked families to provide storybooks instead of everyday supplies.d. they replaced general requests with a list of needed supplies.write a, b, c, or d – {#2} question 33. the word \"useful\" in paragraph 1 is closest in meaning to ______.a. of practical use or benefitb. of unusually high financial valuec. of interest to many visitorsd. of importance for public attentionwrite a, b, c, or d – {#3}question 34. the word \"it\" in paragraph 4 refers to ______.a. the photograph of all the donated itemsb. the list of supplies requested by teachersc. the visit to the village schoold. the money collected to purchase extra itemswrite a, b, c, or d – {#4}question 35. how did the students deal with the difference between the donated items and the school's needs?a. they delivered everything immediately to avoid taking extra planning time.b. they used some funds to buy items missing from the donations.c. they asked children to choose gifts according to their favourite colours.d. they divided every donation equally between the students in their class.write a, b, c, or d – {#5}question 36. which of the following is not true according to the passage?a. teachers described the supplies that would be useful for the children.b. the group counted donated items before spending part of its funds.c. students prepared sets that contained both donated and newly bought items.d. the project accepted only items purchased by the student volunteers themselves.write a, b, c, or d – {#6}question 37. where in paragraph 3 does the following sentence best fit?this comparison revealed which requested items were still missing.a. [i]b. [iii]c. [ii]d. [iv]write a, b, c, or d – {#7}question 38. another student group discovers that a neighbourhood centre already has many books but needs volunteers for weekly children's activities. which action best applies the lesson from the project?a. discuss suitable roles with staff and offer regular help at agreed times.b. collect additional books without checking whether the centre can use them all.c. plan a large public display before asking which support is actually needed.d. promise to manage every activity without considering the group's limited available time.write a, b, c, or d – {#8}question 39. which statement best expresses the meaning of the final sentence?a. useful donations always cost less than those selected for public display.b. a large collection matters more than understanding how items are used.c. the success of support depends on giving everyone exactly equal amounts.d. the value of support depends on its usefulness to the recipients.write a, b, c, or d – {#9}question 40. which of the following best summarises the passage?a. the project measured success through donation totals and photographs of collected gifts.b. the project used local advice to organise useful support and future contact.c. the project supplied classroom materials but ended all contact after the delivery.d. the project planned future collections without asking local teachers about changing needs.write a, b, c, or d – {#10}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "C",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 7,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 8,
+          "value": "D",
+          "isCorrect": true
+        },
+        {
+          "index": 9,
+          "value": "B",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
