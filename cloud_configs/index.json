@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 21:35:41",
+  "updated_at": "2026-12-14 21:35:51",
   "total_configs": 153,
   "configs": [
     {
@@ -2492,24 +2492,6 @@
       "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
       "class_key": "khoi_10",
       "grade_num": "10",
-      "unit_name": "SESSION 4_EXERCISES 34-48",
-      "unit_key": "session_4_exercises_34_48",
-      "quiz_title": "GR10EX48MOET",
-      "quiz_key": "gr10ex48moet",
-      "cmid": "746642",
-      "course_id": "11741",
-      "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex48moet.json",
-      "score": "100.0%",
-      "score_pct": 100,
-      "question_count": 18,
-      "updated_at": "2026-12-14 20:22:36"
-    },
-    {
-      "account_name": "Student_Mobile",
-      "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
-      "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
-      "class_key": "khoi_10",
-      "grade_num": "10",
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "unit_key": "session_5_exercises_49_63",
       "quiz_title": "GR10EX49MOET",
@@ -2755,6 +2737,24 @@
       "score_pct": 100,
       "question_count": 23,
       "updated_at": "2026-12-14 21:35:41"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+      "class_key": "khoi_10",
+      "grade_num": "10",
+      "unit_name": "SESSION 4_EXERCISES 34-48",
+      "unit_key": "session_4_exercises_34_48",
+      "quiz_title": "GR10EX48MOET",
+      "quiz_key": "gr10ex48moet",
+      "cmid": "746642",
+      "course_id": "11741",
+      "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex48moet.json",
+      "score": "100.0%",
+      "score_pct": 100,
+      "question_count": 18,
+      "updated_at": "2026-12-14 21:35:51"
     }
   ]
 }
