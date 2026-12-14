@@ -12,10 +12,10 @@
     "cmid": "752952",
     "course_id": "11741",
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex56moet.json",
-    "score": "100.0%",
+    "score": "100.00 trên 100.00",
     "score_pct": 100,
-    "question_count": 9,
-    "updated_at": "2026-12-14 21:37:40"
+    "question_count": 11,
+    "updated_at": "2026-12-14 21:56:32"
   },
   "answers": [
     {
@@ -137,7 +137,7 @@
       "legacyQKey": "part 2. letter completionquestions 13–17read the following application letter and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17.dear sir or madam, i am writing to apply for a volunteer position at the green street clothes bank. i saw your notice on the community website.last month, i helped with another community project. one afternoon, i (13) ______ parcels when a new volunteer asked me to explain the packing process. i paused my work and answered her questions. this experience helped me communicate more clearly.your clothes bank provides free clothing for families with limited money. (14) ______. this is my main reason for applying.your notice offers two shifts: preparing clothes on thursdays from four to six, or receiving donations on fridays at the same time. my thursday course finishes at five, but i am free after three on fridays. the journey takes thirty minutes. (15) ______.the notice also asks applicants to include a completed form and a reference from a teacher. (16) ______. i can attend an interview on monday after five o'clock and begin the following week.thank you for considering my application. (17) ______. yours faithfully,le thu ha question 13.a. was preparingb. preparec. am preparingd. preparedwrite a, b, c or d: {#1}question 14.a. i want to help children practise reading at weekly story sessionsb. i hope to prepare meals for older residents who live alonec. i want to help these families obtain items they need for daily lifed. i would like to organise outdoor games for local children write a, b, c or d: {#2}question 15.a. i can therefore complete the whole thursday shift each weekb. i can therefore attend the whole friday shift each weekc. i can therefore attend both shifts from their starting timesd. i cannot therefore reach the bank before either shift finishes write a, b, c or d: {#3}question 16.a. i have enclosed the form but will provide no teacher referenceb. i have enclosed a reference instead of completing the application formc. i have enclosed both documents with this letterd. i will complete these documents only after i start volunteering write a, b, c or d: {#4}question 17.a. i suggest that you apply for a volunteer position at my schoolb. i am writing to introduce the clothes bank to your volunteersc. i have decided to withdraw before you consider my applicationd. i look forward to hearing from you write a, b, c or d: {#5}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "a",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -147,27 +147,23 @@
         {
           "index": 0,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 13
         },
         {
           "index": 1,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 2,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 3,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 4,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         }
       ],
       "selects": []
@@ -181,7 +177,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. minh: i'd love to. which performance would you like to see?b. minh: seven works for me. i'll meet you outside the centre at 6:45.c. lan: shall we go to the music show at the arts centre on saturday?d. lan: the drum group starts at seven. let's watch that performance. a. c – a – d – bb. a – c – d – bc. c – d – a – bd. b – c – a – d write a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "a",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -191,7 +187,7 @@
         {
           "index": 0,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 18
         }
       ],
       "selects": []
@@ -205,7 +201,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 19.a. an: can the judges add their scores to those votes?b. an: how does the show choose its winner?c. hoa: no. they only give comments at that stage. the singer with the most votes wins.d. hoa: the audience votes after the final performances.e. an: so the viewers make the final decision. a. b – a – d – c – eb. d – b – a – e – cc. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "d",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -214,8 +210,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         }
       ],
       "selects": []
@@ -229,7 +224,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard. a. d – a – e – b – cb. d – a – b – e – cc. a – d – e – c – bd. d – e – a – b – c write a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "a",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -238,8 +233,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         }
       ],
       "selects": []
@@ -253,7 +247,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 21.a. to help with that service regularly, i am available every saturday afternoon.b. dear sir or madam, i would like to apply for the weekend volunteer role advertised on your website.c. thank you for considering my application. yours faithfully, pham and. before beginning those saturday shifts, i can attend an interview next wednesday after school.e. the service for older residents described in the advertisement interests me because i enjoy supporting people in the community. a. b – a – e – d – cb. b – e – a – d – cc. e – b – d – a – cd. b – e – d – c – a write a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "b",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -262,8 +256,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         }
       ],
       "selects": []
@@ -277,7 +270,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers. a. d – b – a – e – cb. a – d – b – c – ec. d – a – b – e – cd. d – a – e – c – b write a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "c",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -286,8 +279,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         }
       ],
       "selects": []
@@ -301,7 +293,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. hoa: at first, i was worried. there were many boxes, and i did not understand my task.b. hoa: an experienced volunteer explained the labels and showed me where each box belonged.c. nam: you look pleased today. how was your first shift at the centre?d. nam: what helped you feel better about the task?e. hoa: with that help, i finished the work and felt much more confident.a. c – d – a – b – eb. a – c – b – d – ec. c – a – b – e – dd. c – a – d – b – ewrite a, b, c or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "d",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -310,11 +302,124 @@
       "inputs": [
         {
           "index": 0,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         }
       ],
       "selects": []
+    },
+    {
+      "id": "question-2054959-1",
+      "questionId": "question-2054959-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following notice and choose the option that best fits each numbered blank. YOUNG MUSIC MAKERS — PERFORMER INFORMATION The River Arts Centre is inviting young musicians to join its Saturday show. We welcome (1) [Blank 1] young musicians: people with a natural ability to sing or play well. Participants can sing alone or play musical (2) [Blank 2] in a group. All selected groups have agreed (3) [Blank 3] two songs. Some participants have played in public before, (4) [Blank 4] others will be on stage for the first time. Our coach will help everyone prepare. Before the show, the coach will let each group (5) [Blank 5] on the main stage during a short rehearsal. This will help performers become familiar with the space. Friends and families are welcome to attend. We hope the (6) [Blank 6] will enjoy the performances and encourage every group.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.popularB.professionalC.experiencedD.talentedÔ (2):A.stagesB.prizesC.instrumentsD.commentsÔ (3):A.performedB.performingC.performD.to performÔ (4):A.becauseB.orC.soD.butÔ (5):A.playB.to playC.playedD.playingÔ (6):A.singleB.audienceC.instrumentD.costume",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. young music makers — performer information the river arts centre is inviting young musicians to join its saturday show. we welcome (1) [blank 1] young musicians: people with a natural ability to sing or play well. participants can sing alone or play musical (2) [blank 2] in a group. all selected groups have agreed (3) [blank 3] two songs. some participants have played in public before, (4) [blank 4] others will be on stage for the first time. our coach will help everyone prepare. before the show, the coach will let each group (5) [blank 5] on the main stage during a short rehearsal. this will help performers become familiar with the space. friends and families are welcome to attend. we hope the (6) [blank 6] will enjoy the performances and encourage every group.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.popularb.professionalc.experiencedd.talentedô (2):a.stagesb.prizesc.instrumentsd.commentsô (3):a.performedb.performingc.performd.to performô (4):a.becauseb.orc.sod.butô (5):a.playb.to playc.playedd.playingô (6):a.singleb.audiencec.instrumentd.costume",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. young music makers — performer information the river arts centre is inviting young musicians to join its saturday show. we welcome (1) {#1} young musicians: people with a natural ability to sing or play well. participants can sing alone or play musical (2) {#2} in a group. all selected groups have agreed (3) {#3} two songs. some participants have played in public before, (4) {#4} others will be on stage for the first time. our coach will help everyone prepare. before the show, the coach will let each group (5) {#5} on the main stage during a short rehearsal. this will help performers become familiar with the space. friends and families are welcome to attend. we hope the (6) {#6} will enjoy the performances and encourage every group.",
+      "letter": "",
+      "answer": "talented",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "talented",
+          "exact_text": "talented",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "instruments",
+          "exact_text": "instruments",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "to perform",
+          "exact_text": "to perform",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "but",
+          "exact_text": "but",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "play",
+          "exact_text": "play",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "audience",
+          "exact_text": "audience",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2054959-2",
+      "questionId": "question-2054959-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following report and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 7 to 12. A SECOND CHANCE FOR TOYS Last weekend, our school collected toy (7) [Blank 7] from local families for a community centre. The toys would support activities for children whose families could not afford many play materials. Taking part gave us a stronger sense of (8) [Blank 8] : our work would help other people. When I reached the centre, two volunteers (9) [Blank 9] the toys. They were only halfway through the task and stopped before finishing to show me what to do. We had to be (10) [Blank 10] because damaged toys could not be included. Before leaving, we (11) [Blank 11] the finished list to the coordinator and waited while she checked it. We were (12) [Blank 12] about leaving some toys out, but we understood that the children needed safe items.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.applicantsB.donationsC.visitorsD.positionsÔ (8):A.competitionB.purposeC.interviewD.paymentÔ (9):A.sortedB.were sortingC.will sortD.sortÔ (10):A.careB.carefulC.carefulnessD.carelesslyÔ (11):A.handedB.handC.are handingD.will handÔ (12):A.excitedB.carelessC.helpfulD.disappointed",
+      "questionKey": "part 1. language in functional textsquestions 7–12read the following report and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 7 to 12. a second chance for toys last weekend, our school collected toy (7) [blank 7] from local families for a community centre. the toys would support activities for children whose families could not afford many play materials. taking part gave us a stronger sense of (8) [blank 8] : our work would help other people. when i reached the centre, two volunteers (9) [blank 9] the toys. they were only halfway through the task and stopped before finishing to show me what to do. we had to be (10) [blank 10] because damaged toys could not be included. before leaving, we (11) [blank 11] the finished list to the coordinator and waited while she checked it. we were (12) [blank 12] about leaving some toys out, but we understood that the children needed safe items.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.applicantsb.donationsc.visitorsd.positionsô (8):a.competitionb.purposec.interviewd.paymentô (9):a.sortedb.were sortingc.will sortd.sortô (10):a.careb.carefulc.carefulnessd.carelesslyô (11):a.handedb.handc.are handingd.will handô (12):a.excitedb.carelessc.helpfuld.disappointed",
+      "legacyQKey": "part 1. language in functional textsquestions 7–12read the following report and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 7 to 12. a second chance for toys last weekend, our school collected toy (7) {#1} from local families for a community centre. the toys would support activities for children whose families could not afford many play materials. taking part gave us a stronger sense of (8) {#2}: our work would help other people. when i reached the centre, two volunteers (9) {#3} the toys. they were only halfway through the task and stopped before finishing to show me what to do. we had to be (10) {#4} because damaged toys could not be included. before leaving, we (11) {#5} the finished list to the coordinator and waited while she checked it. we were (12) {#6} about leaving some toys out, but we understood that the children needed safe items.",
+      "letter": "",
+      "answer": "donations",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "donations",
+          "exact_text": "donations",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "purpose",
+          "exact_text": "purpose",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "were sorting",
+          "exact_text": "were sorting",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "careful",
+          "exact_text": "careful",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "handed",
+          "exact_text": "handed",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "disappointed",
+          "exact_text": "disappointed",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ],
+      "verified_100": true
     }
   ]
 }
