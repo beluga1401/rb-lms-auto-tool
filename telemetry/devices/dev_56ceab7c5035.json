@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Cao Nguyễn Hoàng Gia Khang",
   "last_login_user": "ins.lgk.lc-038815",
-  "updated_at": "2026-12-14 11:21:46",
+  "updated_at": "2026-12-14 11:21:50",
   "total_records": 49,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 6 - ÔN THI HK1",
       "cmid": "757241",
       "attempt_id": "1936033",
-      "score": "Đã nộp (chờ chấm)",
+      "score": "Đã hoàn thành",
       "score_pct": -1,
       "time_taken": "",
       "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1936033&cmid=757241",
-      "recorded_at": "2026-12-14 11:21:46"
+      "source": "completed_notice",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/processattempt.php",
+      "recorded_at": "2026-12-14 11:21:50"
     },
     {
       "record_key": "ins.lgk.lc-038815|gr11ex48moet|att_1936031",
