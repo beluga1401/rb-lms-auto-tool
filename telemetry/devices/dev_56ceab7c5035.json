@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Nguyễn Quang Huy",
   "last_login_user": "A002661",
-  "updated_at": "2026-12-14 21:25:30",
+  "updated_at": "2026-12-14 21:25:35",
   "total_records": 87,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 4_EXERCISES 34-48",
       "cmid": "743886",
       "attempt_id": "1936558",
-      "score": "Đã nộp (chờ chấm)",
-      "score_pct": -1,
-      "time_taken": "",
-      "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1936558&cmid=743886",
-      "recorded_at": "2026-12-14 21:25:30"
+      "score": "63.64 trên 100.00",
+      "score_pct": 63.6,
+      "time_taken": "5 giờ 38 phút",
+      "state": "Kết thúc",
+      "source": "review_page",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/review.php?attempt=1936558&cmid=743886",
+      "recorded_at": "2026-12-14 21:25:35"
     },
     {
       "record_key": "a002661|gr10ex41moet|att_1936529",
