@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 4_EXERCISES 34-48",
+    "unit_key": "session_4_exercises_34_48",
+    "quiz_title": "GR10EX41MOET",
+    "quiz_key": "gr10ex41moet",
+    "cmid": "743886",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex41moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 5,
+    "updated_at": "2026-12-14 20:04:43"
+  },
+  "answers": [
+    {
+      "id": "question-2053093-1",
+      "questionId": "question-2053093-1",
+      "questionNumber": 11,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following announcement and choose the option that best fits each numbered blank. MAKE YOUR FIRST BAND RECORDING Our studio offers recording sessions for young (1) [Blank 1] who sing or play in bands. Groups should rehearse together before arriving. The studio provides microphones, but it does not lend musical (2) [Blank 2] , so guitarists and drummers must bring their own. Before the session, each group decides (3) [Blank 3] either an original song or a cover song. Both a voice track and an instrumental track are required. One recording room is unavailable, (4) [Blank 4] the group must take turns using the remaining room. Our technician gives advice about sound, but lets the group (5) [Blank 5] its own style. A quiet song does not have to become louder simply because it is being recorded. When preparing the finished recording, think about the (6) [Blank 6] you hope to reach. The sound should suit the people who will listen to your music.",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following announcement and choose the option that best fits each numbered blank. make your first band recording our studio offers recording sessions for young (1) [blank 1] who sing or play in bands. groups should rehearse together before arriving. the studio provides microphones, but it does not lend musical (2) [blank 2] , so guitarists and drummers must bring their own. before the session, each group decides (3) [blank 3] either an original song or a cover song. both a voice track and an instrumental track are required. one recording room is unavailable, (4) [blank 4] the group must take turns using the remaining room. our technician gives advice about sound, but lets the group (5) [blank 5] its own style. a quiet song does not have to become louder simply because it is being recorded. when preparing the finished recording, think about the (6) [blank 6] you hope to reach. the sound should suit the people who will listen to your music.",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following announcement and choose the option that best fits each numbered blank. make your first band recording our studio offers recording sessions for young (1) {#1} who sing or play in bands. groups should rehearse together before arriving. the studio provides microphones, but it does not lend musical (2) {#2}, so guitarists and drummers must bring their own. before the session, each group decides (3) {#3} either an original song or a cover song. both a voice track and an instrumental track are required. one recording room is unavailable, (4) {#4} the group must take turns using the remaining room. our technician gives advice about sound, but lets the group (5) {#5} its own style. a quiet song does not have to become louder simply because it is being recorded. when preparing the finished recording, think about the (6) {#6} you hope to reach. the sound should suit the people who will listen to your music.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "musicians",
+          "exact_text": "musicians",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "instruments",
+          "exact_text": "instruments",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "choose",
+          "exact_text": "choose",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "audience",
+          "exact_text": "audience",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-2053093-2",
+      "questionId": "question-2053093-2",
+      "questionNumber": 22,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following announcement and choose the option that best fits each numbered blank. HEAR MUSIC IN TWO WAYS At the Harbour Music Weekend, visitors can hear artists (7) [Blank 7] without recorded backing. The sounds will come directly from the singers and musicians on stage. We hope (8) [Blank 8] listeners with different musical interests. You can attend a lively band performance (9) [Blank 9] choose a quieter session featuring voices and acoustic guitars. The lively show may make you (10) [Blank 10] excited, while the quieter session offers a chance to listen closely to the words of each song. The evening show is for ticket holders, (11) [Blank 11] the afternoon session is free for everyone. Please check the programme carefully before making your plans. The organisers want to create a friendly (12) [Blank 12] where visitors can talk about music between performances. Seats will be arranged in small groups rather than long rows.",
+      "questionKey": "part 1. language in functional textsquestions 7–12read the following announcement and choose the option that best fits each numbered blank. hear music in two ways at the harbour music weekend, visitors can hear artists (7) [blank 7] without recorded backing. the sounds will come directly from the singers and musicians on stage. we hope (8) [blank 8] listeners with different musical interests. you can attend a lively band performance (9) [blank 9] choose a quieter session featuring voices and acoustic guitars. the lively show may make you (10) [blank 10] excited, while the quieter session offers a chance to listen closely to the words of each song. the evening show is for ticket holders, (11) [blank 11] the afternoon session is free for everyone. please check the programme carefully before making your plans. the organisers want to create a friendly (12) [blank 12] where visitors can talk about music between performances. seats will be arranged in small groups rather than long rows.",
+      "legacyQKey": "part 1. language in functional textsquestions 7–12read the following announcement and choose the option that best fits each numbered blank. hear music in two ways at the harbour music weekend, visitors can hear artists (7) {#1} without recorded backing. the sounds will come directly from the singers and musicians on stage. we hope (8) {#2} listeners with different musical interests. you can attend a lively band performance (9) {#3} choose a quieter session featuring voices and acoustic guitars. the lively show may make you (10) {#4} excited, while the quieter session offers a chance to listen closely to the words of each song. the evening show is for ticket holders, (11) {#5} the afternoon session is free for everyone. please check the programme carefully before making your plans. the organisers want to create a friendly (12) {#6} where visitors can talk about music between performances. seats will be arranged in small groups rather than long rows.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 1,
+          "value": "to welcome",
+          "exact_text": "to welcome",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "feel",
+          "exact_text": "feel",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "atmosphere",
+          "exact_text": "atmosphere",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-2053093-4",
+      "questionId": "question-2053093-4",
+      "questionNumber": 44,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 18.a. Minh: That afternoon session would suit me. Shall we book places for it?b. Lan: How about going to the evening concert on Friday?c. Lan: Yes. I'll reserve two places for Saturday afternoon.d. Minh: I'd like to, but I have a piano lesson on Friday evening.e. Lan: Then what about the acoustic session on Saturday afternoon?A. b–e–d–a–cB. b–d–e–a–cC. d–b–a–e–cD. b–d–a–c–eWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 18.a. minh: that afternoon session would suit me. shall we book places for it?b. lan: how about going to the evening concert on friday?c. lan: yes. i'll reserve two places for saturday afternoon.d. minh: i'd like to, but i have a piano lesson on friday evening.e. lan: then what about the acoustic session on saturday afternoon?a. b–e–d–a–cb. b–d–e–a–cc. d–b–a–e–cd. b–d–a–c–ewrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 18.a. minh: that afternoon session would suit me. shall we book places for it?b. lan: how about going to the evening concert on friday?c. lan: yes. i'll reserve two places for saturday afternoon.d. minh: i'd like to, but i have a piano lesson on friday evening.e. lan: then what about the acoustic session on saturday afternoon?a. b–e–d–a–cb. b–d–e–a–cc. d–b–a–e–cd. b–d–a–c–ewrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2053093-6",
+      "questionId": "question-2053093-6",
+      "questionNumber": 66,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 20.a. The first section is quiet, with only a guitar playing a simple tune.b. The drums enter only after this voice-and-guitar passage, beginning a louder second section.c. This louder section gives the ending more energy without changing the song's hopeful message.d. The band's new single has two noticeably different sections.e. A soft voice joins that guitar before any other instrument can be heard.A. d–a–e–b–cB. d–a–b–e–cC. a–d–e–c–bD. d–e–a–b–cWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard.a. d–a–e–b–cb. d–a–b–e–cc. a–d–e–c–bd. d–e–a–b–cwrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard.a. d–a–e–b–cb. d–a–b–e–cc. a–d–e–c–bd. d–e–a–b–cwrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2053093-8",
+      "questionId": "question-2053093-8",
+      "questionNumber": 88,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 22.a. For these occasions, its performers wear long coats.b. Each coat has a coloured band that indicates the performer's role.c. We will finish our report by explaining that audience benefit.d. The traditional music group we researched performs at special community occasions.e. This link between band colour and role helps the audience identify the performers.A. d–b–a–e–cB. a–d–b–c–eC. d–a–b–e–cD. d–a–e–c–bWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers.a. d–b–a–e–cb. a–d–b–c–ec. d–a–b–e–cd. d–a–e–c–bwrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers.a. d–b–a–e–cb. a–d–b–c–ec. d–a–b–e–cd. d–a–e–c–bwrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
