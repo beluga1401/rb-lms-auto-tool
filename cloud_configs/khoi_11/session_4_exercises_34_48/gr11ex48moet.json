@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "account_name": "Văn Thiên Kim",
+    "account_name": "Student_Mobile",
     "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
     "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
     "class_key": "khoi_11",
@@ -10,12 +10,12 @@
     "quiz_title": "GR11EX48MOET",
     "quiz_key": "gr11ex48moet",
     "cmid": "746647",
-    "course_id": "4775",
-    "repo_path": "cloud_configs/khoi_11/session_4_exercises_34_48/gr11ex48moet.json",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_11\/session_4_exercises_34_48\/gr11ex48moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
+    "score_pct": 100,
     "question_count": 20,
-    "updated_at": "2026-11-27 23:36:20"
+    "updated_at": "2026-12-14 11:14:54"
   },
   "answers": [
     {
@@ -274,7 +274,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.the leaflet explains the ______ impact of open waste burning.",
       "letter": "A",
-      "rightAnswer": "environmental"
+      "rightAnswer": "environmental",
+      "verified_100": true
     },
     {
       "id": "question-1999367-11",
@@ -311,7 +312,8 @@
       "dragdrops": [],
       "legacyQKey": "choose a, b, c or d that gives the correct word form.wind and sunlight are examples of ______ energy sources.",
       "letter": "C",
-      "rightAnswer": "renewable"
+      "rightAnswer": "renewable",
+      "verified_100": true
     },
     {
       "id": "question-1999367-16",
