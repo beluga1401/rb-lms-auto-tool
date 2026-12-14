@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+    "class_key": "khoi_10",
+    "grade_num": "10",
+    "unit_name": "SESSION 5 - EXERCISES 49-63",
+    "unit_key": "session_5_exercises_49_63",
+    "quiz_title": "GR10EX56MOET",
+    "quiz_key": "gr10ex56moet",
+    "cmid": "752952",
+    "course_id": "11741",
+    "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex56moet.json",
+    "score": "100.0%",
+    "score_pct": 100,
+    "question_count": 9,
+    "updated_at": "2026-12-14 20:23:49"
+  },
+  "answers": [
+    {
+      "id": "question-2021767-1",
+      "questionId": "question-2021767-1",
+      "questionNumber": 11,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following notice and choose the option that best fits each numbered blank. YOUNG MUSIC MAKERS — PERFORMER INFORMATION The River Arts Centre is inviting young musicians to join its Saturday show. We welcome (1) [Blank 1] young musicians: people with a natural ability to sing or play well. Participants can sing alone or play musical (2) [Blank 2] in a group. All selected groups have agreed (3) [Blank 3] two songs. Some participants have played in public before, (4) [Blank 4] others will be on stage for the first time. Our coach will help everyone prepare. Before the show, the coach will let each group (5) [Blank 5] on the main stage during a short rehearsal. This will help performers become familiar with the space. Friends and families are welcome to attend. We hope the (6) [Blank 6] will enjoy the performances and encourage every group.",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. young music makers — performer information the river arts centre is inviting young musicians to join its saturday show. we welcome (1) [blank 1] young musicians: people with a natural ability to sing or play well. participants can sing alone or play musical (2) [blank 2] in a group. all selected groups have agreed (3) [blank 3] two songs. some participants have played in public before, (4) [blank 4] others will be on stage for the first time. our coach will help everyone prepare. before the show, the coach will let each group (5) [blank 5] on the main stage during a short rehearsal. this will help performers become familiar with the space. friends and families are welcome to attend. we hope the (6) [blank 6] will enjoy the performances and encourage every group.",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the option that best fits each numbered blank. young music makers — performer information the river arts centre is inviting young musicians to join its saturday show. we welcome (1) {#1} young musicians: people with a natural ability to sing or play well. participants can sing alone or play musical (2) {#2} in a group. all selected groups have agreed (3) {#3} two songs. some participants have played in public before, (4) {#4} others will be on stage for the first time. our coach will help everyone prepare. before the show, the coach will let each group (5) {#5} on the main stage during a short rehearsal. this will help performers become familiar with the space. friends and families are welcome to attend. we hope the (6) {#6} will enjoy the performances and encourage every group.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "talented",
+          "exact_text": "talented",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "instruments",
+          "exact_text": "instruments",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "to perform",
+          "exact_text": "to perform",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "but",
+          "exact_text": "but",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "play",
+          "exact_text": "play",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "audience",
+          "exact_text": "audience",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-2021767-2",
+      "questionId": "question-2021767-2",
+      "questionNumber": 22,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following report and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 7 to 12. A SECOND CHANCE FOR TOYS Last weekend, our school collected toy (7) [Blank 7] from local families for a community centre. The toys would support activities for children whose families could not afford many play materials. Taking part gave us a stronger sense of (8) [Blank 8] : our work would help other people. When I reached the centre, two volunteers (9) [Blank 9] the toys. They were only halfway through the task and stopped before finishing to show me what to do. We had to be (10) [Blank 10] because damaged toys could not be included. Before leaving, we (11) [Blank 11] the finished list to the coordinator and waited while she checked it. We were (12) [Blank 12] about leaving some toys out, but we understood that the children needed safe items.",
+      "questionKey": "part 1. language in functional textsquestions 7–12read the following report and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 7 to 12. a second chance for toys last weekend, our school collected toy (7) [blank 7] from local families for a community centre. the toys would support activities for children whose families could not afford many play materials. taking part gave us a stronger sense of (8) [blank 8] : our work would help other people. when i reached the centre, two volunteers (9) [blank 9] the toys. they were only halfway through the task and stopped before finishing to show me what to do. we had to be (10) [blank 10] because damaged toys could not be included. before leaving, we (11) [blank 11] the finished list to the coordinator and waited while she checked it. we were (12) [blank 12] about leaving some toys out, but we understood that the children needed safe items.",
+      "legacyQKey": "part 1. language in functional textsquestions 7–12read the following report and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 7 to 12. a second chance for toys last weekend, our school collected toy (7) {#1} from local families for a community centre. the toys would support activities for children whose families could not afford many play materials. taking part gave us a stronger sense of (8) {#2}: our work would help other people. when i reached the centre, two volunteers (9) {#3} the toys. they were only halfway through the task and stopped before finishing to show me what to do. we had to be (10) {#4} because damaged toys could not be included. before leaving, we (11) {#5} the finished list to the coordinator and waited while she checked it. we were (12) {#6} about leaving some toys out, but we understood that the children needed safe items.",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "donations",
+          "exact_text": "donations",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "purpose",
+          "exact_text": "purpose",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "were sorting",
+          "exact_text": "were sorting",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "careful",
+          "exact_text": "careful",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "handed",
+          "exact_text": "handed",
+          "isCorrect": true
+        },
+        {
+          "index": 5,
+          "value": "disappointed",
+          "exact_text": "disappointed",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "question-2021767-3",
+      "questionId": "question-2021767-3",
+      "questionNumber": 33,
+      "question": "PART 2. LETTER COMPLETIONQuestions 13–17Read the following application letter and mark the letter A, B, C or D to indicate the option that best fits each numbered blank from 13 to 17.Dear Sir or Madam, I am writing to apply for a volunteer position at the Green Street Clothes Bank. I saw your notice on the community website.Last month, I helped with another community project. One afternoon, I (13) ______ parcels when a new volunteer asked me to explain the packing process. I paused my work and answered her questions. This experience helped me communicate more clearly.Your clothes bank provides free clothing for families with limited money. (14) ______. This is my main reason for applying.Your notice offers two shifts: preparing clothes on Thursdays from four to six, or receiving donations on Fridays at the same time. My Thursday course finishes at five, but I am free after three on Fridays. The journey takes thirty minutes. (15) ______.The notice also asks applicants to include a completed form and a reference from a teacher. (16) ______. I can attend an interview on Monday after five o'clock and begin the following week.Thank you for considering my application. (17) ______. Yours faithfully,Le Thu Ha Question 13.A. was preparingB. prepareC. am preparingD. preparedWrite A, B, C or D: [Blank 13] Question 14.A. I want to help children practise reading at weekly story sessionsB. I hope to prepare meals for older residents who live aloneC. I want to help these families obtain items they need for daily lifeD. I would like to organise outdoor games for local children Write A, B, C or D: [Blank 2] Question 15.A. I can therefore complete the whole Thursday shift each weekB. I can therefore attend the whole Friday shift each weekC. I can therefore attend both shifts from their starting timesD. I cannot therefore reach the bank before either shift finishes Write A, B, C or D: [Blank 3] Question 16.A. I have enclosed the form but will provide no teacher referenceB. I have enclosed a reference instead of completing the application formC. I have enclosed both documents with this letterD. I will complete these documents only after I start volunteering Write A, B, C or D: [Blank 4] Question 17.A. I suggest that you apply for a volunteer position at my schoolB. I am writing to introduce the clothes bank to your volunteersC. I have decided to withdraw before you consider my applicationD. I look forward to hearing from you Write A, B, C or D: [Blank 5]",
+      "questionKey": "part 2. letter completionquestions 13–17read the following application letter and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17.dear sir or madam, i am writing to apply for a volunteer position at the green street clothes bank. i saw your notice on the community website.last month, i helped with another community project. one afternoon, i (13) ______ parcels when a new volunteer asked me to explain the packing process. i paused my work and answered her questions. this experience helped me communicate more clearly.your clothes bank provides free clothing for families with limited money. (14) ______. this is my main reason for applying.your notice offers two shifts: preparing clothes on thursdays from four to six, or receiving donations on fridays at the same time. my thursday course finishes at five, but i am free after three on fridays. the journey takes thirty minutes. (15) ______.the notice also asks applicants to include a completed form and a reference from a teacher. (16) ______. i can attend an interview on monday after five o'clock and begin the following week.thank you for considering my application. (17) ______. yours faithfully,le thu ha question 13.a. was preparingb. preparec. am preparingd. preparedwrite a, b, c or d: [blank 13] question 14.a. i want to help children practise reading at weekly story sessionsb. i hope to prepare meals for older residents who live alonec. i want to help these families obtain items they need for daily lifed. i would like to organise outdoor games for local children write a, b, c or d: [blank 2] question 15.a. i can therefore complete the whole thursday shift each weekb. i can therefore attend the whole friday shift each weekc. i can therefore attend both shifts from their starting timesd. i cannot therefore reach the bank before either shift finishes write a, b, c or d: [blank 3] question 16.a. i have enclosed the form but will provide no teacher referenceb. i have enclosed a reference instead of completing the application formc. i have enclosed both documents with this letterd. i will complete these documents only after i start volunteering write a, b, c or d: [blank 4] question 17.a. i suggest that you apply for a volunteer position at my schoolb. i am writing to introduce the clothes bank to your volunteersc. i have decided to withdraw before you consider my applicationd. i look forward to hearing from you write a, b, c or d: [blank 5]",
+      "legacyQKey": "part 2. letter completionquestions 13–17read the following application letter and mark the letter a, b, c or d to indicate the option that best fits each numbered blank from 13 to 17.dear sir or madam, i am writing to apply for a volunteer position at the green street clothes bank. i saw your notice on the community website.last month, i helped with another community project. one afternoon, i (13) ______ parcels when a new volunteer asked me to explain the packing process. i paused my work and answered her questions. this experience helped me communicate more clearly.your clothes bank provides free clothing for families with limited money. (14) ______. this is my main reason for applying.your notice offers two shifts: preparing clothes on thursdays from four to six, or receiving donations on fridays at the same time. my thursday course finishes at five, but i am free after three on fridays. the journey takes thirty minutes. (15) ______.the notice also asks applicants to include a completed form and a reference from a teacher. (16) ______. i can attend an interview on monday after five o'clock and begin the following week.thank you for considering my application. (17) ______. yours faithfully,le thu ha question 13.a. was preparingb. preparec. am preparingd. preparedwrite a, b, c or d: {#1}question 14.a. i want to help children practise reading at weekly story sessionsb. i hope to prepare meals for older residents who live alonec. i want to help these families obtain items they need for daily lifed. i would like to organise outdoor games for local children write a, b, c or d: {#2}question 15.a. i can therefore complete the whole thursday shift each weekb. i can therefore attend the whole friday shift each weekc. i can therefore attend both shifts from their starting timesd. i cannot therefore reach the bank before either shift finishes write a, b, c or d: {#3}question 16.a. i have enclosed the form but will provide no teacher referenceb. i have enclosed a reference instead of completing the application formc. i have enclosed both documents with this letterd. i will complete these documents only after i start volunteering write a, b, c or d: {#4}question 17.a. i suggest that you apply for a volunteer position at my schoolb. i am writing to introduce the clothes bank to your volunteersc. i have decided to withdraw before you consider my applicationd. i look forward to hearing from you write a, b, c or d: {#5}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "b",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "c",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "d",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-4",
+      "questionId": "question-2021767-4",
+      "questionNumber": 44,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 18.a. Minh: I'd love to. Which performance would you like to see?b. Minh: Seven works for me. I'll meet you outside the centre at 6:45.c. Lan: Shall we go to the music show at the arts centre on Saturday?d. Lan: The drum group starts at seven. Let's watch that performance. A. c – a – d – bB. a – c – d – bC. c – d – a – bD. b – c – a – d Write A, B, C or D – [Blank 18]",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. minh: i'd love to. which performance would you like to see?b. minh: seven works for me. i'll meet you outside the centre at 6:45.c. lan: shall we go to the music show at the arts centre on saturday?d. lan: the drum group starts at seven. let's watch that performance. a. c – a – d – bb. a – c – d – bc. c – d – a – bd. b – c – a – d write a, b, c or d – [blank 18]",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. minh: i'd love to. which performance would you like to see?b. minh: seven works for me. i'll meet you outside the centre at 6:45.c. lan: shall we go to the music show at the arts centre on saturday?d. lan: the drum group starts at seven. let's watch that performance. a. c – a – d – bb. a – c – d – bc. c – d – a – bd. b – c – a – d write a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-5",
+      "questionId": "question-2021767-5",
+      "questionNumber": 55,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 19.a. An: Can the judges add their scores to those votes?b. An: How does the show choose its winner?c. Hoa: No. They only give comments at that stage. The singer with the most votes wins.d. Hoa: The audience votes after the final performances.e. An: So the viewers make the final decision. A. b – a – d – c – eB. d – b – a – e – cC. b – d – c – a – eD. b – d – a – c – eWrite A, B, C or D – [Blank 19]",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 19.a. an: can the judges add their scores to those votes?b. an: how does the show choose its winner?c. hoa: no. they only give comments at that stage. the singer with the most votes wins.d. hoa: the audience votes after the final performances.e. an: so the viewers make the final decision. a. b – a – d – c – eb. d – b – a – e – cc. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d – [blank 19]",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 19.a. an: can the judges add their scores to those votes?b. an: how does the show choose its winner?c. hoa: no. they only give comments at that stage. the singer with the most votes wins.d. hoa: the audience votes after the final performances.e. an: so the viewers make the final decision. a. b – a – d – c – eb. d – b – a – e – cc. b – d – c – a – ed. b – d – a – c – ewrite a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-6",
+      "questionId": "question-2021767-6",
+      "questionNumber": 66,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 20.a. The first section is quiet, with only a guitar playing a simple tune.b. The drums enter only after this voice-and-guitar passage, beginning a louder second section.c. This louder section gives the ending more energy without changing the song's hopeful message.d. The band's new single has two noticeably different sections.e. A soft voice joins that guitar before any other instrument can be heard. A. d – a – e – b – cB. d – a – b – e – cC. a – d – e – c – bD. d – e – a – b – c Write A, B, C or D – [Blank 20]",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard. a. d – a – e – b – cb. d – a – b – e – cc. a – d – e – c – bd. d – e – a – b – c write a, b, c or d – [blank 20]",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard. a. d – a – e – b – cb. d – a – b – e – cc. a – d – e – c – bd. d – e – a – b – c write a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "a",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-7",
+      "questionId": "question-2021767-7",
+      "questionNumber": 77,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 21.a. To help with that service regularly, I am available every Saturday afternoon.b. Dear Sir or Madam, I would like to apply for the weekend volunteer role advertised on your website.c. Thank you for considering my application. Yours faithfully, Pham And. Before beginning those Saturday shifts, I can attend an interview next Wednesday after school.e. The service for older residents described in the advertisement interests me because I enjoy supporting people in the community. A. b – a – e – d – cB. b – e – a – d – cC. e – b – d – a – cD. b – e – d – c – a Write A, B, C or D – [Blank 21]",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 21.a. to help with that service regularly, i am available every saturday afternoon.b. dear sir or madam, i would like to apply for the weekend volunteer role advertised on your website.c. thank you for considering my application. yours faithfully, pham and. before beginning those saturday shifts, i can attend an interview next wednesday after school.e. the service for older residents described in the advertisement interests me because i enjoy supporting people in the community. a. b – a – e – d – cb. b – e – a – d – cc. e – b – d – a – cd. b – e – d – c – a write a, b, c or d – [blank 21]",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 21.a. to help with that service regularly, i am available every saturday afternoon.b. dear sir or madam, i would like to apply for the weekend volunteer role advertised on your website.c. thank you for considering my application. yours faithfully, pham and. before beginning those saturday shifts, i can attend an interview next wednesday after school.e. the service for older residents described in the advertisement interests me because i enjoy supporting people in the community. a. b – a – e – d – cb. b – e – a – d – cc. e – b – d – a – cd. b – e – d – c – a write a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "b",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-8",
+      "questionId": "question-2021767-8",
+      "questionNumber": 88,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 22.a. For these occasions, its performers wear long coats.b. Each coat has a coloured band that indicates the performer's role.c. We will finish our report by explaining that audience benefit.d. The traditional music group we researched performs at special community occasions.e. This link between band colour and role helps the audience identify the performers. A. d – b – a – e – cB. a – d – b – c – eC. d – a – b – e – cD. d – a – e – c – b Write A, B, C or D – [Blank 22]",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers. a. d – b – a – e – cb. a – d – b – c – ec. d – a – b – e – cd. d – a – e – c – b write a, b, c or d – [blank 22]",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers. a. d – b – a – e – cb. a – d – b – c – ec. d – a – b – e – cd. d – a – e – c – b write a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2021767-9",
+      "questionId": "question-2021767-9",
+      "questionNumber": 99,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text. Question 18.a. Hoa: At first, I was worried. There were many boxes, and I did not understand my task.b. Hoa: An experienced volunteer explained the labels and showed me where each box belonged.c. Nam: You look pleased today. How was your first shift at the centre?d. Nam: What helped you feel better about the task?e. Hoa: With that help, I finished the work and felt much more confident.A. c – d – a – b – eB. a – c – b – d – eC. c – a – b – e – dD. c – a – d – b – eWrite A, B, C or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. hoa: at first, i was worried. there were many boxes, and i did not understand my task.b. hoa: an experienced volunteer explained the labels and showed me where each box belonged.c. nam: you look pleased today. how was your first shift at the centre?d. nam: what helped you feel better about the task?e. hoa: with that help, i finished the work and felt much more confident.a. c – d – a – b – eb. a – c – b – d – ec. c – a – b – e – dd. c – a – d – b – ewrite a, b, c or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text. question 18.a. hoa: at first, i was worried. there were many boxes, and i did not understand my task.b. hoa: an experienced volunteer explained the labels and showed me where each box belonged.c. nam: you look pleased today. how was your first shift at the centre?d. nam: what helped you feel better about the task?e. hoa: with that help, i finished the work and felt much more confident.a. c – d – a – b – eb. a – c – b – d – ec. c – a – b – e – dd. c – a – d – b – ewrite a, b, c or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "d",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
