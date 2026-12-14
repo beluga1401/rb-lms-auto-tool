@@ -12,10 +12,10 @@
     "cmid": "746643",
     "course_id": "11741",
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex49moet.json",
-    "score": "100.0%",
+    "score": "100.00 trên 100.00",
     "score_pct": 100,
     "question_count": 13,
-    "updated_at": "2026-12-14 21:36:14"
+    "updated_at": "2026-12-14 21:51:22"
   },
   "answers": [
     {
@@ -25,7 +25,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Mai ________ money for a laptop since June, and she is still adding to her savings.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.mai ________ money for a laptop since june, and she is still adding to her savings.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.mai ________ money for a laptop since june, and she is still adding to her savings.",
-      "letter": "D",
+      "letter": "B",
       "letters": [
         "D"
       ],
@@ -47,7 +47,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The students have just ________ an experiment and are discussing its results.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the students have just ________ an experiment and are discussing its results.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the students have just ________ an experiment and are discussing its results.",
-      "letter": "C",
+      "letter": "B",
       "letters": [
         "C"
       ],
@@ -69,7 +69,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Our group has worked on the device ________ two weeks and is still preparing the presentation.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.our group has worked on the device ________ two weeks and is still preparing the presentation.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.our group has worked on the device ________ two weeks and is still preparing the presentation.",
-      "letter": "C",
+      "letter": "B",
       "letters": [
         "C"
       ],
@@ -91,7 +91,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.My laptop ________ working, so I cannot open the educational app now.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.my laptop ________ working, so i cannot open the educational app now.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.my laptop ________ working, so i cannot open the educational app now.",
-      "letter": "C",
+      "letter": "B",
       "letters": [
         "C"
       ],
@@ -157,7 +157,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Before writing their report, students finished ________ the device in the laboratory.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.before writing their report, students finished ________ the device in the laboratory.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.before writing their report, students finished ________ the device in the laboratory.",
-      "letter": "A",
+      "letter": "B",
       "letters": [
         "A"
       ],
@@ -179,7 +179,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The group wants ________ the room size before planning its demonstration.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the group wants ________ the room size before planning its demonstration.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the group wants ________ the room size before planning its demonstration.",
-      "letter": "C",
+      "letter": "B",
       "letters": [
         "C"
       ],
@@ -201,7 +201,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.Lan decided ________ the hardware information before choosing a laptop.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.lan decided ________ the hardware information before choosing a laptop.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.lan decided ________ the hardware information before choosing a laptop.",
-      "letter": "A",
+      "letter": "C",
       "letters": [
         "A"
       ],
@@ -223,7 +223,7 @@
       "question": "Choose the option that completes each sentence correctly. Use the time information and controlling verb.The educational app allows students ________ English through short exercises.",
       "questionKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the educational app allows students ________ english through short exercises.",
       "legacyQKey": "choose the option that completes each sentence correctly. use the time information and controlling verb.the educational app allows students ________ english through short exercises.",
-      "letter": "C",
+      "letter": "D",
       "letters": [
         "C"
       ],
@@ -247,7 +247,7 @@
       "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. batteryb. processorc. programd. screenwrite a, b, c or d: {#1} question 2a. learnb. learnedc. learnsd. learning write a, b, c or d: {#2} question 3a. howeverb. thereforec. similarlyd. otherwise write a, b, c or d: {#3}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "c",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -257,17 +257,17 @@
         {
           "index": 0,
           "value": "c",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 1,
           "value": "d",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 2,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 2
         }
       ],
       "selects": []
@@ -281,7 +281,7 @@
       "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. itb. theyc. hed. this write a, b, c or d: {#1} question 2a. atb. fromc. ford. to write a, b, c or d: {#2} question 3a. bookedb. bookc. bookingd. bookswrite a, b, c or d: {#3}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "b",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -291,17 +291,17 @@
         {
           "index": 0,
           "value": "b",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 1,
           "value": "d",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 2,
           "value": "c",
-          "isCorrect": true
+          "questionNumber": 2
         }
       ],
       "selects": []
@@ -315,7 +315,7 @@
       "legacyQKey": "choose the best option a, b, c or d for each gap. question 1a. have preparedb. has preparedc. have prepared. have preparing write a, b, c or d: {#1} question 2a. processorb. timerc. batteryd. button write a, b, c or d: {#2} question 3a. operating instructionsb. technical measurementsc. tested resultsd. basic information write a, b, c or d: {#3} question 4a. prepareb. to preparec. preparingd. prepared write a, b, c or d: {#4}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "a",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -325,22 +325,21 @@
         {
           "index": 0,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 1,
           "value": "b",
-          "isCorrect": true
+          "questionNumber": 1
         },
         {
           "index": 2,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 3,
           "value": "c",
-          "isCorrect": true
+          "questionNumber": 3
         }
       ],
       "selects": []
