@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 20:23:40",
-  "total_configs": 151,
+  "updated_at": "2026-12-14 20:23:49",
+  "total_configs": 152,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -2719,6 +2719,24 @@
       "score_pct": 100,
       "question_count": 8,
       "updated_at": "2026-12-14 20:23:40"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 10 (LGK LC-Lớp 10XH (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 10XH (2026-2027)",
+      "class_key": "khoi_10",
+      "grade_num": "10",
+      "unit_name": "SESSION 5 - EXERCISES 49-63",
+      "unit_key": "session_5_exercises_49_63",
+      "quiz_title": "GR10EX56MOET",
+      "quiz_key": "gr10ex56moet",
+      "cmid": "752952",
+      "course_id": "11741",
+      "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex56moet.json",
+      "score": "100.0%",
+      "score_pct": 100,
+      "question_count": 9,
+      "updated_at": "2026-12-14 20:23:49"
     }
   ]
 }
