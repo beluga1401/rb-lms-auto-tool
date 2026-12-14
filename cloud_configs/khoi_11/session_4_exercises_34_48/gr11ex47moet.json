@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "account_name": "Văn Thiên Kim",
+    "account_name": "Student_Mobile",
     "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
     "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
     "class_key": "khoi_11",
@@ -10,12 +10,12 @@
     "quiz_title": "GR11EX47MOET",
     "quiz_key": "gr11ex47moet",
     "cmid": "746646",
-    "course_id": "4775",
-    "repo_path": "cloud_configs/khoi_11/session_4_exercises_34_48/gr11ex47moet.json",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_11\/session_4_exercises_34_48\/gr11ex47moet.json",
     "score": "100.00 trên 100.00",
-    "score_pct": 100.0,
-    "question_count": 43,
-    "updated_at": "2026-11-27 23:34:54"
+    "score_pct": 100,
+    "question_count": 27,
+    "updated_at": "2026-12-14 11:14:27"
   },
   "answers": [
     {
@@ -74,7 +74,8 @@
       "questionNumber": 1,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "b",
@@ -142,7 +143,8 @@
       "questionNumber": 2,
       "selects": [],
       "rightAnswer": "",
-      "dragdrops": []
+      "dragdrops": [],
+      "verified_100": true
     },
     {
       "answer": "substances released into the air",
@@ -160,7 +162,8 @@
       "selects": [],
       "rightAnswer": "substances released into the air",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Climate experts discussed ways to reduce emissions from human activities."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Climate experts discussed ways to reduce emissions from human activities.",
+      "verified_100": true
     },
     {
       "answer": "the clearing or removal of forest cover",
@@ -178,7 +181,8 @@
       "selects": [],
       "rightAnswer": "the clearing or removal of forest cover",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The report linked deforestation to the loss of large wooded areas."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The report linked deforestation to the loss of large wooded areas.",
+      "verified_100": true
     },
     {
       "answer": "replenished naturally rather than permanently used up",
@@ -196,7 +200,8 @@
       "selects": [],
       "rightAnswer": "replenished naturally rather than permanently used up",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Wind and sunlight are described as renewable energy sources."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Wind and sunlight are described as renewable energy sources.",
+      "verified_100": true
     },
     {
       "answer": "a gas that retains heat in the atmosphere",
@@ -214,7 +219,8 @@
       "selects": [],
       "rightAnswer": "a gas that retains heat in the atmosphere",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Methane is a greenhouse gas that contributes to warming."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Methane is a greenhouse gas that contributes to warming.",
+      "verified_100": true
     },
     {
       "answer": "the greenhouse gas emissions associated with their activities",
@@ -232,7 +238,8 @@
       "selects": [],
       "rightAnswer": "the greenhouse gas emissions associated with their activities",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Walking instead of driving short distances can help reduce a person’s carbon footprint."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Walking instead of driving short distances can help reduce a person’s carbon footprint.",
+      "verified_100": true
     },
     {
       "answer": "allow it to enter the surrounding air",
@@ -250,7 +257,8 @@
       "selects": [],
       "rightAnswer": "allow it to enter the surrounding air",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Burning carbon-based fuels can release carbon dioxide."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Burning carbon-based fuels can release carbon dioxide.",
+      "verified_100": true
     },
     {
       "answer": "an uncontrolled fire spreading through natural vegetation",
@@ -268,7 +276,8 @@
       "selects": [],
       "rightAnswer": "an uncontrolled fire spreading through natural vegetation",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. A wildfire spread through a natural area during the dry weather."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. A wildfire spread through a natural area during the dry weather.",
+      "verified_100": true
     },
     {
       "answer": "unwanted plant material left after harvesting",
@@ -286,7 +295,8 @@
       "selects": [],
       "rightAnswer": "unwanted plant material left after harvesting",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Farmers discussed alternatives to burning crop waste after the harvest."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Farmers discussed alternatives to burning crop waste after the harvest.",
+      "verified_100": true
     },
     {
       "answer": "the process through which atmospheric gases retain heat",
@@ -304,7 +314,8 @@
       "selects": [],
       "rightAnswer": "the process through which atmospheric gases retain heat",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The greenhouse effect helps explain how gases keep some heat from escaping into space."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The greenhouse effect helps explain how gases keep some heat from escaping into space.",
+      "verified_100": true
     },
     {
       "answer": "fine black particles produced by burning",
@@ -322,7 +333,8 @@
       "selects": [],
       "rightAnswer": "fine black particles produced by burning",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The students noticed soot around a stove that burned wood."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The students noticed soot around a stove that burned wood.",
+      "verified_100": true
     },
     {
       "answer": "be exhausted with none remaining",
@@ -340,7 +352,8 @@
       "selects": [],
       "rightAnswer": "be exhausted with none remaining",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The group bought more paper before its leaflet supplies could run out."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The group bought more paper before its leaflet supplies could run out.",
+      "verified_100": true
     },
     {
       "answer": "the layer of gases around the planet",
@@ -358,7 +371,8 @@
       "selects": [],
       "rightAnswer": "the layer of gases around the planet",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Greenhouse gases are found in the atmosphere surrounding Earth."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Greenhouse gases are found in the atmosphere surrounding Earth.",
+      "verified_100": true
     },
     {
       "answer": "the effect of an activity on the natural world",
@@ -376,7 +390,8 @@
       "selects": [],
       "rightAnswer": "the effect of an activity on the natural world",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The group considered the environmental impact of clearing land for farming."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The group considered the environmental impact of clearing land for farming.",
+      "verified_100": true
     },
     {
       "answer": "a fuel formed from ancient living material",
@@ -394,7 +409,8 @@
       "selects": [],
       "rightAnswer": "a fuel formed from ancient living material",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Coal is a fossil fuel used to produce energy."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. Coal is a fossil fuel used to produce energy.",
+      "verified_100": true
     },
     {
       "answer": "a long-term rise in Earth's average temperature",
@@ -412,7 +428,8 @@
       "selects": [],
       "rightAnswer": "a long-term rise in Earth's average temperature",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The class presentation described global warming as a long-term change affecting the whole planet."
+      "questionRaw": "Choose A, B, C or D that is closest in meaning to the bold word or phrase. The class presentation described global warming as a long-term change affecting the whole planet.",
+      "verified_100": true
     },
     {
       "answer": "restoring lost forest cover through tree planting",
@@ -430,7 +447,8 @@
       "selects": [],
       "rightAnswer": "restoring lost forest cover through tree planting",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The report describes deforestation, in which land loses its forest cover."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The report describes deforestation, in which land loses its forest cover.",
+      "verified_100": true
     },
     {
       "answer": "retain it within a container",
@@ -448,7 +466,8 @@
       "selects": [],
       "rightAnswer": "retain it within a container",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The diagram shows how an activity can release gas into the atmosphere."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The diagram shows how an activity can release gas into the atmosphere.",
+      "verified_100": true
     },
     {
       "answer": "increase greenhouse gas emissions",
@@ -466,7 +485,8 @@
       "selects": [],
       "rightAnswer": "increase greenhouse gas emissions",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The group proposed actions to reduce greenhouse gas emissions."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The group proposed actions to reduce greenhouse gas emissions.",
+      "verified_100": true
     },
     {
       "answer": "cool it down",
@@ -484,7 +504,8 @@
       "selects": [],
       "rightAnswer": "cool it down",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The stove can heat up the surrounding air."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The stove can heat up the surrounding air.",
+      "verified_100": true
     },
     {
       "answer": "freeze",
@@ -502,7 +523,8 @@
       "selects": [],
       "rightAnswer": "freeze",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Higher temperatures can cause ice to melt."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Higher temperatures can cause ice to melt.",
+      "verified_100": true
     },
     {
       "answer": "damage the forests",
@@ -520,7 +542,8 @@
       "selects": [],
       "rightAnswer": "damage the forests",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Local people discussed how to protect the forests."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Local people discussed how to protect the forests.",
+      "verified_100": true
     },
     {
       "answer": "allow global warming to increase without restriction",
@@ -538,7 +561,8 @@
       "selects": [],
       "rightAnswer": "allow global warming to increase without restriction",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The conference discussion focused on efforts to limit global warming."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The conference discussion focused on efforts to limit global warming.",
+      "verified_100": true
     },
     {
       "answer": "inequality between the amounts",
@@ -556,7 +580,8 @@
       "selects": [],
       "rightAnswer": "inequality between the amounts",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The diagram shows a balance: the amount entering equals the amount leaving."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The diagram shows a balance: the amount entering equals the amount leaving.",
+      "verified_100": true
     },
     {
       "answer": "replenish",
@@ -574,7 +599,8 @@
       "selects": [],
       "rightAnswer": "replenish",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Continued consumption can use up the available fuel supply."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. Continued consumption can use up the available fuel supply.",
+      "verified_100": true
     },
     {
       "answer": "non-renewable",
@@ -592,7 +618,8 @@
       "selects": [],
       "rightAnswer": "non-renewable",
       "dragdrops": [],
-      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The leaflet encourages the use of renewable energy sources."
+      "questionRaw": "Choose A, B, C or D that is OPPOSITE in meaning to the bold word or phrase. The leaflet encourages the use of renewable energy sources.",
+      "verified_100": true
     }
   ]
 }
