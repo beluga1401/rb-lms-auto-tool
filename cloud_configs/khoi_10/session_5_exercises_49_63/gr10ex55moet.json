@@ -12,10 +12,10 @@
     "cmid": "750009",
     "course_id": "11741",
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex55moet.json",
-    "score": "100.0%",
+    "score": "100.00 trên 100.00",
     "score_pct": 100,
     "question_count": 2,
-    "updated_at": "2026-12-14 21:37:28"
+    "updated_at": "2026-12-14 21:55:51"
   },
   "answers": [
     {
@@ -27,7 +27,7 @@
       "legacyQKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 23. the word \"reliable\" in paragraph 2 is closest in meaning to ______.a. immediateb. dependablec. automaticd. detailedwrite a, b, c, or d - {#1} question 24. the word \"them\" in paragraph 2 refers to ______.a. reception staffb. school activitiesc. similar questionsd. borrowed equipmentwrite a, b, c, or d - {#2} question 25. when does a staff member regularly check the arrangements and update helphub?a. only after the reception desk closes.b. whenever each student types a question.c. at the end of each school week.d. at nine o'clock on each school day.write a, b, c, or d - {#3} question 26. which statement is not supported by the passage?a. students can access helphub without using their own phones.b. helphub automatically discovers changes that staff have not entered.c. staff check students' suggestions before adding the information.d. helphub sends questions beyond its information list to reception.write a, b, c, or d - {#4} question 27. which sentence best expresses the meaning of the school's message about unexpected replies?a. unusual replies should be checked with a person.b. only replies about room changes need human checking.c. unexpected replies should be checked against an earlier chatbot answer.d. staff should check a reply only after several students report it.write a, b, c, or d - {#5} question 28. what is the main purpose of paragraph 3?a. to describe how students access the chatbotb. to explain why an answer can become out of datec. to explain how the chatbot handles questions outside its listd. to describe how staff check students' suggestionswrite a, b, c, or d - {#6} question 29. a student sees a new notice saying that equipment collection ends at noon, but helphub says two o'clock. the student plans to arrive at one. which action best applies the school's approach?a. assume the chatbot is correct because its reply is automatic.b. check with reception staff before relying on the reply.c. arrive at one because helphub gives the later closing time.d. repeat the question until the chatbot changes the collection time.write a, b, c, or d - {#7} question 30. which is the best title for the passage?a. how students keep school meeting rooms in good conditionb. why a school chatbot can replace every human decisionc. a school chatbot: useful information with human supportd. a school chatbot designed mainly to collect student suggestionswrite a, b, c, or d - {#8}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "b",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -37,42 +37,35 @@
         {
           "index": 0,
           "value": "b",
-          "isCorrect": true
+          "questionNumber": 23
         },
         {
           "index": 1,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 2,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 3,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 4,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 5,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 6,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 7,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         }
       ],
       "selects": []
@@ -86,7 +79,7 @@
       "legacyQKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 31. the word \"smoothly\" in paragraph 3 is closest in meaning to ______.a. with fewer programsb. with less storagec. with fewer difficultiesd. with lower priceswrite a, b, c, or d - {#1} question 32. the phrase \"that group's problem\" in paragraph 2 refers to ______.a. the third group's difficulty finding old filesb. the yearbook group's lack of storage spacec. the presentation group's slow program switchingd. the school's limited budget for hardware upgradeswrite a, b, c, or d - {#2} question 33. how much ram did the computer have after the ram upgrade?a. 512 gbb. 8 gbc. 256 gbd. 16 gbwrite a, b, c, or d - {#3} question 34. a group has moved its large files to a separate drive, so its computer now has plenty of storage space. switching between three open programs is still slow. which next step best follows the club's findings?a. keep using one program because storage has increased.b. increase storage again because it controls open programs.c. consider more ram to support the programs running together.d. rename folders because labels improve program-switching performance.write a, b, c, or d - {#4} question 35. which statement is not supported by the passage?a. every difficulty required both ram and storage upgrades.b. clear folder names helped one group find existing files.c. the storage upgrade did not improve the three-program performance.d. the ram upgrade left the amount of storage unchanged.write a, b, c, or d - {#5} question 36. where does the following sentence best fit?the members wondered whether this extra storage could also improve performance with open programs.a. [i]b. [ii]c. [iii]d. [iv]write a, b, c, or d - {#6} question 37. what is the main purpose of the final paragraph?a. to explain how students' difficulties were first observedb. to explain recommendations and the need to check their resultsc. to describe how the two upgrades performed during testingd. to explain how folder names solved one group's problemwrite a, b, c, or d - {#7} question 38. a new group wants to save a large collection of photos and use three programs together. its computer already runs those programs smoothly, but cannot save the whole collection. the school can fund one change. which choice best follows the findings?a. increase storage to make room for the whole collection.b. increase ram because the collection contains many photographs.c. rename folders because this creates room for more photographs.d. replace the programs because they cannot run smoothly together.write a, b, c, or d - {#8} question 39. which sentence best summarises the passage?a. the club bought identical upgrades because all students had reported similar difficulties.b. the club identified different problems and matched each with an appropriate response.c. the club increased storage on every computer to make open programs run faster.d. the club replaced the computers before checking whether simpler changes could help.write a, b, c, or d - {#9} question 40. another group receives a ram upgrade, but its recorded tests show that the original difficulty remains. which next step best follows the club's approach?a. repeat the earlier ram upgrade before reviewing the recorded tasks.b. switch to a storage upgrade because the ram upgrade did not help.c. judge success by the new ram amount rather than the recorded results.d. recheck the task and its cause before paying for another upgrade.write a, b, c, or d - {#10}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "c",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -95,53 +88,44 @@
       "inputs": [
         {
           "index": 0,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 1,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 2,
           "value": "d",
-          "isCorrect": true
+          "questionNumber": 33
         },
         {
           "index": 3,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 4,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 5,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 6,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 7,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 8,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 9,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         }
       ],
       "selects": []
