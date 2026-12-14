@@ -12,10 +12,10 @@
     "cmid": "743886",
     "course_id": "11741",
     "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex41moet.json",
-    "score": "100.0%",
+    "score": "100.00 trên 100.00",
     "score_pct": 100,
-    "question_count": 8,
-    "updated_at": "2026-12-14 21:34:52"
+    "question_count": 10,
+    "updated_at": "2026-12-14 21:39:52"
   },
   "answers": [
     {
@@ -137,7 +137,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 18.a. minh: that afternoon session would suit me. shall we book places for it?b. lan: how about going to the evening concert on friday?c. lan: yes. i'll reserve two places for saturday afternoon.d. minh: i'd like to, but i have a piano lesson on friday evening.e. lan: then what about the acoustic session on saturday afternoon?a. b–e–d–a–cb. b–d–e–a–cc. d–b–a–e–cd. b–d–a–c–ewrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "B",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -146,8 +146,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "B",
-          "isCorrect": true
+          "value": "B"
         }
       ],
       "selects": []
@@ -161,7 +160,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 20.a. the first section is quiet, with only a guitar playing a simple tune.b. the drums enter only after this voice-and-guitar passage, beginning a louder second section.c. this louder section gives the ending more energy without changing the song's hopeful message.d. the band's new single has two noticeably different sections.e. a soft voice joins that guitar before any other instrument can be heard.a. d–a–e–b–cb. d–a–b–e–cc. a–d–e–c–bd. d–e–a–b–cwrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "A",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -170,8 +169,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "A",
-          "isCorrect": true
+          "value": "A"
         }
       ],
       "selects": []
@@ -185,7 +183,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers.a. d–b–a–e–cb. a–d–b–c–ec. d–a–b–e–cd. d–a–e–c–bwrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "C",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -194,8 +192,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "C",
-          "isCorrect": true
+          "value": "C"
         }
       ],
       "selects": []
@@ -209,7 +206,7 @@
       "legacyQKey": "part 2. passage completionquestions 13–17read the following passage and choose the option that best fits each numbered blank. sharing a song i usually listen to music rather than perform it. however, when our school organised a music evening, my friend linh suggested that we share the stage. (13) ______. before the event, we wanted (14) ______ a song that suited both our voices. we chose one with two short verses and a chorus that we could sing together. a student pianist agreed to accompany us. during rehearsal, linh sang the first verse while i waited for my entrance. i listened to her final words before starting my own verse. (15) ______. we were learning to treat the song as one shared performance. on the evening itself, we stood where we could see both each other and the pianist. we had different parts to sing, (16) ______. in the chorus, our voices joined, and the piano helped us keep a steady pace. there was no winner because the evening was a celebration, not a competition. afterwards, i remembered the moments when linh and i had listened carefully and entered at the right time. (17) ______. i now understand that sharing a stage means more than standing beside another singer.question 13.a. we agreed to perform as a pair, with each of us singing part of the songb. we agreed to judge the performances, with each of us giving a separate scorec. we agreed to give separate performances without appearing on stage togetherd. we agreed to stay in the audience and choose the best singer of the eveningwrite a, b, c, or d – {#1}question 14.a. findingb. findc. to findd. foundwrite a, b, c, or d – {#2}question 15.a. by doing this, we could begin both verses at exactly the same momentb. by doing this, we kept our entrances separate before joining in the chorusc. by doing this, we gave the pianist responsibility for singing both versesd. by doing this, we could replace the chorus with another instrumental sectionwrite a, b, c, or d – {#3}question 16.a. and we needed to listen to each other throughout the songb. so each of us could sing the whole song without the otherc. but we had agreed not to perform any part togetherd. or we could leave all of the singing to the pianistwrite a, b, c, or d – {#4}question 17.a. the experience showed me that audience votes are the main measure of musical abilityb. the experience showed me that performing together involves attention as well as confidencec. the experience showed me that separate performances always sound better than shared onesd. the experience showed me that singers should leave all musical decisions to the pianistwrite a, b, c, or d – {#5}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "A",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -218,28 +215,24 @@
       "inputs": [
         {
           "index": 0,
-          "value": "A",
-          "isCorrect": true
+          "value": "A"
         },
         {
           "index": 1,
           "value": "C",
-          "isCorrect": true
+          "questionNumber": 14
         },
         {
           "index": 2,
-          "value": "B",
-          "isCorrect": true
+          "value": "B"
         },
         {
           "index": 3,
-          "value": "A",
-          "isCorrect": true
+          "value": "A"
         },
         {
           "index": 4,
-          "value": "B",
-          "isCorrect": true
+          "value": "B"
         }
       ],
       "selects": []
@@ -253,7 +246,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 19.a. hoa: it means each singer performs one verse, and both singers join in the chorus.b. nam: i understand the separate verses. how do we sing the chorus?c. nam: we're expected to share the vocals. what does that mean for our parts?d. hoa: during that part, we sing together while the pianist guides the rhythm.a. c–b–a–db. a–c–d–bc. c–a–d–bd. c–a–b–dwrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "D",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -262,8 +255,7 @@
       "inputs": [
         {
           "index": 0,
-          "value": "D",
-          "isCorrect": true
+          "value": "D"
         }
       ],
       "selects": []
@@ -277,7 +269,7 @@
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 21.a. when she stopped there, i could see her face clearly and noticed a sad expression.b. i remember the singer stopping beside the front row during her last song.c. next time we attend a concert together, let's watch the performers' faces as well as listen.best, maid. hi alex, you asked me about one moment i remember from saturday's concert.e. that expression helped me understand the feeling behind the song's final line.a. d–a–b–e–cb. b–d–e–a–cc. d–b–a–e–cd. d–b–e–c–awrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "C",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -286,11 +278,124 @@
       "inputs": [
         {
           "index": 0,
-          "value": "C",
-          "isCorrect": true
+          "value": "C"
         }
       ],
       "selects": []
+    },
+    {
+      "id": "question-2054843-1",
+      "questionId": "question-2054843-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following announcement and choose the option that best fits each numbered blank. MAKE YOUR FIRST BAND RECORDING Our studio offers recording sessions for young (1) [Blank 1] who sing or play in bands. Groups should rehearse together before arriving. The studio provides microphones, but it does not lend musical (2) [Blank 2] , so guitarists and drummers must bring their own. Before the session, each group decides (3) [Blank 3] either an original song or a cover song. Both a voice track and an instrumental track are required. One recording room is unavailable, (4) [Blank 4] the group must take turns using the remaining room. Our technician gives advice about sound, but lets the group (5) [Blank 5] its own style. A quiet song does not have to become louder simply because it is being recorded. When preparing the finished recording, think about the (6) [Blank 6] you hope to reach. The sound should suit the people who will listen to your music.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.viewersB.judgesC.musiciansD.fansÔ (2):A.awardsB.commentsC.costumesD.instrumentsÔ (3):A.recordB.recordedC.recordingD.to recordÔ (4):A.butB.orC.becauseD.soÔ (5):A.chooseB.to chooseC.choseD.choosingÔ (6):A.stageB.instrumentC.audienceD.single",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following announcement and choose the option that best fits each numbered blank. make your first band recording our studio offers recording sessions for young (1) [blank 1] who sing or play in bands. groups should rehearse together before arriving. the studio provides microphones, but it does not lend musical (2) [blank 2] , so guitarists and drummers must bring their own. before the session, each group decides (3) [blank 3] either an original song or a cover song. both a voice track and an instrumental track are required. one recording room is unavailable, (4) [blank 4] the group must take turns using the remaining room. our technician gives advice about sound, but lets the group (5) [blank 5] its own style. a quiet song does not have to become louder simply because it is being recorded. when preparing the finished recording, think about the (6) [blank 6] you hope to reach. the sound should suit the people who will listen to your music.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.viewersb.judgesc.musiciansd.fansô (2):a.awardsb.commentsc.costumesd.instrumentsô (3):a.recordb.recordedc.recordingd.to recordô (4):a.butb.orc.becaused.soô (5):a.chooseb.to choosec.chosed.choosingô (6):a.stageb.instrumentc.audienced.single",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following announcement and choose the option that best fits each numbered blank. make your first band recording our studio offers recording sessions for young (1) {#1} who sing or play in bands. groups should rehearse together before arriving. the studio provides microphones, but it does not lend musical (2) {#2}, so guitarists and drummers must bring their own. before the session, each group decides (3) {#3} either an original song or a cover song. both a voice track and an instrumental track are required. one recording room is unavailable, (4) {#4} the group must take turns using the remaining room. our technician gives advice about sound, but lets the group (5) {#5} its own style. a quiet song does not have to become louder simply because it is being recorded. when preparing the finished recording, think about the (6) {#6} you hope to reach. the sound should suit the people who will listen to your music.",
+      "letter": "",
+      "answer": "musicians",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "musicians",
+          "exact_text": "musicians",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "instruments",
+          "exact_text": "instruments",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "to record",
+          "exact_text": "to record",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "so",
+          "exact_text": "so",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "choose",
+          "exact_text": "choose",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "audience",
+          "exact_text": "audience",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2054843-2",
+      "questionId": "question-2054843-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 7–12Read the following announcement and choose the option that best fits each numbered blank. HEAR MUSIC IN TWO WAYS At the Harbour Music Weekend, visitors can hear artists (7) [Blank 7] without recorded backing. The sounds will come directly from the singers and musicians on stage. We hope (8) [Blank 8] listeners with different musical interests. You can attend a lively band performance (9) [Blank 9] choose a quieter session featuring voices and acoustic guitars. The lively show may make you (10) [Blank 10] excited, while the quieter session offers a chance to listen closely to the words of each song. The evening show is for ticket holders, (11) [Blank 11] the afternoon session is free for everyone. Please check the programme carefully before making your plans. The organisers want to create a friendly (12) [Blank 12] where visitors can talk about music between performances. Seats will be arranged in small groups rather than long rows.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.give scoresB.release singlesC.perform liveD.upload videosÔ (8):A.to welcomeB.welcomingC.welcomeD.welcomedÔ (9):A.butB.orC.becauseD.soÔ (10):A.feelB.feltC.feelingD.to feelÔ (11):A.becauseB.soC.butD.orÔ (12):A.singleB.scoreC.costumeD.atmosphere",
+      "questionKey": "part 1. language in functional textsquestions 7–12read the following announcement and choose the option that best fits each numbered blank. hear music in two ways at the harbour music weekend, visitors can hear artists (7) [blank 7] without recorded backing. the sounds will come directly from the singers and musicians on stage. we hope (8) [blank 8] listeners with different musical interests. you can attend a lively band performance (9) [blank 9] choose a quieter session featuring voices and acoustic guitars. the lively show may make you (10) [blank 10] excited, while the quieter session offers a chance to listen closely to the words of each song. the evening show is for ticket holders, (11) [blank 11] the afternoon session is free for everyone. please check the programme carefully before making your plans. the organisers want to create a friendly (12) [blank 12] where visitors can talk about music between performances. seats will be arranged in small groups rather than long rows.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.give scoresb.release singlesc.perform lived.upload videosô (8):a.to welcomeb.welcomingc.welcomed.welcomedô (9):a.butb.orc.becaused.soô (10):a.feelb.feltc.feelingd.to feelô (11):a.becauseb.soc.butd.orô (12):a.singleb.scorec.costumed.atmosphere",
+      "legacyQKey": "part 1. language in functional textsquestions 7–12read the following announcement and choose the option that best fits each numbered blank. hear music in two ways at the harbour music weekend, visitors can hear artists (7) {#1} without recorded backing. the sounds will come directly from the singers and musicians on stage. we hope (8) {#2} listeners with different musical interests. you can attend a lively band performance (9) {#3} choose a quieter session featuring voices and acoustic guitars. the lively show may make you (10) {#4} excited, while the quieter session offers a chance to listen closely to the words of each song. the evening show is for ticket holders, (11) {#5} the afternoon session is free for everyone. please check the programme carefully before making your plans. the organisers want to create a friendly (12) {#6} where visitors can talk about music between performances. seats will be arranged in small groups rather than long rows.",
+      "letter": "",
+      "answer": "perform live",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "perform live",
+          "exact_text": "perform live",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "to welcome",
+          "exact_text": "to welcome",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "or",
+          "exact_text": "or",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "feel",
+          "exact_text": "feel",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "but",
+          "exact_text": "but",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "atmosphere",
+          "exact_text": "atmosphere",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ],
+      "verified_100": true
     }
   ]
 }
