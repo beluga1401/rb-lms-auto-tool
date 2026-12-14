@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_10\/session_4_exercises_34_48\/gr10ex41moet.json",
     "score": "100.0%",
     "score_pct": 100,
-    "question_count": 5,
-    "updated_at": "2026-12-14 20:06:44"
+    "question_count": 8,
+    "updated_at": "2026-12-14 20:20:22"
   },
   "answers": [
     {
@@ -45,6 +45,18 @@
           "index": 1,
           "value": "instruments",
           "exact_text": "instruments",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "to record",
+          "exact_text": "to record",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "so",
+          "exact_text": "so",
           "isCorrect": true
         },
         {
@@ -79,15 +91,33 @@
       "inputs": [],
       "selects": [
         {
+          "index": 0,
+          "value": "perform live",
+          "exact_text": "perform live",
+          "isCorrect": true
+        },
+        {
           "index": 1,
           "value": "to welcome",
           "exact_text": "to welcome",
           "isCorrect": true
         },
         {
+          "index": 2,
+          "value": "or",
+          "exact_text": "or",
+          "isCorrect": true
+        },
+        {
           "index": 3,
           "value": "feel",
           "exact_text": "feel",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "but",
+          "exact_text": "but",
           "isCorrect": true
         },
         {
@@ -153,6 +183,98 @@
       "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 22.a. For these occasions, its performers wear long coats.b. Each coat has a coloured band that indicates the performer's role.c. We will finish our report by explaining that audience benefit.d. The traditional music group we researched performs at special community occasions.e. This link between band colour and role helps the audience identify the performers.A. d–b–a–e–cB. a–d–b–c–eC. d–a–b–e–cD. d–a–e–c–bWrite A, B, C, or D – {#1}",
       "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers.a. d–b–a–e–cb. a–d–b–c–ec. d–a–b–e–cd. d–a–e–c–bwrite a, b, c, or d – {#1}",
       "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 22.a. for these occasions, its performers wear long coats.b. each coat has a coloured band that indicates the performer's role.c. we will finish our report by explaining that audience benefit.d. the traditional music group we researched performs at special community occasions.e. this link between band colour and role helps the audience identify the performers.a. d–b–a–e–cb. a–d–b–c–ec. d–a–b–e–cd. d–a–e–c–bwrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "C",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1940653-3",
+      "questionId": "question-1940653-3",
+      "questionNumber": 33,
+      "question": "PART 2. PASSAGE COMPLETIONQuestions 13–17Read the following passage and choose the option that best fits each numbered blank. SHARING A SONG I usually listen to music rather than perform it. However, when our school organised a music evening, my friend Linh suggested that we share the stage. (13) ______. Before the event, we wanted (14) ______ a song that suited both our voices. We chose one with two short verses and a chorus that we could sing together. A student pianist agreed to accompany us. During rehearsal, Linh sang the first verse while I waited for my entrance. I listened to her final words before starting my own verse. (15) ______. We were learning to treat the song as one shared performance. On the evening itself, we stood where we could see both each other and the pianist. We had different parts to sing, (16) ______. In the chorus, our voices joined, and the piano helped us keep a steady pace. There was no winner because the evening was a celebration, not a competition. Afterwards, I remembered the moments when Linh and I had listened carefully and entered at the right time. (17) ______. I now understand that sharing a stage means more than standing beside another singer.Question 13.A. We agreed to perform as a pair, with each of us singing part of the songB. We agreed to judge the performances, with each of us giving a separate scoreC. We agreed to give separate performances without appearing on stage togetherD. We agreed to stay in the audience and choose the best singer of the eveningWrite A, B, C, or D – [Blank 1] Question 14.A. findingB. findC. to findD. foundWrite A, B, C, or D – [Blank 1] Question 15.A. By doing this, we could begin both verses at exactly the same momentB. By doing this, we kept our entrances separate before joining in the chorusC. By doing this, we gave the pianist responsibility for singing both versesD. By doing this, we could replace the chorus with another instrumental sectionWrite A, B, C, or D – [Blank 3] Question 16.A. and we needed to listen to each other throughout the songB. so each of us could sing the whole song without the otherC. but we had agreed not to perform any part togetherD. or we could leave all of the singing to the pianistWrite A, B, C, or D – [Blank 4] Question 17.A. The experience showed me that audience votes are the main measure of musical abilityB. The experience showed me that performing together involves attention as well as confidenceC. The experience showed me that separate performances always sound better than shared onesD. The experience showed me that singers should leave all musical decisions to the pianistWrite A, B, C, or D – [Blank 5]",
+      "questionKey": "part 2. passage completionquestions 13–17read the following passage and choose the option that best fits each numbered blank. sharing a song i usually listen to music rather than perform it. however, when our school organised a music evening, my friend linh suggested that we share the stage. (13) ______. before the event, we wanted (14) ______ a song that suited both our voices. we chose one with two short verses and a chorus that we could sing together. a student pianist agreed to accompany us. during rehearsal, linh sang the first verse while i waited for my entrance. i listened to her final words before starting my own verse. (15) ______. we were learning to treat the song as one shared performance. on the evening itself, we stood where we could see both each other and the pianist. we had different parts to sing, (16) ______. in the chorus, our voices joined, and the piano helped us keep a steady pace. there was no winner because the evening was a celebration, not a competition. afterwards, i remembered the moments when linh and i had listened carefully and entered at the right time. (17) ______. i now understand that sharing a stage means more than standing beside another singer.question 13.a. we agreed to perform as a pair, with each of us singing part of the songb. we agreed to judge the performances, with each of us giving a separate scorec. we agreed to give separate performances without appearing on stage togetherd. we agreed to stay in the audience and choose the best singer of the eveningwrite a, b, c, or d – [blank 1] question 14.a. findingb. findc. to findd. foundwrite a, b, c, or d – [blank 1] question 15.a. by doing this, we could begin both verses at exactly the same momentb. by doing this, we kept our entrances separate before joining in the chorusc. by doing this, we gave the pianist responsibility for singing both versesd. by doing this, we could replace the chorus with another instrumental sectionwrite a, b, c, or d – [blank 3] question 16.a. and we needed to listen to each other throughout the songb. so each of us could sing the whole song without the otherc. but we had agreed not to perform any part togetherd. or we could leave all of the singing to the pianistwrite a, b, c, or d – [blank 4] question 17.a. the experience showed me that audience votes are the main measure of musical abilityb. the experience showed me that performing together involves attention as well as confidencec. the experience showed me that separate performances always sound better than shared onesd. the experience showed me that singers should leave all musical decisions to the pianistwrite a, b, c, or d – [blank 5]",
+      "legacyQKey": "part 2. passage completionquestions 13–17read the following passage and choose the option that best fits each numbered blank. sharing a song i usually listen to music rather than perform it. however, when our school organised a music evening, my friend linh suggested that we share the stage. (13) ______. before the event, we wanted (14) ______ a song that suited both our voices. we chose one with two short verses and a chorus that we could sing together. a student pianist agreed to accompany us. during rehearsal, linh sang the first verse while i waited for my entrance. i listened to her final words before starting my own verse. (15) ______. we were learning to treat the song as one shared performance. on the evening itself, we stood where we could see both each other and the pianist. we had different parts to sing, (16) ______. in the chorus, our voices joined, and the piano helped us keep a steady pace. there was no winner because the evening was a celebration, not a competition. afterwards, i remembered the moments when linh and i had listened carefully and entered at the right time. (17) ______. i now understand that sharing a stage means more than standing beside another singer.question 13.a. we agreed to perform as a pair, with each of us singing part of the songb. we agreed to judge the performances, with each of us giving a separate scorec. we agreed to give separate performances without appearing on stage togetherd. we agreed to stay in the audience and choose the best singer of the eveningwrite a, b, c, or d – {#1}question 14.a. findingb. findc. to findd. foundwrite a, b, c, or d – {#2}question 15.a. by doing this, we could begin both verses at exactly the same momentb. by doing this, we kept our entrances separate before joining in the chorusc. by doing this, we gave the pianist responsibility for singing both versesd. by doing this, we could replace the chorus with another instrumental sectionwrite a, b, c, or d – {#3}question 16.a. and we needed to listen to each other throughout the songb. so each of us could sing the whole song without the otherc. but we had agreed not to perform any part togetherd. or we could leave all of the singing to the pianistwrite a, b, c, or d – {#4}question 17.a. the experience showed me that audience votes are the main measure of musical abilityb. the experience showed me that performing together involves attention as well as confidencec. the experience showed me that separate performances always sound better than shared onesd. the experience showed me that singers should leave all musical decisions to the pianistwrite a, b, c, or d – {#5}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 1,
+          "value": "C",
+          "isCorrect": true
+        },
+        {
+          "index": 2,
+          "value": "B",
+          "isCorrect": true
+        },
+        {
+          "index": 3,
+          "value": "A",
+          "isCorrect": true
+        },
+        {
+          "index": 4,
+          "value": "B",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1940653-5",
+      "questionId": "question-1940653-5",
+      "questionNumber": 55,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 19.a. Hoa: It means each singer performs one verse, and both singers join in the chorus.b. Nam: I understand the separate verses. How do we sing the chorus?c. Nam: We're expected to share the vocals. What does that mean for our parts?d. Hoa: During that part, we sing together while the pianist guides the rhythm.A. c–b–a–dB. a–c–d–bC. c–a–d–bD. c–a–b–dWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 19.a. hoa: it means each singer performs one verse, and both singers join in the chorus.b. nam: i understand the separate verses. how do we sing the chorus?c. nam: we're expected to share the vocals. what does that mean for our parts?d. hoa: during that part, we sing together while the pianist guides the rhythm.a. c–b–a–db. a–c–d–bc. c–a–d–bd. c–a–b–dwrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 19.a. hoa: it means each singer performs one verse, and both singers join in the chorus.b. nam: i understand the separate verses. how do we sing the chorus?c. nam: we're expected to share the vocals. what does that mean for our parts?d. hoa: during that part, we sing together while the pianist guides the rhythm.a. c–b–a–db. a–c–d–bc. c–a–d–bd. c–a–b–dwrite a, b, c, or d – {#1}",
+      "letter": "",
+      "letters": [],
+      "answer": "",
+      "rightAnswer": "",
+      "verified_100": true,
+      "source": "silent_review",
+      "options": [],
+      "is_checkbox": false,
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D",
+          "isCorrect": true
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-1940653-7",
+      "questionId": "question-1940653-7",
+      "questionNumber": 77,
+      "question": "PART 3. TEXT AND DIALOGUE ORGANISATIONChoose the best arrangement of the sentences or utterances to make a coherent exchange or text.Question 21.a. When she stopped there, I could see her face clearly and noticed a sad expression.b. I remember the singer stopping beside the front row during her last song.c. Next time we attend a concert together, let's watch the performers' faces as well as listen.Best, Maid. Hi Alex, You asked me about one moment I remember from Saturday's concert.e. That expression helped me understand the feeling behind the song's final line.A. d–a–b–e–cB. b–d–e–a–cC. d–b–a–e–cD. d–b–e–c–aWrite A, B, C, or D – {#1}",
+      "questionKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 21.a. when she stopped there, i could see her face clearly and noticed a sad expression.b. i remember the singer stopping beside the front row during her last song.c. next time we attend a concert together, let's watch the performers' faces as well as listen.best, maid. hi alex, you asked me about one moment i remember from saturday's concert.e. that expression helped me understand the feeling behind the song's final line.a. d–a–b–e–cb. b–d–e–a–cc. d–b–a–e–cd. d–b–e–c–awrite a, b, c, or d – {#1}",
+      "legacyQKey": "part 3. text and dialogue organisationchoose the best arrangement of the sentences or utterances to make a coherent exchange or text.question 21.a. when she stopped there, i could see her face clearly and noticed a sad expression.b. i remember the singer stopping beside the front row during her last song.c. next time we attend a concert together, let's watch the performers' faces as well as listen.best, maid. hi alex, you asked me about one moment i remember from saturday's concert.e. that expression helped me understand the feeling behind the song's final line.a. d–a–b–e–cb. b–d–e–a–cc. d–b–a–e–cd. d–b–e–c–awrite a, b, c, or d – {#1}",
       "letter": "",
       "letters": [],
       "answer": "",
