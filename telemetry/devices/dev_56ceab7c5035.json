@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Lãm Đinh",
   "last_login_user": "a000936",
-  "updated_at": "2026-12-16 06:56:33",
+  "updated_at": "2026-12-16 06:56:34",
   "total_records": 126,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 4_EXERCISES 34-48",
       "cmid": "746642",
       "attempt_id": "1941772",
-      "score": "Đã hoàn thành",
-      "score_pct": -1,
+      "score": "90.00",
+      "score_pct": 90,
       "time_taken": "",
       "state": "Đã hoàn thành",
-      "source": "completed_notice",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/processattempt.php",
-      "recorded_at": "2026-12-16 06:56:33"
+      "source": "quiz_view_summary",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/view.php?id=746642",
+      "recorded_at": "2026-12-16 06:56:34"
     },
     {
       "record_key": "a000936|gr10ex47moet|att_1941770",
