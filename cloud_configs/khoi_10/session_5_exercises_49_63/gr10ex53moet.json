@@ -12,10 +12,10 @@
     "cmid": "750007",
     "course_id": "11741",
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex53moet.json",
-    "score": "100.0%",
+    "score": "100.00 trên 100.00",
     "score_pct": 100,
     "question_count": 2,
-    "updated_at": "2026-12-14 21:37:07"
+    "updated_at": "2026-12-16 07:01:16"
   },
   "answers": [
     {
@@ -27,7 +27,7 @@
       "legacyQKey": "part 4. reading comprehensionpassage 1 — questions 23–30read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 23. the word \"valuable\" in paragraph 2 is closest in meaning to ______.a. usefulb. costlyc. unusuald. popularwrite a, b, c, or d - {#1} question 24. the word \"them\" in \"staff members gave them short demonstrations\" refers to ______.a. older visitorsb. staff membersc. spoken directionsd. short demonstrationswrite a, b, c, or d - {#2} question 25. what does a staff member do each morning?a. checks shelves and collects borrowed guides.b. updates book information and repairs the headphones.c. charges visitors' phones and replaces the paper maps.d. checks the battery and loads book information.write a, b, c, or d - {#3} question 26. which statement is not supported by the passage?a. visitors can choose to use a paper map.b. the guide identifies books on the wrong shelf.c. staff check the shelves regularly.d. the guide gives spoken directions.write a, b, c, or d - {#4} question 27. which sentence best expresses the meaning of \"the shelf guide has not replaced other ways of finding books\"?a. visitors must use the guide before asking questions.b. visitors can use the guide or choose other help.c. paper maps have become unnecessary for visitors.d. staff offer help only when the guide stops working.write a, b, c, or d - {#5} question 28. what is the main purpose of paragraph 3?a. to explain how visitors enter titles and follow directionsb. to show why staff stopped checking the library shelvesc. to describe visitors' first experiences of using the guided. to explain preparation and limits of the guidewrite a, b, c, or d - {#6} question 29. a visitor finds small signs difficult to read, and her phone battery has run out. which action would best meet her need to find a book?a. wait until the library gets an internet connection.b. buy a new phone before looking for books.c. search using an app on her uncharged phone.d. borrow the guide and listen to its directions.write a, b, c, or d - {#7} question 30. which is the best title for the passage?a. why libraries should remove their paper mapsb. how visitors can design their own headphonesc. a library device offering another way to find booksd. a library plan to replace all its staffwrite a, b, c, or d - {#8}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "a",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -37,42 +37,35 @@
         {
           "index": 0,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 23
         },
         {
           "index": 1,
-          "value": "a",
-          "isCorrect": true
+          "value": "a"
         },
         {
           "index": 2,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 3,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 4,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         },
         {
           "index": 5,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 6,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 7,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         }
       ],
       "selects": []
@@ -86,7 +79,7 @@
       "legacyQKey": "part 4. reading comprehensionpassage 2 — questions 31–40read the following passage and mark the letter a, b, c or d to indicate the correct answer to each question. question 31. the word \"stores\" in paragraph 2 is closest in meaning to ______.a. hidesb. keepsc. sharesd. printswrite a, b, c, or d - {#1} question 32. the word \"it\" in paragraph 2 refers to ______.a. ramb. storage spacec. battery lifed. the advertisementwrite a, b, c, or d - {#2} question 33. what did the club begin by listing?a. the specifications mentioned in laptop advertisements.b. the results of the laptops' battery tests.c. the tasks each student group needed to do.d. the problems with all the students' existing laptops.write a, b, c, or d - {#3} question 34. mai needs a laptop that runs three programs as smoothly as power did in the trial and lasts at least four hours on battery. what can the club conclude from its results?a. light meets both needs because its battery lasts longer.b. power meets both needs because it has more ram.c. neither model is shown to meet both of her needs.d. both models meet both needs because they handle reports.write a, b, c, or d - {#4} question 35. which statement is not supported by the passage?a. power handled three open programs more smoothly.b. light worked well for report writing.c. power weighed more than light.d. light had more storage than power.write a, b, c, or d - {#5} question 36. where does the following sentence best fit?the results of this battery test are given below.a. [i]b. [ii]c. [iii]d. [iv]write a, b, c, or d - {#6} question 37. what is the main purpose of the final paragraph?a. to explain how the club measured battery lifeb. to define the roles of ram and storagec. to compare the two models' weights and memoryd. to give recommendations and explain their conditionswrite a, b, c, or d - {#7} question 38. a student has enough space for all his saved files, but his computer struggles when several programs are open together. based on the passage, which feature should he examine first?a. longer battery life for working without a socketb. more storage for files kept for later usec. more ram for the programs running togetherd. lower weight for carrying the laptop to schoolwrite a, b, c, or d - {#8} question 39. which sentence best summarises the passage?a. the club recommended power to everyone because it had more ram and storage.b. the club chose laptops by advertisements and ignored students' existing computers.c. the club matched laptops to tasks and checked whether replacement was needed.d. the club preferred light for every task because it weighed less than power.write a, b, c, or d - {#9} question 40. linh's laptop handles report writing reliably. her new project requires video editing and several programs running together, which she has not tried on it. what should she do first, following the club's approach?a. replace it immediately because video projects always require a new laptop.b. test the new tasks on her current laptop before deciding about replacement.c. buy light because its longer battery life guarantees smooth video editing.d. keep it without testing because successful report writing proves it is suitable.write a, b, c, or d - {#10}",
       "letter": "",
       "letters": [],
-      "answer": "",
+      "answer": "b",
       "rightAnswer": "",
       "verified_100": true,
       "source": "silent_review",
@@ -96,52 +89,44 @@
         {
           "index": 0,
           "value": "b",
-          "isCorrect": true
+          "questionNumber": 31
         },
         {
           "index": 1,
           "value": "a",
-          "isCorrect": true
+          "questionNumber": 32
         },
         {
           "index": 2,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 3,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 4,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 5,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 6,
-          "value": "d",
-          "isCorrect": true
+          "value": "d"
         },
         {
           "index": 7,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 8,
-          "value": "c",
-          "isCorrect": true
+          "value": "c"
         },
         {
           "index": 9,
-          "value": "b",
-          "isCorrect": true
+          "value": "b"
         }
       ],
       "selects": []
