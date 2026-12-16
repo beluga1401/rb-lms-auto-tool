@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex54moet.json",
     "score": "100.00 trên 100.00",
     "score_pct": 100,
-    "question_count": 12,
-    "updated_at": "2026-12-15 07:06:37"
+    "question_count": 14,
+    "updated_at": "2026-12-16 07:04:07"
   },
   "answers": [
     {
@@ -459,6 +459,120 @@
       "questionNumber": 2,
       "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12Read the following information leaflet and choose the option that best fits each numbered blank. CLIPCAM FOR PROJECT WORK ClipCam is a small camera that records your group's work. Check the (7) [Blank 7] before each trip so that the camera has enough power. Press the blue (8) [Blank 8] to take a photograph. We (9) [Blank 9] ClipCam for several months, and we still use it to record classroom projects. Many students enjoy (10) [Blank 10] photographs of their models at different stages. A cable allows you (11) [Blank 11] selected photographs to a computer. The photographs remain available after the models have been put away. (12) [Blank 12] , groups can review their earlier designs when preparing a presentation.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.laboratoryB.routeC.batteryD.processorÔ (8):A.softwareB.buttonC.storageD.experimentÔ (9):A.has usedB.are usingC.useD.have usedÔ (10):A.takenB.takeC.takingD.to takeÔ (11):A.sendingB.sentC.sendD.to sendÔ (12):A.At the same timeB.For exampleC.In contrastD.As a result",
       "questionKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. clipcam for project work clipcam is a small camera that records your group's work. check the (7) [blank 7] before each trip so that the camera has enough power. press the blue (8) [blank 8] to take a photograph. we (9) [blank 9] clipcam for several months, and we still use it to record classroom projects. many students enjoy (10) [blank 10] photographs of their models at different stages. a cable allows you (11) [blank 11] selected photographs to a computer. the photographs remain available after the models have been put away. (12) [blank 12] , groups can review their earlier designs when preparing a presentation.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.laboratoryb.routec.batteryd.processorô (8):a.softwareb.buttonc.storaged.experimentô (9):a.has usedb.are usingc.used.have usedô (10):a.takenb.takec.takingd.to takeô (11):a.sendingb.sentc.sendd.to sendô (12):a.at the same timeb.for examplec.in contrastd.as a result",
+      "legacyQKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. clipcam for project work clipcam is a small camera that records your group's work. check the (7) {#1} before each trip so that the camera has enough power. press the blue (8) {#2} to take a photograph. we (9) {#3} clipcam for several months, and we still use it to record classroom projects. many students enjoy (10) {#4} photographs of their models at different stages. a cable allows you (11) {#5} selected photographs to a computer. the photographs remain available after the models have been put away. (12) {#6}, groups can review their earlier designs when preparing a presentation.",
+      "letter": "",
+      "answer": "battery",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "battery",
+          "exact_text": "battery",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "button",
+          "exact_text": "button",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "have used",
+          "exact_text": "have used",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "taking",
+          "exact_text": "taking",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "to send",
+          "exact_text": "to send",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "As a result",
+          "exact_text": "As a result",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2058469-1",
+      "questionId": "question-2058469-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following email and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. HELP US TEST TEAMBOARD Dear students, TeamBoard is new (1) [Blank 1] that helps project groups share photographs and plans. Remember to (2) [Blank 2] your notes before closing the app. The update is complete: we (3) [Blank 3] an offline note tool, and the new version is ready for testing. For safety, avoid (4) [Blank 4] your password with anyone outside your group. The app allows you (5) [Blank 5] your project ideas in one place. You can write private notes without an Internet connection. (6) [Blank 6] , you need a connection to share them with other members. Please try the app this week and tell us which functions you find useful. The Technology Club📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.equipmentB.furnitureC.hardwareD.softwareÔ (2):A.chargeB.pressC.saveD.inventÔ (3):A.has addedB.have addedC.are addingD.addÔ (4):A.to shareB.shareC.sharedD.sharingÔ (5):A.to organiseB.organisingC.organisedD.organiseÔ (6):A.ThereforeB.SimilarlyC.HoweverD.For example",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following email and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. help us test teamboard dear students, teamboard is new (1) [blank 1] that helps project groups share photographs and plans. remember to (2) [blank 2] your notes before closing the app. the update is complete: we (3) [blank 3] an offline note tool, and the new version is ready for testing. for safety, avoid (4) [blank 4] your password with anyone outside your group. the app allows you (5) [blank 5] your project ideas in one place. you can write private notes without an internet connection. (6) [blank 6] , you need a connection to share them with other members. please try the app this week and tell us which functions you find useful. the technology club📋bảng lựa chọn các ô trống (cloze options):ô (1):a.equipmentb.furniturec.hardwared.softwareô (2):a.chargeb.pressc.saved.inventô (3):a.has addedb.have addedc.are addingd.addô (4):a.to shareb.sharec.sharedd.sharingô (5):a.to organiseb.organisingc.organisedd.organiseô (6):a.thereforeb.similarlyc.howeverd.for example",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following email and choose the best answer to indicate the option that best fits each numbered blank from 1 to 6. help us test teamboard dear students, teamboard is new (1) {#1} that helps project groups share photographs and plans. remember to (2) {#2} your notes before closing the app. the update is complete: we (3) {#3} an offline note tool, and the new version is ready for testing. for safety, avoid (4) {#4} your password with anyone outside your group. the app allows you (5) {#5} your project ideas in one place. you can write private notes without an internet connection. (6) {#6}, you need a connection to share them with other members. please try the app this week and tell us which functions you find useful. the technology club",
+      "letter": "",
+      "answer": "software",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "software",
+          "exact_text": "software",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "save",
+          "exact_text": "save",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "have added",
+          "exact_text": "have added",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "sharing",
+          "exact_text": "sharing",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "to organise",
+          "exact_text": "to organise",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ],
+      "verified_100": true
+    },
+    {
+      "id": "question-2058469-2",
+      "questionId": "question-2058469-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12Read the following information leaflet and choose the option that best fits each numbered blank. CLIPCAM FOR PROJECT WORK ClipCam is a small camera that records your group's work. Check the (7) [Blank 7] before each trip so that the camera has enough power. Press the blue (8) [Blank 8] to take a photograph. We (9) [Blank 9] ClipCam for several months, and we still use it to record classroom projects. Many students enjoy (10) [Blank 10] photographs of their models at different stages. A cable allows you (11) [Blank 11] selected photographs to a computer. The photographs remain available after the models have been put away. (12) [Blank 12] , groups can review their earlier designs when preparing a presentation.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.laboratoryB.routeC.processorD.batteryÔ (8):A.storageB.softwareC.experimentD.buttonÔ (9):A.have usedB.useC.has usedD.are usingÔ (10):A.to takeB.takingC.takeD.takenÔ (11):A.sentB.sendC.to sendD.sendingÔ (12):A.At the same timeB.In contrastC.For exampleD.As a result",
+      "questionKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. clipcam for project work clipcam is a small camera that records your group's work. check the (7) [blank 7] before each trip so that the camera has enough power. press the blue (8) [blank 8] to take a photograph. we (9) [blank 9] clipcam for several months, and we still use it to record classroom projects. many students enjoy (10) [blank 10] photographs of their models at different stages. a cable allows you (11) [blank 11] selected photographs to a computer. the photographs remain available after the models have been put away. (12) [blank 12] , groups can review their earlier designs when preparing a presentation.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.laboratoryb.routec.processord.batteryô (8):a.storageb.softwarec.experimentd.buttonô (9):a.have usedb.usec.has usedd.are usingô (10):a.to takeb.takingc.taked.takenô (11):a.sentb.sendc.to sendd.sendingô (12):a.at the same timeb.in contrastc.for exampled.as a result",
       "legacyQKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. clipcam for project work clipcam is a small camera that records your group's work. check the (7) {#1} before each trip so that the camera has enough power. press the blue (8) {#2} to take a photograph. we (9) {#3} clipcam for several months, and we still use it to record classroom projects. many students enjoy (10) {#4} photographs of their models at different stages. a cable allows you (11) {#5} selected photographs to a computer. the photographs remain available after the models have been put away. (12) {#6}, groups can review their earlier designs when preparing a presentation.",
       "letter": "",
       "answer": "battery",
