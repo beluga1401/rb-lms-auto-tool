@@ -14,8 +14,8 @@
     "repo_path": "cloud_configs\/khoi_10\/session_5_exercises_49_63\/gr10ex52moet.json",
     "score": "100.0%",
     "score_pct": 100,
-    "question_count": 8,
-    "updated_at": "2026-12-14 21:36:56"
+    "question_count": 10,
+    "updated_at": "2026-12-16 07:00:18"
   },
   "answers": [
     {
@@ -286,6 +286,118 @@
         }
       ],
       "selects": []
+    },
+    {
+      "id": "question-2058467-1",
+      "questionId": "question-2058467-1",
+      "questionNumber": 1,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTSQuestions 1–6Read the following notice and choose the best answer to indicate the option that best fits each numbered blank. TRY OUR MINI LABEL PRINTER Would you like to make clear labels for your classroom projects? Come to the school library and try our new labelling (1) [Blank 1] . Before using it, remember to (2) [Blank 2] the battery. Then type a short message and press PRINT. The printer produces a label that you can stick on a folder or box. The preparation is complete: we (3) [Blank 3] labels for every display box, and all the boxes are ready. Many students enjoy (4) [Blank 4] it to organise their project materials. Our club members want (5) [Blank 5] visitors understand its main functions. Demonstrations are free. (6) [Blank 6] , visitors must book a place because only four printers are available.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (1):A.experimentB.deviceC.routeD.batteryÔ (2):A.storeB.chargeC.collectD.pressÔ (3):A.are printingB.have printedC.has printedD.printÔ (4):A.usingB.usesC.useD.usedÔ (5):A.helpingB.helpsC.helpedD.to helpÔ (6):A.ThereforeB.For exampleC.HoweverD.Similarly",
+      "questionKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the best answer to indicate the option that best fits each numbered blank. try our mini label printer would you like to make clear labels for your classroom projects? come to the school library and try our new labelling (1) [blank 1] . before using it, remember to (2) [blank 2] the battery. then type a short message and press print. the printer produces a label that you can stick on a folder or box. the preparation is complete: we (3) [blank 3] labels for every display box, and all the boxes are ready. many students enjoy (4) [blank 4] it to organise their project materials. our club members want (5) [blank 5] visitors understand its main functions. demonstrations are free. (6) [blank 6] , visitors must book a place because only four printers are available.📋bảng lựa chọn các ô trống (cloze options):ô (1):a.experimentb.devicec.routed.batteryô (2):a.storeb.chargec.collectd.pressô (3):a.are printingb.have printedc.has printedd.printô (4):a.usingb.usesc.used.usedô (5):a.helpingb.helpsc.helpedd.to helpô (6):a.thereforeb.for examplec.howeverd.similarly",
+      "legacyQKey": "part 1. language in functional textsquestions 1–6read the following notice and choose the best answer to indicate the option that best fits each numbered blank. try our mini label printer would you like to make clear labels for your classroom projects? come to the school library and try our new labelling (1) {#1}. before using it, remember to (2) {#2} the battery. then type a short message and press print. the printer produces a label that you can stick on a folder or box. the preparation is complete: we (3) {#3} labels for every display box, and all the boxes are ready. many students enjoy (4) {#4} it to organise their project materials. our club members want (5) {#5} visitors understand its main functions. demonstrations are free. (6) {#6}, visitors must book a place because only four printers are available.",
+      "letter": "",
+      "answer": "device",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "device",
+          "exact_text": "device",
+          "stem": "Answer 1 Câu hỏi 1",
+          "cleanStem": "answer 1 câu hỏi 1"
+        },
+        {
+          "index": 1,
+          "value": "charge",
+          "exact_text": "charge",
+          "stem": "Answer 2 Câu hỏi 1",
+          "cleanStem": "answer 2 câu hỏi 1"
+        },
+        {
+          "index": 2,
+          "value": "have printed",
+          "exact_text": "have printed",
+          "stem": "Answer 3 Câu hỏi 1",
+          "cleanStem": "answer 3 câu hỏi 1"
+        },
+        {
+          "index": 3,
+          "value": "using",
+          "exact_text": "using",
+          "stem": "Answer 4 Câu hỏi 1",
+          "cleanStem": "answer 4 câu hỏi 1"
+        },
+        {
+          "index": 4,
+          "value": "to help",
+          "exact_text": "to help",
+          "stem": "Answer 5 Câu hỏi 1",
+          "cleanStem": "answer 5 câu hỏi 1"
+        },
+        {
+          "index": 5,
+          "value": "However",
+          "exact_text": "However",
+          "stem": "Answer 6 Câu hỏi 1",
+          "cleanStem": "answer 6 câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "question-2058467-2",
+      "questionId": "question-2058467-2",
+      "questionNumber": 2,
+      "question": "PART 1. LANGUAGE IN FUNCTIONAL TEXTS Questions 7–12Read the following information leaflet and choose the option that best fits each numbered blank. VISIT THE STUDY RECORDER CORNER A study recorder can help you keep spoken information for later use. Recorders with more (7) [Blank 7] space can hold more audio files. To begin recording, (8) [Blank 8] the red button. Speak clearly and keep the microphone close to you. It is convenient (9) [Blank 9] new words by recording them and listening again. We (10) [Blank 10] these recorders at the school since the club opened, and they are still available today. The corner allows visitors (11) [Blank 11] different models before choosing one. Some visitors only want to record short reminders, while others need to save whole lessons. (12) [Blank 12] , tell a volunteer what you need before trying a recorder.📋BẢNG LỰA CHỌN CÁC Ô TRỐNG (CLOZE OPTIONS):Ô (7):A.processorB.weightC.storageD.batteryÔ (8):A.storeB.keepC.chargeD.pressÔ (9):A.learnedB.learnC.learningD.to learnÔ (10):A.keepingB.keepC.have keptD.has keptÔ (11):A.tryB.to tryC.triedD.tryingÔ (12):A.ThereforeB.MeanwhileC.For exampleD.Instead",
+      "questionKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. visit the study recorder corner a study recorder can help you keep spoken information for later use. recorders with more (7) [blank 7] space can hold more audio files. to begin recording, (8) [blank 8] the red button. speak clearly and keep the microphone close to you. it is convenient (9) [blank 9] new words by recording them and listening again. we (10) [blank 10] these recorders at the school since the club opened, and they are still available today. the corner allows visitors (11) [blank 11] different models before choosing one. some visitors only want to record short reminders, while others need to save whole lessons. (12) [blank 12] , tell a volunteer what you need before trying a recorder.📋bảng lựa chọn các ô trống (cloze options):ô (7):a.processorb.weightc.storaged.batteryô (8):a.storeb.keepc.charged.pressô (9):a.learnedb.learnc.learningd.to learnô (10):a.keepingb.keepc.have keptd.has keptô (11):a.tryb.to tryc.triedd.tryingô (12):a.thereforeb.meanwhilec.for exampled.instead",
+      "legacyQKey": "part 1. language in functional texts questions 7–12read the following information leaflet and choose the option that best fits each numbered blank. visit the study recorder corner a study recorder can help you keep spoken information for later use. recorders with more (7) {#1} space can hold more audio files. to begin recording, (8) {#2} the red button. speak clearly and keep the microphone close to you. it is convenient (9) {#3} new words by recording them and listening again. we (10) {#4} these recorders at the school since the club opened, and they are still available today. the corner allows visitors (11) {#5} different models before choosing one. some visitors only want to record short reminders, while others need to save whole lessons. (12) {#6}, tell a volunteer what you need before trying a recorder.",
+      "letter": "",
+      "answer": "storage",
+      "options": [],
+      "inputs": [],
+      "selects": [
+        {
+          "index": 0,
+          "value": "storage",
+          "exact_text": "storage",
+          "stem": "Answer 1 Câu hỏi 2",
+          "cleanStem": "answer 1 câu hỏi 2"
+        },
+        {
+          "index": 1,
+          "value": "press",
+          "exact_text": "press",
+          "stem": "Answer 2 Câu hỏi 2",
+          "cleanStem": "answer 2 câu hỏi 2"
+        },
+        {
+          "index": 2,
+          "value": "to learn",
+          "exact_text": "to learn",
+          "stem": "Answer 3 Câu hỏi 2",
+          "cleanStem": "answer 3 câu hỏi 2"
+        },
+        {
+          "index": 3,
+          "value": "have kept",
+          "exact_text": "have kept",
+          "stem": "Answer 4 Câu hỏi 2",
+          "cleanStem": "answer 4 câu hỏi 2"
+        },
+        {
+          "index": 4,
+          "value": "to try",
+          "exact_text": "to try",
+          "stem": "Answer 5 Câu hỏi 2",
+          "cleanStem": "answer 5 câu hỏi 2"
+        },
+        {
+          "index": 5,
+          "value": "Therefore",
+          "exact_text": "Therefore",
+          "stem": "Answer 6 Câu hỏi 2",
+          "cleanStem": "answer 6 câu hỏi 2"
+        }
+      ]
     }
   ]
 }
