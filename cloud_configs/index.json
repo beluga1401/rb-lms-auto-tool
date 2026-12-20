@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 22:14:05",
-  "total_configs": 156,
+  "updated_at": "2026-12-20 22:14:20",
+  "total_configs": 157,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -2809,6 +2809,24 @@
       "score_pct": 100,
       "question_count": 4,
       "updated_at": "2026-12-20 22:14:05"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 9 (LGK LC-Lớp 9A1 (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 9A1 (2026-2027)",
+      "class_key": "khoi_9",
+      "grade_num": "9",
+      "unit_name": "SESSION 6 - ÔN THI HK1",
+      "unit_key": "session_6_on_thi_hk1",
+      "quiz_title": "GR9EX66MOET",
+      "quiz_key": "gr9ex66moet",
+      "cmid": "757909",
+      "course_id": "4775",
+      "repo_path": "cloud_configs\/khoi_9\/session_6_on_thi_hk1\/gr9ex66moet.json",
+      "score": "100.00 trên 100.00",
+      "score_pct": 100,
+      "question_count": 4,
+      "updated_at": "2026-12-20 22:14:20"
     }
   ]
 }
