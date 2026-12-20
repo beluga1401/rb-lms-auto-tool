@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 9 (LGK LC-Lớp 9A1 (2026-2027))",
+    "raw_class_name": "LGK LC-Lớp 9A1 (2026-2027)",
+    "class_key": "khoi_9",
+    "grade_num": "9",
+    "unit_name": "SESSION 6 - ÔN THI HK1",
+    "unit_key": "session_6_on_thi_hk1",
+    "quiz_title": "GR9EX67MOET",
+    "quiz_key": "gr9ex67moet",
+    "cmid": "757910",
+    "course_id": "4775",
+    "repo_path": "cloud_configs\/khoi_9\/session_6_on_thi_hk1\/gr9ex67moet.json",
+    "score": "100.00 trên 100.00",
+    "score_pct": 100,
+    "question_count": 4,
+    "updated_at": "2026-12-20 22:14:56"
+  },
+  "answers": [
+    {
+      "id": "question-2069025-1",
+      "questionId": "question-2069025-1",
+      "questionNumber": 1,
+      "question": "II. Language Choose the best answer A, B, C or D for the questions.1. Turn off message alerts and remove other ______ before you start studying.A. assignmentsB. resourcesC. remindersD. distractionsWrite A, B, C, or D: [Blank 1] 2. Choose one goal you can ______ before dinner. Tick it off as soon as it is complete.A. accomplishB. recordC. discussD. announceWrite A, B, C, or D: [Blank 2] 3. Your ______ health includes how you think and feel. Short breaks can help when schoolwork makes you worry.A. dentalB. physicalC. mentalD. eyeWrite A, B, C, or D: [Blank 3] 4. If Lan studies at a quiet desk, she can ______ on the task.A. concentratesB. concentrateC. concentratingD. to concentrateWrite A, B, C, or D: [Blank 4] 5. The library is usually quieter after lunch, although it is sometimes still busy. If you go then, you ______ find a quiet seat.A. mustB. shouldn'tC. can'tD. mightWrite A, B, C, or D: [Blank 5] 6. Your friend finds it hard to concentrate when playing loud music while revising. What advice would you give?A. If you want to focus, you must play loud music.B. If you want to focus, you shouldn't play loud music.C. If you want to focus, you might play loud music.D. If you want to focus, you may play loud music.Write A, B, C, or D: [Blank 6] 7. A library rule says everyone using a group study room is required to close the door. Which sign states the rule?A. If you use a group study room, you can close the door.B. If you use a group study room, you must leave the door open.C. If you use a group study room, you must close the door.D. If you close the door, you must use a group study room.Write A, B, C, or D: [Blank 7] 8. Lan says, \"Read the second paragraph silently.\" Minh says, \"Sorry?\" Which reply repeats Lan's instruction accurately?A. Please read the second paragraph to yourself.B. Please read the second paragraph aloud.C. Please write a summary of the second paragraph.D. Please read the first paragraph to yourselfWrite A, B, C, or D: [Blank 8]",
+      "questionKey": "ii. language choose the best answer a, b, c or d for the questions.1. turn off message alerts and remove other ______ before you start studying.a. assignmentsb. resourcesc. remindersd. distractionswrite a, b, c, or d: [blank 1] 2. choose one goal you can ______ before dinner. tick it off as soon as it is complete.a. accomplishb. recordc. discussd. announcewrite a, b, c, or d: [blank 2] 3. your ______ health includes how you think and feel. short breaks can help when schoolwork makes you worry.a. dentalb. physicalc. mentald. eyewrite a, b, c, or d: [blank 3] 4. if lan studies at a quiet desk, she can ______ on the task.a. concentratesb. concentratec. concentratingd. to concentratewrite a, b, c, or d: [blank 4] 5. the library is usually quieter after lunch, although it is sometimes still busy. if you go then, you ______ find a quiet seat.a. mustb. shouldn'tc. can'td. mightwrite a, b, c, or d: [blank 5] 6. your friend finds it hard to concentrate when playing loud music while revising. what advice would you give?a. if you want to focus, you must play loud music.b. if you want to focus, you shouldn't play loud music.c. if you want to focus, you might play loud music.d. if you want to focus, you may play loud music.write a, b, c, or d: [blank 6] 7. a library rule says everyone using a group study room is required to close the door. which sign states the rule?a. if you use a group study room, you can close the door.b. if you use a group study room, you must leave the door open.c. if you use a group study room, you must close the door.d. if you close the door, you must use a group study room.write a, b, c, or d: [blank 7] 8. lan says, \"read the second paragraph silently.\" minh says, \"sorry?\" which reply repeats lan's instruction accurately?a. please read the second paragraph to yourself.b. please read the second paragraph aloud.c. please write a summary of the second paragraph.d. please read the first paragraph to yourselfwrite a, b, c, or d: [blank 8]",
+      "legacyQKey": "ii. language choose the best answer a, b, c or d for the questions.1. turn off message alerts and remove other ______ before you start studying.a. assignmentsb. resourcesc. remindersd. distractionswrite a, b, c, or d: {#1}2. choose one goal you can ______ before dinner. tick it off as soon as it is complete.a. accomplishb. recordc. discussd. announcewrite a, b, c, or d: {#2}3. your ______ health includes how you think and feel. short breaks can help when schoolwork makes you worry.a. dentalb. physicalc. mentald. eyewrite a, b, c, or d: {#3}4. if lan studies at a quiet desk, she can ______ on the task.a. concentratesb. concentratec. concentratingd. to concentratewrite a, b, c, or d: {#4}5. the library is usually quieter after lunch, although it is sometimes still busy. if you go then, you ______ find a quiet seat.a. mustb. shouldn'tc. can'td. mightwrite a, b, c, or d: {#5}6. your friend finds it hard to concentrate when playing loud music while revising. what advice would you give?a. if you want to focus, you must play loud music.b. if you want to focus, you shouldn't play loud music.c. if you want to focus, you might play loud music.d. if you want to focus, you may play loud music.write a, b, c, or d: {#6}7. a library rule says everyone using a group study room is required to close the door. which sign states the rule?a. if you use a group study room, you can close the door.b. if you use a group study room, you must leave the door open.c. if you use a group study room, you must close the door.d. if you close the door, you must use a group study room.write a, b, c, or d: {#7}8. lan says, \"read the second paragraph silently.\" minh says, \"sorry?\" which reply repeats lan's instruction accurately?a. please read the second paragraph to yourself.b. please read the second paragraph aloud.c. please write a summary of the second paragraph.d. please read the first paragraph to yourselfwrite a, b, c, or d: {#8}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        },
+        {
+          "index": 1,
+          "value": "A"
+        },
+        {
+          "index": 2,
+          "value": "C"
+        },
+        {
+          "index": 3,
+          "value": "B"
+        },
+        {
+          "index": 4,
+          "value": "D"
+        },
+        {
+          "index": 5,
+          "value": "B"
+        },
+        {
+          "index": 6,
+          "value": "C"
+        },
+        {
+          "index": 7,
+          "value": "A"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "id": "question-2069025-2",
+      "questionId": "question-2069025-2",
+      "questionNumber": 2,
+      "question": "III. Reading Read the student account. Choose A, B, C or D for the questions.1. Where did the writer of Account A use to revise?A. In the library cornerB. In the music roomC. In the small study roomD. In the living roomWrite A, B, C, or D: [Blank 1] 2. What change did the writer make when working through questions?A. The writer read each question aloud.B. The writer covered questions to do later.C. The writer wrote each question on a card.D. The writer started with the hardest question.Write A, B, C, or D: [Blank 2] 3. What is the main purpose of Account A?A. To describe ways to stay focusedB. To suggest a place to work at schoolC. To compare types of headphonesD. To give advice on reading aloudWrite A, B, C, or D: [Blank 3] 4. Which place meets both needs for the recording task?A. The library cornerB. The music roomC. The small study roomD. The entrance hallWrite A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading read the student account. choose a, b, c or d for the questions.1. where did the writer of account a use to revise?a. in the library cornerb. in the music roomc. in the small study roomd. in the living roomwrite a, b, c, or d: [blank 1] 2. what change did the writer make when working through questions?a. the writer read each question aloud.b. the writer covered questions to do later.c. the writer wrote each question on a card.d. the writer started with the hardest question.write a, b, c, or d: [blank 2] 3. what is the main purpose of account a?a. to describe ways to stay focusedb. to suggest a place to work at schoolc. to compare types of headphonesd. to give advice on reading aloudwrite a, b, c, or d: [blank 3] 4. which place meets both needs for the recording task?a. the library cornerb. the music roomc. the small study roomd. the entrance hallwrite a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading read the student account. choose a, b, c or d for the questions.1. where did the writer of account a use to revise?a. in the library cornerb. in the music roomc. in the small study roomd. in the living roomwrite a, b, c, or d: {#1}2. what change did the writer make when working through questions?a. the writer read each question aloud.b. the writer covered questions to do later.c. the writer wrote each question on a card.d. the writer started with the hardest question.write a, b, c, or d: {#2}3. what is the main purpose of account a?a. to describe ways to stay focusedb. to suggest a place to work at schoolc. to compare types of headphonesd. to give advice on reading aloudwrite a, b, c, or d: {#3}4. which place meets both needs for the recording task?a. the library cornerb. the music roomc. the small study roomd. the entrance hallwrite a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "D",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "D"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "A"
+        },
+        {
+          "index": 3,
+          "value": "C"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "id": "question-2069025-3",
+      "questionId": "question-2069025-3",
+      "questionNumber": 3,
+      "question": "III. Reading Read the student account. Choose A, B, C or D for the questions.1. What distracted the writer of Account B?A. The phone lighting upB. Music in another roomC. People talking nearbyD. The alarm on a clockWrite A, B, C, or D: [Blank 1] 2. When does the writer now start revising?A. At five in the eveningB. At six in the eveningC. At eight in the eveningD. At nine in the eveningWrite A, B, C, or D: [Blank 2] 3. What does \"get back on track\" mean in Account B?A. Plan a longer revision sessionB. Recall a forgotten deadlineC. Start a different subjectD. Return to the task with focusWrite A, B, C, or D: [Blank 3] 4. Which plan matches the writer's revision routine?A. Keep the phone nearby and pause for five minutes halfway through.B. Leave the phone elsewhere and take a five-minute break at the end.C. Leave the phone elsewhere and pause for five minutes halfway through.D. Keep the phone nearby and take a five-minute break at the end.Write A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading read the student account. choose a, b, c or d for the questions.1. what distracted the writer of account b?a. the phone lighting upb. music in another roomc. people talking nearbyd. the alarm on a clockwrite a, b, c, or d: [blank 1] 2. when does the writer now start revising?a. at five in the eveningb. at six in the eveningc. at eight in the eveningd. at nine in the eveningwrite a, b, c, or d: [blank 2] 3. what does \"get back on track\" mean in account b?a. plan a longer revision sessionb. recall a forgotten deadlinec. start a different subjectd. return to the task with focuswrite a, b, c, or d: [blank 3] 4. which plan matches the writer's revision routine?a. keep the phone nearby and pause for five minutes halfway through.b. leave the phone elsewhere and take a five-minute break at the end.c. leave the phone elsewhere and pause for five minutes halfway through.d. keep the phone nearby and take a five-minute break at the end.write a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading read the student account. choose a, b, c or d for the questions.1. what distracted the writer of account b?a. the phone lighting upb. music in another roomc. people talking nearbyd. the alarm on a clockwrite a, b, c, or d: {#1}2. when does the writer now start revising?a. at five in the eveningb. at six in the eveningc. at eight in the eveningd. at nine in the eveningwrite a, b, c, or d: {#2}3. what does \"get back on track\" mean in account b?a. plan a longer revision sessionb. recall a forgotten deadlinec. start a different subjectd. return to the task with focuswrite a, b, c, or d: {#3}4. which plan matches the writer's revision routine?a. keep the phone nearby and pause for five minutes halfway through.b. leave the phone elsewhere and take a five-minute break at the end.c. leave the phone elsewhere and pause for five minutes halfway through.d. keep the phone nearby and take a five-minute break at the end.write a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "A",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "A"
+        },
+        {
+          "index": 1,
+          "value": "B"
+        },
+        {
+          "index": 2,
+          "value": "D"
+        },
+        {
+          "index": 3,
+          "value": "C"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
+    },
+    {
+      "id": "question-2069025-4",
+      "questionId": "question-2069025-4",
+      "questionNumber": 4,
+      "question": "IV. Writing Write A, B, C or D to choose the closest meaning. Follow any grammar cue.1. Working in the library may help Hoa concentrate. (Use if + present simple.)A. If Hoa will work in the library, she may concentrate better.B. If Hoa works in the library, she may concentrate better.C. If Hoa works in the library, she may find it harder to concentrate.D. If Hoa concentrates better, she may work in the library.Write A, B, C, or D: [Blank 1] 2. I am able to work without interruptions when I turn off the alerts. (Use can + base verb.)A. If I turn off the alerts, I can to work without interruptions.B. If I turn off the alerts, I can take a break without interruptions.C. If I work without interruptions, I can turn off the alerts.D. If I turn off the alerts, I can work without interruptions.Write A, B, C, or D: [Blank 2] 3. Leaving the phone beside him could make it harder for Binh to concentrate.A. If Binh leaves his phone beside him, he may find it easier to concentrate.B. If Binh leaves his phone in another room, he may find it harder to concentrate.C. If Binh leaves his phone beside him, he may find it harder to concentrate.D. If Binh leaves his phone beside him, he will definitely lose concentration.Write A, B, C, or D: [Blank 3] 4. Uploading your notes first is required if you want to join the online study session.A. If you want to join the online study session, you must upload your notes first.B. If you want to join the online study session, you may upload your notes first.C. If you want to join the online study session, you must upload your notes afterwards.D. If you want to join the online study session, you must read the notes first.Write A, B, C, or D: [Blank 4]",
+      "questionKey": "iv. writing write a, b, c or d to choose the closest meaning. follow any grammar cue.1. working in the library may help hoa concentrate. (use if + present simple.)a. if hoa will work in the library, she may concentrate better.b. if hoa works in the library, she may concentrate better.c. if hoa works in the library, she may find it harder to concentrate.d. if hoa concentrates better, she may work in the library.write a, b, c, or d: [blank 1] 2. i am able to work without interruptions when i turn off the alerts. (use can + base verb.)a. if i turn off the alerts, i can to work without interruptions.b. if i turn off the alerts, i can take a break without interruptions.c. if i work without interruptions, i can turn off the alerts.d. if i turn off the alerts, i can work without interruptions.write a, b, c, or d: [blank 2] 3. leaving the phone beside him could make it harder for binh to concentrate.a. if binh leaves his phone beside him, he may find it easier to concentrate.b. if binh leaves his phone in another room, he may find it harder to concentrate.c. if binh leaves his phone beside him, he may find it harder to concentrate.d. if binh leaves his phone beside him, he will definitely lose concentration.write a, b, c, or d: [blank 3] 4. uploading your notes first is required if you want to join the online study session.a. if you want to join the online study session, you must upload your notes first.b. if you want to join the online study session, you may upload your notes first.c. if you want to join the online study session, you must upload your notes afterwards.d. if you want to join the online study session, you must read the notes first.write a, b, c, or d: [blank 4]",
+      "legacyQKey": "iv. writing write a, b, c or d to choose the closest meaning. follow any grammar cue.1. working in the library may help hoa concentrate. (use if + present simple.)a. if hoa will work in the library, she may concentrate better.b. if hoa works in the library, she may concentrate better.c. if hoa works in the library, she may find it harder to concentrate.d. if hoa concentrates better, she may work in the library.write a, b, c, or d: {#1}2. i am able to work without interruptions when i turn off the alerts. (use can + base verb.)a. if i turn off the alerts, i can to work without interruptions.b. if i turn off the alerts, i can take a break without interruptions.c. if i work without interruptions, i can turn off the alerts.d. if i turn off the alerts, i can work without interruptions.write a, b, c, or d: {#2}3. leaving the phone beside him could make it harder for binh to concentrate.a. if binh leaves his phone beside him, he may find it easier to concentrate.b. if binh leaves his phone in another room, he may find it harder to concentrate.c. if binh leaves his phone beside him, he may find it harder to concentrate.d. if binh leaves his phone beside him, he will definitely lose concentration.write a, b, c, or d: {#3}4. uploading your notes first is required if you want to join the online study session.a. if you want to join the online study session, you must upload your notes first.b. if you want to join the online study session, you may upload your notes first.c. if you want to join the online study session, you must upload your notes afterwards.d. if you want to join the online study session, you must read the notes first.write a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "B",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "B"
+        },
+        {
+          "index": 1,
+          "value": "D"
+        },
+        {
+          "index": 2,
+          "value": "C"
+        },
+        {
+          "index": 3,
+          "value": "A"
+        }
+      ],
+      "selects": [],
+      "verified_100": true
+    }
+  ]
+}
