@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Trần Văn Khôi Nguyên",
   "last_login_user": "ins-hv000679",
-  "updated_at": "2026-12-20 22:02:48",
+  "updated_at": "2026-12-20 22:02:46",
   "total_records": 36,
   "records": [
     {
@@ -22,9 +22,9 @@
       "score_pct": 100,
       "time_taken": "",
       "state": "Đã hoàn thành",
-      "source": "quiz_view_summary",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/view.php?id=753709",
-      "recorded_at": "2026-12-20 22:02:48"
+      "source": "completed_notice",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/processattempt.php",
+      "recorded_at": "2026-12-20 22:02:46"
     },
     {
       "record_key": "ins-hv000679|gr9ex62moet|att_1955188",
