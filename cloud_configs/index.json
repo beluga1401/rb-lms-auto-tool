@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 22:19:12",
+  "updated_at": "2026-12-20 22:22:57",
   "total_configs": 159,
   "configs": [
     {
@@ -2857,12 +2857,12 @@
       "quiz_title": "GR9EX66MOET",
       "quiz_key": "gr9ex66moet",
       "cmid": "757913",
-      "course_id": "9622",
+      "course_id": "4775",
       "repo_path": "cloud_configs\/khoi_9\/session_6_on_thi_hk1\/gr9ex66moet.json",
       "score": "100.00 trên 100.00",
       "score_pct": 100,
       "question_count": 4,
-      "updated_at": "2026-12-20 22:19:12"
+      "updated_at": "2026-12-20 22:22:57"
     }
   ]
 }
