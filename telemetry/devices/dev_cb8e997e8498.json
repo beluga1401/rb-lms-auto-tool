@@ -4,7 +4,7 @@
   "app_version": "5.4.1",
   "last_account": "Trần Văn Khôi Nguyên",
   "last_login_user": "ins-hv000679",
-  "updated_at": "2026-12-20 22:02:15",
+  "updated_at": "2026-12-20 22:02:18",
   "total_records": 35,
   "records": [
     {
@@ -18,13 +18,13 @@
       "unit_name": "SESSION 5 - EXERCISES 49-63",
       "cmid": "753708",
       "attempt_id": "1955188",
-      "score": "Đã nộp (chờ chấm)",
+      "score": "Đã hoàn thành",
       "score_pct": -1,
       "time_taken": "",
       "state": "Đã hoàn thành",
-      "source": "auto_submit_step2",
-      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/summary.php?attempt=1955188&cmid=753708",
-      "recorded_at": "2026-12-20 22:02:15"
+      "source": "completed_notice",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/processattempt.php",
+      "recorded_at": "2026-12-20 22:02:18"
     },
     {
       "record_key": "ins-hv000679|gr9ex64moet|att_1919692",
