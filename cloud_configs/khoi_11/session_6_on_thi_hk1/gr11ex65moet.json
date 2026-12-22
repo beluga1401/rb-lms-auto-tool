@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "account_name": "Student_Mobile",
+    "class_name": "Khối 11",
+    "raw_class_name": "Khối 11",
+    "class_key": "khoi_11",
+    "grade_num": "11",
+    "unit_name": "SESSION 6 - ÔN THI HK1",
+    "unit_key": "session_6_on_thi_hk1",
+    "quiz_title": "GR11EX65MOET",
+    "quiz_key": "gr11ex65moet",
+    "cmid": "757242",
+    "course_id": "11364",
+    "repo_path": "cloud_configs\/khoi_11\/session_6_on_thi_hk1\/gr11ex65moet.json",
+    "score": "4.00",
+    "score_pct": 0,
+    "question_count": 4,
+    "updated_at": "2026-12-22 14:26:17"
+  },
+  "answers": [
+    {
+      "id": "question-2037831-1",
+      "questionId": "question-2037831-1",
+      "questionNumber": 1,
+      "question": "II. LanguageChoose A, B, C or D for each question.1. Minh lives with his parents, grandparents and an aunt. Which term describes this family?A. small householdB. nuclear familyC. extended familyD. circle of friendsWrite A, B, C, or D: [Blank 1] 2. The teenagers and their grandparents often argue about who should do the chores. This is an example of ___.A. shared interestB. generational conflictC. family celebrationD. household routineWrite A, B, C, or D: [Blank 2] 3. For generations, people in the village have believed that only adults should make family decisions. This is a ___.A. personal aimB. recent trendC. practical skillD. traditional viewWrite A, B, C, or D: [Blank 3] 4. Last year, our building required each household to clean the shared stairs once a month. We ___ take our turn.A. had toB. shouldC. mustn'tD. didn't have toWrite A, B, C, or D: [Blank 4] 5. The family rota says washing the car this weekend is optional. Which option restates the rule? We ___ wash it.A. have toB. mustn'tC. shouldD. don't have toWrite A, B, C, or D: [Blank 5] 6. An: I keep forgetting to set the table before dinner. What do you suggest?Vy: ___A. You should check the rota after everyone has eaten.B. You should set a reminder just before dinner.C. You have to set a reminder. It's a family rule.D. You should move the plates to a bigger cupboard.Write A, B, C, or D: [Blank 6] 7. Read Phong's notes. Which sentence correctly reports his decision and the family rule?My decision: I've decided to sweep the hall before breakfast.Family rule: Leaving bags by the front door is forbidden.A. I must sweep the hall before breakfast, and I mustn't leave bags by the front door.B. I must sweep the hall before breakfast, and I can leave bags by the front door.C. I don't have to sweep the hall before breakfast, and I mustn't leave bags by the front door.D. I don't have to sweep the hall before breakfast, and I can leave bags by the front door.Write A, B, C, or D: [Blank 7] 8. Trang asks, 'Can I swap chores with my sister this week?' Dad will allow it if her sister agrees first. What does he say?A. Of course you can, if you tell your sister after the swap.B. I'm afraid you can't, even if your sister agrees.C. Of course you can, as long as your sister agrees first.D. Of course you can, if you put the rota back on the wall.Write A, B, C, or D: [Blank 1]",
+      "questionKey": "ii. languagechoose a, b, c or d for each question.1. minh lives with his parents, grandparents and an aunt. which term describes this family?a. small householdb. nuclear familyc. extended familyd. circle of friendswrite a, b, c, or d: [blank 1] 2. the teenagers and their grandparents often argue about who should do the chores. this is an example of ___.a. shared interestb. generational conflictc. family celebrationd. household routinewrite a, b, c, or d: [blank 2] 3. for generations, people in the village have believed that only adults should make family decisions. this is a ___.a. personal aimb. recent trendc. practical skilld. traditional viewwrite a, b, c, or d: [blank 3] 4. last year, our building required each household to clean the shared stairs once a month. we ___ take our turn.a. had tob. shouldc. mustn'td. didn't have towrite a, b, c, or d: [blank 4] 5. the family rota says washing the car this weekend is optional. which option restates the rule? we ___ wash it.a. have tob. mustn'tc. shouldd. don't have towrite a, b, c, or d: [blank 5] 6. an: i keep forgetting to set the table before dinner. what do you suggest?vy: ___a. you should check the rota after everyone has eaten.b. you should set a reminder just before dinner.c. you have to set a reminder. it's a family rule.d. you should move the plates to a bigger cupboard.write a, b, c, or d: [blank 6] 7. read phong's notes. which sentence correctly reports his decision and the family rule?my decision: i've decided to sweep the hall before breakfast.family rule: leaving bags by the front door is forbidden.a. i must sweep the hall before breakfast, and i mustn't leave bags by the front door.b. i must sweep the hall before breakfast, and i can leave bags by the front door.c. i don't have to sweep the hall before breakfast, and i mustn't leave bags by the front door.d. i don't have to sweep the hall before breakfast, and i can leave bags by the front door.write a, b, c, or d: [blank 7] 8. trang asks, 'can i swap chores with my sister this week?' dad will allow it if her sister agrees first. what does he say?a. of course you can, if you tell your sister after the swap.b. i'm afraid you can't, even if your sister agrees.c. of course you can, as long as your sister agrees first.d. of course you can, if you put the rota back on the wall.write a, b, c, or d: [blank 1]",
+      "legacyQKey": "ii. languagechoose a, b, c or d for each question.1. minh lives with his parents, grandparents and an aunt. which term describes this family?a. small householdb. nuclear familyc. extended familyd. circle of friendswrite a, b, c, or d: {#1}2. the teenagers and their grandparents often argue about who should do the chores. this is an example of ___.a. shared interestb. generational conflictc. family celebrationd. household routinewrite a, b, c, or d: {#2}3. for generations, people in the village have believed that only adults should make family decisions. this is a ___.a. personal aimb. recent trendc. practical skilld. traditional viewwrite a, b, c, or d: {#3}4. last year, our building required each household to clean the shared stairs once a month. we ___ take our turn.a. had tob. shouldc. mustn'td. didn't have towrite a, b, c, or d: {#4}5. the family rota says washing the car this weekend is optional. which option restates the rule? we ___ wash it.a. have tob. mustn'tc. shouldd. don't have towrite a, b, c, or d: {#5}6. an: i keep forgetting to set the table before dinner. what do you suggest?vy: ___a. you should check the rota after everyone has eaten.b. you should set a reminder just before dinner.c. you have to set a reminder. it's a family rule.d. you should move the plates to a bigger cupboard.write a, b, c, or d: {#6}7. read phong's notes. which sentence correctly reports his decision and the family rule?my decision: i've decided to sweep the hall before breakfast.family rule: leaving bags by the front door is forbidden.a. i must sweep the hall before breakfast, and i mustn't leave bags by the front door.b. i must sweep the hall before breakfast, and i can leave bags by the front door.c. i don't have to sweep the hall before breakfast, and i mustn't leave bags by the front door.d. i don't have to sweep the hall before breakfast, and i can leave bags by the front door.write a, b, c, or d: {#7}8. trang asks, 'can i swap chores with my sister this week?' dad will allow it if her sister agrees first. what does he say?a. of course you can, if you tell your sister after the swap.b. i'm afraid you can't, even if your sister agrees.c. of course you can, as long as your sister agrees first.d. of course you can, if you put the rota back on the wall.write a, b, c, or d: {#8}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        },
+        {
+          "index": 1,
+          "value": "b"
+        },
+        {
+          "index": 2,
+          "value": "d"
+        },
+        {
+          "index": 3,
+          "value": "a"
+        },
+        {
+          "index": 4,
+          "value": "d"
+        },
+        {
+          "index": 5,
+          "value": "b"
+        },
+        {
+          "index": 6,
+          "value": "a"
+        },
+        {
+          "index": 7,
+          "value": "c"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2037831-2",
+      "questionId": "question-2037831-2",
+      "questionNumber": 2,
+      "question": "III. Reading Read the text.For the gaps, answer using NO MORE THAN TWO WORDS AND\/OR ONE NUMBER from the text. For the other questions, choose A, B, C or D.1. What did Mrs Le fetch for her parents before school? - [Blank 1] 2. What does Khoa now plan for the week? - [Blank 1] 3. What does 'rotate' mean in the first paragraph?A. make a listB. take turnsC. work fasterD. help othersWrite A, B, C, or D: [Blank 3] 4. Which plan fits Mai's schedule and gives her the help she needs?A. Mai and Aunt Vy on Sunday morningB. Mai and Uncle Huy on Saturday morningC. Mai and Aunt Vy on Saturday morningD. Mai and Uncle Huy on Sunday morningWrite A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading read the text.for the gaps, answer using no more than two words and\/or one number from the text. for the other questions, choose a, b, c or d.1. what did mrs le fetch for her parents before school? - [blank 1] 2. what does khoa now plan for the week? - [blank 1] 3. what does 'rotate' mean in the first paragraph?a. make a listb. take turnsc. work fasterd. help otherswrite a, b, c, or d: [blank 3] 4. which plan fits mai's schedule and gives her the help she needs?a. mai and aunt vy on sunday morningb. mai and uncle huy on saturday morningc. mai and aunt vy on saturday morningd. mai and uncle huy on sunday morningwrite a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading read the text.for the gaps, answer using no more than two words and\/or one number from the text. for the other questions, choose a, b, c or d.1. what did mrs le fetch for her parents before school? - {#1} 2. what does khoa now plan for the week? - {#2}3. what does 'rotate' mean in the first paragraph?a. make a listb. take turnsc. work fasterd. help otherswrite a, b, c, or d: {#3}4. which plan fits mai's schedule and gives her the help she needs?a. mai and aunt vy on sunday morningb. mai and uncle huy on saturday morningc. mai and aunt vy on saturday morningd. mai and uncle huy on sunday morningwrite a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "water",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "water"
+        },
+        {
+          "index": 1,
+          "value": "meals"
+        },
+        {
+          "index": 2,
+          "value": "b"
+        },
+        {
+          "index": 3,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2037831-3",
+      "questionId": "question-2037831-3",
+      "questionNumber": 3,
+      "question": "III. Reading Read the text.For the gaps, answer using NO MORE THAN TWO WORDS AND\/OR ONE NUMBER from the text. For the other questions, choose A, B, C or D.1. On which day did the family introduce the rota? - [Blank 1] 2. Who keeps track of the completed jobs? - [Blank 1] 3. What is the main idea of the article?A. How Dat keeps track of completed choresB. Why the family decided to give everyone a weekly choreC. How a family organises and adjusts a plan for sharing choresD. How the quiet-hours rule affects an evening choreWrite A, B, C, or D: [Blank 3] 4. Which rota entry meets the deadline and the quiet-hours rule?A. Vacuum, 6.15–6.35 p.m.B. Sweep, 7.10–7.30 p.m.C. Vacuum, 7.10–7.30 p.m.D. Sweep, 6.15–6.35 p.m.Write A, B, C, or D: [Blank 4]",
+      "questionKey": "iii. reading read the text.for the gaps, answer using no more than two words and\/or one number from the text. for the other questions, choose a, b, c or d.1. on which day did the family introduce the rota? - [blank 1] 2. who keeps track of the completed jobs? - [blank 1] 3. what is the main idea of the article?a. how dat keeps track of completed choresb. why the family decided to give everyone a weekly chorec. how a family organises and adjusts a plan for sharing choresd. how the quiet-hours rule affects an evening chorewrite a, b, c, or d: [blank 3] 4. which rota entry meets the deadline and the quiet-hours rule?a. vacuum, 6.15–6.35 p.m.b. sweep, 7.10–7.30 p.m.c. vacuum, 7.10–7.30 p.m.d. sweep, 6.15–6.35 p.m.write a, b, c, or d: [blank 4]",
+      "legacyQKey": "iii. reading read the text.for the gaps, answer using no more than two words and\/or one number from the text. for the other questions, choose a, b, c or d.1. on which day did the family introduce the rota? - {#1} 2. who keeps track of the completed jobs? - {#2}3. what is the main idea of the article?a. how dat keeps track of completed choresb. why the family decided to give everyone a weekly chorec. how a family organises and adjusts a plan for sharing choresd. how the quiet-hours rule affects an evening chorewrite a, b, c, or d: {#3}4. which rota entry meets the deadline and the quiet-hours rule?a. vacuum, 6.15–6.35 p.m.b. sweep, 7.10–7.30 p.m.c. vacuum, 7.10–7.30 p.m.d. sweep, 6.15–6.35 p.m.write a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "Monday",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "Monday"
+        },
+        {
+          "index": 1,
+          "value": "Dat"
+        },
+        {
+          "index": 2,
+          "value": "c"
+        },
+        {
+          "index": 3,
+          "value": "d"
+        }
+      ],
+      "selects": []
+    },
+    {
+      "id": "question-2037831-4",
+      "questionId": "question-2037831-4",
+      "questionNumber": 4,
+      "question": "IV. Writing Paraphrasing.Choose the sentence that best expresses the same meaning or intention. Choose A, B, C or D for each question.1. My advice is to avoid leaving dirty dishes in the sink overnight.A. You mustn't leave dirty dishes in the sink overnight.B. You shouldn't leave dirty dishes in the sink during the day.C. You shouldn't leave dirty dishes in the sink overnight.D. You don't have to leave dirty dishes in the sink overnight.Write A, B, C, or D: [Blank 1] 2. You want to ask your uncle for permission to borrow his apron while you cook.A. Could you use my apron while you cook?B. Could I lend you my apron while you cook?C. Could I borrow your apron after I finish cooking?D. Could I borrow your apron while I cook?Write A, B, C, or D: [Blank 2] 3. Mum requires us to clear the hallway tomorrow.A. We should clear the hallway tomorrow.B. We'll have to clear the hallway tomorrow.C. We had to clear the hallway yesterday.D. We won't have to clear the hallway tomorrow.Write A, B, C, or D: [Blank 3] 4. Can I take the bins out after lunch?A. Would you mind if I took the bins out after lunch?B. Would you mind taking the bins out after lunch?C. Would you mind if I took the bins out before lunch?D. Would you mind if I brought the bins in after lunch?Write A, B, C, or D: [Blank 4]",
+      "questionKey": "iv. writing paraphrasing.choose the sentence that best expresses the same meaning or intention. choose a, b, c or d for each question.1. my advice is to avoid leaving dirty dishes in the sink overnight.a. you mustn't leave dirty dishes in the sink overnight.b. you shouldn't leave dirty dishes in the sink during the day.c. you shouldn't leave dirty dishes in the sink overnight.d. you don't have to leave dirty dishes in the sink overnight.write a, b, c, or d: [blank 1] 2. you want to ask your uncle for permission to borrow his apron while you cook.a. could you use my apron while you cook?b. could i lend you my apron while you cook?c. could i borrow your apron after i finish cooking?d. could i borrow your apron while i cook?write a, b, c, or d: [blank 2] 3. mum requires us to clear the hallway tomorrow.a. we should clear the hallway tomorrow.b. we'll have to clear the hallway tomorrow.c. we had to clear the hallway yesterday.d. we won't have to clear the hallway tomorrow.write a, b, c, or d: [blank 3] 4. can i take the bins out after lunch?a. would you mind if i took the bins out after lunch?b. would you mind taking the bins out after lunch?c. would you mind if i took the bins out before lunch?d. would you mind if i brought the bins in after lunch?write a, b, c, or d: [blank 4]",
+      "legacyQKey": "iv. writing paraphrasing.choose the sentence that best expresses the same meaning or intention. choose a, b, c or d for each question.1. my advice is to avoid leaving dirty dishes in the sink overnight.a. you mustn't leave dirty dishes in the sink overnight.b. you shouldn't leave dirty dishes in the sink during the day.c. you shouldn't leave dirty dishes in the sink overnight.d. you don't have to leave dirty dishes in the sink overnight.write a, b, c, or d: {#1}2. you want to ask your uncle for permission to borrow his apron while you cook.a. could you use my apron while you cook?b. could i lend you my apron while you cook?c. could i borrow your apron after i finish cooking?d. could i borrow your apron while i cook?write a, b, c, or d: {#2}3. mum requires us to clear the hallway tomorrow.a. we should clear the hallway tomorrow.b. we'll have to clear the hallway tomorrow.c. we had to clear the hallway yesterday.d. we won't have to clear the hallway tomorrow.write a, b, c, or d: {#3}4. can i take the bins out after lunch?a. would you mind if i took the bins out after lunch?b. would you mind taking the bins out after lunch?c. would you mind if i took the bins out before lunch?d. would you mind if i brought the bins in after lunch?write a, b, c, or d: {#4}",
+      "letter": "",
+      "answer": "c",
+      "options": [],
+      "inputs": [
+        {
+          "index": 0,
+          "value": "c"
+        },
+        {
+          "index": 1,
+          "value": "d"
+        },
+        {
+          "index": 2,
+          "value": "b"
+        },
+        {
+          "index": 3,
+          "value": "a"
+        }
+      ],
+      "selects": []
+    }
+  ]
+}
