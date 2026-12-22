@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 14:25:55",
-  "total_configs": 159,
+  "updated_at": "2026-12-22 14:26:17",
+  "total_configs": 160,
   "configs": [
     {
       "account_name": "Bùi Thiên Ân",
@@ -2863,6 +2863,24 @@
       "score_pct": 0,
       "question_count": 4,
       "updated_at": "2026-12-22 14:25:55"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 11",
+      "raw_class_name": "Khối 11",
+      "class_key": "khoi_11",
+      "grade_num": "11",
+      "unit_name": "SESSION 6 - ÔN THI HK1",
+      "unit_key": "session_6_on_thi_hk1",
+      "quiz_title": "GR11EX65MOET",
+      "quiz_key": "gr11ex65moet",
+      "cmid": "757242",
+      "course_id": "11364",
+      "repo_path": "cloud_configs\/khoi_11\/session_6_on_thi_hk1\/gr11ex65moet.json",
+      "score": "4.00",
+      "score_pct": 0,
+      "question_count": 4,
+      "updated_at": "2026-12-22 14:26:17"
     }
   ]
 }
