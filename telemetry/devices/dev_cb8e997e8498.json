@@ -1,0 +1,30 @@
+{
+  "device_id": "dev_cb8e997e8498",
+  "device_model": "Xiaomi 25098PN5AC",
+  "app_version": "5.4.1",
+  "last_account": "Trịnh Quốc Tiến",
+  "last_login_user": "ins-hv000631",
+  "updated_at": "2026-12-24 08:21:37",
+  "total_records": 1,
+  "records": [
+    {
+      "record_key": "ins-hv000631|gr11ex64moet|att_1921633",
+      "device_id": "dev_cb8e997e8498",
+      "device_model": "Xiaomi 25098PN5AC",
+      "account_name": "Trịnh Quốc Tiến",
+      "login_username": "ins-hv000631",
+      "quiz_title": "GR11EX64MOET",
+      "class_name": "LGK LC-Lớp 11TN (2026-2027)",
+      "unit_name": "SESSION 6 - ÔN THI HK1",
+      "cmid": "757241",
+      "attempt_id": "1921633",
+      "score": "90.00",
+      "score_pct": 90,
+      "time_taken": "",
+      "state": "Đã hoàn thành",
+      "source": "quiz_view_summary",
+      "url": "https:\/\/lms-interlink.vnresource.net\/mod\/quiz\/view.php?id=757241",
+      "recorded_at": "2026-12-24 08:21:37"
+    }
+  ]
+}
