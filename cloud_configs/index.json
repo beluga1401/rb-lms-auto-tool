@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 09:25:26",
-  "total_configs": 3,
+  "updated_at": "2026-12-27 09:25:40",
+  "total_configs": 4,
   "configs": [
     {
       "account_name": "Student_Mobile",
@@ -55,6 +55,24 @@
       "score_pct": 75,
       "question_count": 4,
       "updated_at": "2026-12-27 09:25:26"
+    },
+    {
+      "account_name": "Student_Mobile",
+      "class_name": "Khối 11 (LGK LC-Lớp 11TN (2026-2027))",
+      "raw_class_name": "LGK LC-Lớp 11TN (2026-2027)",
+      "class_key": "khoi_11",
+      "grade_num": "11",
+      "unit_name": "SESSION 6 - ÔN THI HK1",
+      "unit_key": "session_6_on_thi_hk1",
+      "quiz_title": "GR11EX66MOET",
+      "quiz_key": "gr11ex66moet",
+      "cmid": "759433",
+      "course_id": "4775",
+      "repo_path": "cloud_configs\/khoi_11\/session_6_on_thi_hk1\/gr11ex66moet.json",
+      "score": "75.00 trên 100.00",
+      "score_pct": 75,
+      "question_count": 4,
+      "updated_at": "2026-12-27 09:25:40"
     }
   ]
 }
